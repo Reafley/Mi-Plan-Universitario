@@ -8171,355 +8171,405 @@
 "carrera": "Licenciatura en Psicología",
 "id": "UNC_lic_psicologia",
 "unidad_academica": "Facultad de Psicología",
-"plan": "1986 (texto ordenado 2013)",
+"plan": "Plan 2021",
 "duracion_cuatrimestres": 10,
-"carga_horaria_total": 4065,
-"creditos_totales": 406.5,
+"carga_horaria_total": null,
 "modalidad": "presencial",
-"fuente": "https://psicologia.unc.edu.ar/wp-content/uploads/2023/03/PLAN-86-R.pdf",
-"notas": "El cuadro de correlatividades del PDF oficial está escaneado y no se puede leer con seguridad, así que el mapa muestra las materias por año sin flechas (solo el Curso de Nivelación como correlativa de 1.er año). Las anuales y semestrales aparecen en el primer cuatrimestre de su año. 6 electivas (3 anuales y 3 semestrales) de una lista que incluye Teoría y Técnicas de Grupo, Psicoterapia, Neuropsicología, Psicología Organizacional, entre otras. Idioma: examen de suficiencia (después de 3.er año). Trabajo Final: Práctica Supervisada (300 h) + Trabajo Integrador Final (200 h). Créditos = horas / 10.",
+"fuente": "https://psicologia.unc.edu.ar/ (materias y correlativas del Ciclo Básico y Ciclo Superior, capturas enviadas por Ron el 01/12/2026)",
+"notas": "Materias y correlativas de la página de la Facultad (Plan 2021); no trae horas ni año de cada materia. Las materias se ubican por año según la cadena de correlativas (recorrido sugerido, casi todas son anuales). Varias materias tienen cátedras A y B, acá van como una sola. Talleres de Problemáticas Actuales: oferta variable, cada uno con sus correlativas (en el Ciclo Superior la mayoría pide Psicoanálisis y/o Psicopatología aprobadas). También hay Espacios de Aprendizaje Intensivos y Tutorados, Módulo de idiomas (DIFA), Prueba de suficiencia en Informática y Horas de Prácticas de Egreso (por ejemplo, prácticas de investigación con reconocimiento académico).",
 "materias": [
 {
-"codigo": "NIV",
-"nombre": "Curso de Nivelación (anual)",
+"codigo": "IEU",
+"nombre": "Introducción a los Estudios Universitarios en Psicología",
 "cuatrimestre": 1,
 "anio": 1,
-"horas": 130,
-"creditos": 13,
+"horas": null,
+"creditos": null,
 "correlativas": [],
 "tipo": "ingreso"
 },
 {
-"codigo": "P01",
-"nombre": "Problemas Epistemológicos de la Psicología (anual)",
+"codigo": "BEH",
+"nombre": "Biología Evolutiva Humana",
 "cuatrimestre": 1,
 "anio": 1,
-"horas": 120,
-"creditos": 12,
+"horas": null,
+"creditos": null,
 "correlativas": [
-"NIV"
+"IEU"
 ],
 "tipo": "obligatoria"
 },
 {
-"codigo": "P02",
-"nombre": "Introducción a la Psicología (semestral)",
+"codigo": "IP",
+"nombre": "Introducción a la Psicología",
 "cuatrimestre": 1,
 "anio": 1,
-"horas": 60,
-"creditos": 6,
+"horas": null,
+"creditos": null,
 "correlativas": [
-"NIV"
+"IEU"
 ],
 "tipo": "obligatoria"
 },
 {
-"codigo": "P03",
-"nombre": "Psicoestadística (Descriptiva e Inferencial) (anual)",
+"codigo": "PEP",
+"nombre": "Problemas Epistemológicos de la Psicología",
 "cuatrimestre": 1,
 "anio": 1,
-"horas": 120,
-"creditos": 12,
+"horas": null,
+"creditos": null,
 "correlativas": [
-"NIV"
+"IEU"
 ],
 "tipo": "obligatoria"
 },
 {
-"codigo": "P04",
-"nombre": "Psicología Evolutiva de la Niñez (anual)",
+"codigo": "PE",
+"nombre": "Psicoestadística",
 "cuatrimestre": 1,
 "anio": 1,
-"horas": 120,
-"creditos": 12,
+"horas": null,
+"creditos": null,
 "correlativas": [
-"NIV"
+"IEU"
 ],
 "tipo": "obligatoria"
 },
 {
-"codigo": "P05",
-"nombre": "Escuelas, Sistemas y Corrientes de la Psicología Contemporánea (anual)",
+"codigo": "SPC",
+"nombre": "Sistemas de la Psicología Contemporánea",
 "cuatrimestre": 1,
 "anio": 1,
-"horas": 120,
-"creditos": 12,
+"horas": null,
+"creditos": null,
 "correlativas": [
-"NIV"
+"IEU"
 ],
 "tipo": "obligatoria"
 },
 {
-"codigo": "P06",
-"nombre": "Biología Evolutiva Humana (semestral)",
-"cuatrimestre": 1,
-"anio": 1,
-"horas": 60,
-"creditos": 6,
-"correlativas": [
-"NIV"
-],
-"tipo": "obligatoria"
-},
-{
-"codigo": "P07",
-"nombre": "Psicología Evolutiva de la Adolescencia y Juventud (anual)",
+"codigo": "NEU",
+"nombre": "Neurofisiología y Psicofisiología",
 "cuatrimestre": 3,
 "anio": 2,
-"horas": 120,
-"creditos": 12,
-"correlativas": [],
+"horas": null,
+"creditos": null,
+"correlativas": [
+"BEH"
+],
 "tipo": "obligatoria"
 },
 {
-"codigo": "P08",
-"nombre": "Neurofisiología y Psicofisiología (anual)",
+"codigo": "PDI",
+"nombre": "Psicología del Desarrollo Infantil",
 "cuatrimestre": 3,
 "anio": 2,
-"horas": 120,
-"creditos": 12,
-"correlativas": [],
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IEU",
+"IP",
+"SPC"
+],
 "tipo": "obligatoria"
 },
 {
-"codigo": "P09",
-"nombre": "Psicoanálisis (anual)",
+"codigo": "TPM",
+"nombre": "Técnicas Psicométricas",
 "cuatrimestre": 3,
 "anio": 2,
-"horas": 120,
-"creditos": 12,
-"correlativas": [],
+"horas": null,
+"creditos": null,
+"correlativas": [
+"PE"
+],
 "tipo": "obligatoria"
 },
 {
-"codigo": "P10",
-"nombre": "Técnicas Psicométricas (anual)",
+"codigo": "ANT",
+"nombre": "Antropología Cultural, Contemporánea y Latinoamericana",
 "cuatrimestre": 3,
 "anio": 2,
-"horas": 120,
-"creditos": 12,
-"correlativas": [],
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IEU",
+"PEP"
+],
 "tipo": "obligatoria"
 },
 {
-"codigo": "P11",
-"nombre": "Antropología Cultural, Contemporánea y Latinoamericana (anual)",
+"codigo": "PSA",
+"nombre": "Psicoanálisis",
 "cuatrimestre": 3,
 "anio": 2,
-"horas": 120,
-"creditos": 12,
-"correlativas": [],
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IEU",
+"SPC",
+"PEP"
+],
 "tipo": "obligatoria"
 },
 {
-"codigo": "P12",
-"nombre": "Psicología Sanitaria (anual)",
+"codigo": "TPB",
+"nombre": "Taller de Problemáticas Actuales (Ciclo Básico)",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IEU"
+],
+"tipo": "optativa",
+"requisito": "Oferta variable"
+},
+{
+"codigo": "PAJ",
+"nombre": "Psicología de las Adolescencias y Juventudes",
 "cuatrimestre": 5,
 "anio": 3,
-"horas": 130,
-"creditos": 13,
-"correlativas": [],
+"horas": null,
+"creditos": null,
+"correlativas": [
+"PDI",
+"PSA"
+],
 "tipo": "obligatoria"
 },
 {
-"codigo": "P13",
-"nombre": "Psicología Social (anual)",
+"codigo": "PSP",
+"nombre": "Psicología Sanitaria en Salud Pública",
 "cuatrimestre": 5,
 "anio": 3,
-"horas": 130,
-"creditos": 13,
-"correlativas": [],
+"horas": null,
+"creditos": null,
+"correlativas": [
+"ANT"
+],
 "tipo": "obligatoria"
 },
 {
-"codigo": "P14",
-"nombre": "Psicología Educacional (anual)",
+"codigo": "PSO",
+"nombre": "Psicología Social",
 "cuatrimestre": 5,
 "anio": 3,
-"horas": 130,
-"creditos": 13,
-"correlativas": [],
+"horas": null,
+"creditos": null,
+"correlativas": [
+"PEP",
+"SPC",
+"ANT"
+],
 "tipo": "obligatoria"
 },
 {
-"codigo": "P15",
-"nombre": "Psicopatología (anual)",
+"codigo": "PPE",
+"nombre": "Perspectivas Psicológicas en Educación",
 "cuatrimestre": 5,
 "anio": 3,
-"horas": 120,
-"creditos": 12,
-"correlativas": [],
+"horas": null,
+"creditos": null,
+"correlativas": [
+"PSA",
+"PDI"
+],
 "tipo": "obligatoria"
 },
 {
-"codigo": "P16",
-"nombre": "Metodología de la Investigación Psicológica (anual)",
+"codigo": "PPAT",
+"nombre": "Psicopatología",
 "cuatrimestre": 5,
 "anio": 3,
-"horas": 120,
-"creditos": 12,
-"correlativas": [],
+"horas": null,
+"creditos": null,
+"correlativas": [
+"PSA"
+],
 "tipo": "obligatoria"
 },
 {
-"codigo": "P17",
-"nombre": "Psicobiología Experimental (anual)",
+"codigo": "MIP",
+"nombre": "Métodos de Investigación en Psicología",
 "cuatrimestre": 5,
 "anio": 3,
-"horas": 120,
-"creditos": 12,
-"correlativas": [],
-"tipo": "obligatoria"
-},
-{
-"codigo": "P18",
-"nombre": "Psicología Laboral (anual)",
-"cuatrimestre": 7,
-"anio": 4,
-"horas": 130,
-"creditos": 13,
-"correlativas": [],
-"tipo": "obligatoria"
-},
-{
-"codigo": "P19",
-"nombre": "Psicología Clínica (anual)",
-"cuatrimestre": 7,
-"anio": 4,
-"horas": 130,
-"creditos": 13,
-"correlativas": [],
-"tipo": "obligatoria"
-},
-{
-"codigo": "P20",
-"nombre": "Técnicas Proyectivas (anual)",
-"cuatrimestre": 7,
-"anio": 4,
-"horas": 120,
-"creditos": 12,
-"correlativas": [],
-"tipo": "obligatoria"
-},
-{
-"codigo": "P21",
-"nombre": "Psicología Criminológica (anual)",
-"cuatrimestre": 7,
-"anio": 4,
-"horas": 150,
-"creditos": 15,
-"correlativas": [],
-"tipo": "obligatoria"
-},
-{
-"codigo": "P22",
-"nombre": "Entrevista Psicológica (anual)",
-"cuatrimestre": 7,
-"anio": 4,
-"horas": 150,
-"creditos": 15,
-"correlativas": [],
-"tipo": "obligatoria"
-},
-{
-"codigo": "P23",
-"nombre": "Deontología y Legislación Profesional (semestral)",
-"cuatrimestre": 9,
-"anio": 5,
-"horas": 60,
-"creditos": 6,
-"correlativas": [],
-"tipo": "obligatoria"
-},
-{
-"codigo": "P24",
-"nombre": "Orientación Vocacional y Ocupacional (anual)",
-"cuatrimestre": 9,
-"anio": 5,
-"horas": 130,
-"creditos": 13,
-"correlativas": [],
+"horas": null,
+"creditos": null,
+"correlativas": [
+"TPM"
+],
 "tipo": "obligatoria"
 },
 {
 "codigo": "IDI",
-"nombre": "Prueba de Suficiencia de Idioma",
+"nombre": "Módulo de idiomas",
 "cuatrimestre": 5,
 "anio": 3,
-"horas": 75,
-"creditos": 7.5,
+"horas": null,
+"creditos": null,
 "correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Dictado por el DIFA"
+},
+{
+"codigo": "INF",
+"nombre": "Prueba de suficiencia en Informática",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Departamento Universitario de Informática (UNC)"
+},
+{
+"codigo": "PBE",
+"nombre": "Psicobiología Experimental",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"NEU",
+"PE",
+"MIP"
+],
 "tipo": "obligatoria"
 },
 {
-"codigo": "EL1",
-"nombre": "Electiva I (anual)",
+"codigo": "PTR",
+"nombre": "Psicología del Trabajo",
 "cuatrimestre": 7,
 "anio": 4,
-"horas": 120,
-"creditos": 12,
-"correlativas": [],
-"tipo": "optativa"
+"horas": null,
+"creditos": null,
+"correlativas": [
+"PSO"
+],
+"tipo": "obligatoria"
 },
 {
-"codigo": "EL2",
-"nombre": "Electiva II (anual)",
+"codigo": "TPR",
+"nombre": "Técnicas Proyectivas",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"PPAT"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ENT",
+"nombre": "Entrevista Psicológica",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"PPAT"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PCL",
+"nombre": "Psicología Clínica",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"PSP",
+"PPAT"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PCR",
+"nombre": "Psicología Criminológica",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"PSO",
+"PPAT"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TPS",
+"nombre": "Taller de Problemáticas Actuales (Ciclo Superior)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"PSA",
+"PPAT"
+],
+"tipo": "optativa",
+"requisito": "Oferta variable; cada taller fija sus correlativas aprobadas",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"PSA",
+"PPAT"
+]
+},
+{
+"codigo": "EAIT",
+"nombre": "Espacios de Aprendizaje Intensivos y Tutorados",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Oferta variable por cuatrimestre"
+},
+{
+"codigo": "DEO",
+"nombre": "Deontología, Ética y Legislación Profesional",
 "cuatrimestre": 9,
 "anio": 5,
-"horas": 120,
-"creditos": 12,
-"correlativas": [],
-"tipo": "optativa"
+"horas": null,
+"creditos": null,
+"correlativas": [
+"PPE",
+"PCL",
+"PCR",
+"PSO",
+"PSP",
+"PTR"
+],
+"tipo": "obligatoria"
 },
 {
-"codigo": "EL3",
-"nombre": "Electiva III (anual)",
+"codigo": "OV",
+"nombre": "Orientación Vocacional",
 "cuatrimestre": 9,
 "anio": 5,
-"horas": 120,
-"creditos": 12,
-"correlativas": [],
-"tipo": "optativa"
+"horas": null,
+"creditos": null,
+"correlativas": [
+"PPE",
+"ENT"
+],
+"tipo": "obligatoria"
 },
 {
-"codigo": "EL4",
-"nombre": "Electiva IV (semestral)",
+"codigo": "PEG",
+"nombre": "Horas de Prácticas de Egreso",
 "cuatrimestre": 9,
 "anio": 5,
-"horas": 60,
-"creditos": 6,
+"horas": null,
+"creditos": null,
 "correlativas": [],
-"tipo": "optativa"
-},
-{
-"codigo": "EL5",
-"nombre": "Electiva V (semestral)",
-"cuatrimestre": 10,
-"anio": 5,
-"horas": 60,
-"creditos": 6,
-"correlativas": [],
-"tipo": "optativa"
-},
-{
-"codigo": "EL6",
-"nombre": "Electiva VI (semestral)",
-"cuatrimestre": 10,
-"anio": 5,
-"horas": 60,
-"creditos": 6,
-"correlativas": [],
-"tipo": "optativa"
-},
-{
-"codigo": "TF",
-"nombre": "Trabajo Final (Práctica Supervisada + TIF)",
-"cuatrimestre": 10,
-"anio": 5,
-"horas": 500,
-"creditos": 50,
-"correlativas": [],
-"tipo": "tesis"
+"tipo": "pps",
+"requisito": "Prácticas de investigación, de extensión o de intervención con reconocimiento académico (oferta variable)"
 }
 ]
 },
@@ -12379,199 +12429,361 @@
 "duracion_cuatrimestres": 12,
 "carga_horaria_total": 5958,
 "modalidad": "presencial",
-"fuente": "https://fcm.unr.edu.ar/wp-content/uploads/2024/04/CS-31-24.pdf",
-"notas": "La carrera se organiza por áreas de formación anuales dentro de 4 ciclos (Promoción de la Salud, 1.º y 2.º año; Prevención de la Enfermedad, 3.º; Diagnóstico, Tratamiento y Recuperación, 4.º y 5.º; Práctica Final, 6.º). Cada área aparece en el primer cuatrimestre de su año. No se pudo leer la tabla de horas y correlatividades del plan, por eso faltan horas y flechas. El área Instrumental (Inglés, Informática y TICs, Metodología de la Investigación) no tiene año fijo en el plan; acá va en 1.º año. Hay que acreditar 300 h de materias optativas antes de la Práctica Final.",
+"fuente": "https://fcm.unr.edu.ar/wp-content/uploads/2024/04/CS-31-24.pdf (punto 10.1, capturas enviadas por Ron el 01/12/2026)",
+"notas": "Códigos, horas (teóricas + prácticas) y correlatividades del punto 10.1 del plan. La carrera tiene 4 ciclos: Promoción de la Salud (1.º y 2.º año), Prevención de la Enfermedad (3.º), Diagnóstico, Tratamiento y Recuperación (4.º y 5.º) y Práctica Final (6.º). El plan da semanas de dedicación pero no cuatrimestres: la ubicación es un recorrido sugerido. Clínica Médica dura 56 semanas (4.º y 5.º año). Optativas: 300 h en total (100 h en el 2.º ciclo y 200 h en el 3.º). Para cursar el 3.er ciclo se pide además 1 módulo de optativas del ciclo 2.",
 "materias": [
 {
-"codigo": "CYD",
+"codigo": "1.1",
 "nombre": "Crecimiento y Desarrollo",
 "cuatrimestre": 1,
 "anio": 1,
-"horas": null,
+"horas": 484,
 "creditos": null,
 "correlativas": [],
 "tipo": "obligatoria"
 },
 {
-"codigo": "NUT",
-"nombre": "Nutrición",
-"cuatrimestre": 1,
-"anio": 1,
-"horas": null,
-"creditos": null,
-"correlativas": [],
-"tipo": "obligatoria"
-},
-{
-"codigo": "ING",
+"codigo": "5.1",
 "nombre": "Inglés",
 "cuatrimestre": 1,
 "anio": 1,
-"horas": null,
+"horas": 40,
 "creditos": null,
 "correlativas": [],
 "tipo": "obligatoria",
-"requisito": "Área Instrumental, sin año fijo"
+"requisito": "Área Instrumental"
 },
 {
-"codigo": "INF",
-"nombre": "Informática y TICs",
+"codigo": "5.2",
+"nombre": "Informática",
 "cuatrimestre": 1,
 "anio": 1,
-"horas": null,
+"horas": 40,
 "creditos": null,
 "correlativas": [],
 "tipo": "obligatoria",
-"requisito": "Área Instrumental, sin año fijo"
+"requisito": "Área Instrumental"
 },
 {
-"codigo": "MIC",
+"codigo": "5.3",
 "nombre": "Metodología de la Investigación Científica",
 "cuatrimestre": 1,
 "anio": 1,
-"horas": null,
+"horas": 40,
 "creditos": null,
 "correlativas": [],
 "tipo": "obligatoria",
-"requisito": "Área Instrumental, sin año fijo"
+"requisito": "Área Instrumental"
 },
 {
-"codigo": "SGR",
+"codigo": "1.2",
+"nombre": "Nutrición",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 264,
+"creditos": null,
+"correlativas": [
+"1.1"
+],
+"tipo": "obligatoria",
+"requisito": "Para rendir: 1.1 aprobada"
+},
+{
+"codigo": "1.3",
 "nombre": "Sexualidad, Género y Reproducción",
 "cuatrimestre": 3,
 "anio": 2,
-"horas": null,
+"horas": 220,
 "creditos": null,
-"correlativas": [],
-"tipo": "obligatoria"
+"correlativas": [
+"1.2",
+"1.1"
+],
+"tipo": "obligatoria",
+"requisito": "Para rendir: 1.2 aprobada",
+"correlativas_regular": [
+"1.2"
+],
+"correlativas_aprobada": [
+"1.1"
+]
 },
 {
-"codigo": "TTL",
+"codigo": "1.4",
 "nombre": "Trabajo y Tiempo Libre",
-"cuatrimestre": 3,
+"cuatrimestre": 4,
 "anio": 2,
-"horas": null,
+"horas": 264,
 "creditos": null,
-"correlativas": [],
-"tipo": "obligatoria"
+"correlativas": [
+"1.3",
+"1.1"
+],
+"tipo": "obligatoria",
+"requisito": "Para rendir: 1.3 aprobada",
+"correlativas_regular": [
+"1.3"
+],
+"correlativas_aprobada": [
+"1.1"
+]
 },
 {
-"codigo": "SHM",
+"codigo": "1.5",
 "nombre": "El Ser Humano y su Medio",
-"cuatrimestre": 3,
+"cuatrimestre": 4,
 "anio": 2,
-"horas": null,
+"horas": 264,
 "creditos": null,
-"correlativas": [],
-"tipo": "obligatoria"
+"correlativas": [
+"1.4",
+"1.1"
+],
+"tipo": "obligatoria",
+"requisito": "Se cursa después de Trabajo y Tiempo Libre. Para rendir: 1.4 aprobada",
+"correlativas_regular": [
+"1.4"
+],
+"correlativas_aprobada": [
+"1.1"
+]
 },
 {
-"codigo": "INJ",
+"codigo": "2.1",
 "nombre": "Injuria",
 "cuatrimestre": 5,
 "anio": 3,
-"horas": null,
+"horas": 442,
 "creditos": null,
-"correlativas": [],
-"tipo": "obligatoria"
+"correlativas": [
+"1.5",
+"1.4"
+],
+"tipo": "obligatoria",
+"requisito": "Para rendir: 1.5 aprobada",
+"correlativas_regular": [
+"1.5"
+],
+"correlativas_aprobada": [
+"1.4"
+]
 },
 {
-"codigo": "DEF",
+"codigo": "2.2",
 "nombre": "Defensa",
 "cuatrimestre": 5,
 "anio": 3,
-"horas": null,
+"horas": 442,
 "creditos": null,
-"correlativas": [],
-"tipo": "obligatoria"
+"correlativas": [
+"1.5",
+"1.4"
+],
+"tipo": "obligatoria",
+"requisito": "Para rendir: 1.5 aprobada",
+"correlativas_regular": [
+"1.5"
+],
+"correlativas_aprobada": [
+"1.4"
+]
 },
 {
-"codigo": "OPT",
-"nombre": "Materias optativas (300 h en total)",
-"cuatrimestre": 5,
+"codigo": "2.3",
+"nombre": "Materias Optativas (ciclo 2)",
+"cuatrimestre": 6,
 "anio": 3,
-"horas": 300,
+"horas": 100,
 "creditos": null,
-"correlativas": [],
+"correlativas": [
+"1.5",
+"1.4"
+],
 "tipo": "optativa",
-"requisito": "Desde el 2.º ciclo; 300 h acreditadas antes de la Práctica Final"
+"requisito": "100 h",
+"correlativas_regular": [
+"1.5"
+],
+"correlativas_aprobada": [
+"1.4"
+]
 },
 {
-"codigo": "PED",
+"codigo": "3.1",
 "nombre": "Pediatría",
 "cuatrimestre": 7,
 "anio": 4,
-"horas": null,
+"horas": 196,
 "creditos": null,
-"correlativas": [],
+"correlativas": [
+"2.2",
+"5.1",
+"5.2",
+"5.3",
+"2.1"
+],
 "tipo": "obligatoria",
-"requisito": "4.º y 5.º año"
+"requisito": "Además, 1 módulo de optativas del ciclo 2. Para rendir: 2.1, 2.2 y 5.1 a 5.3 aprobadas",
+"correlativas_regular": [
+"2.2",
+"5.1",
+"5.2",
+"5.3"
+],
+"correlativas_aprobada": [
+"2.1"
+]
 },
 {
-"codigo": "GOB",
-"nombre": "Gineco-Obstetricia",
-"cuatrimestre": 7,
-"anio": 4,
-"horas": null,
-"creditos": null,
-"correlativas": [],
-"tipo": "obligatoria",
-"requisito": "4.º y 5.º año"
-},
-{
-"codigo": "CLM",
+"codigo": "3.4",
 "nombre": "Clínica Médica",
 "cuatrimestre": 7,
 "anio": 4,
-"horas": null,
+"horas": 1008,
 "creditos": null,
-"correlativas": [],
+"correlativas": [
+"2.2",
+"5.1",
+"5.2",
+"5.3",
+"2.1"
+],
 "tipo": "obligatoria",
-"requisito": "4.º y 5.º año"
+"requisito": "56 semanas (4.º y 5.º año). Además, 1 módulo de optativas del ciclo 2. Para rendir: 2.1, 2.2 y 5.1 a 5.3 aprobadas",
+"correlativas_regular": [
+"2.2",
+"5.1",
+"5.2",
+"5.3"
+],
+"correlativas_aprobada": [
+"2.1"
+]
 },
 {
-"codigo": "CLQ",
-"nombre": "Clínica Quirúrgica",
-"cuatrimestre": 7,
+"codigo": "3.2",
+"nombre": "Gíneco-Obstetricia",
+"cuatrimestre": 8,
 "anio": 4,
-"horas": null,
+"horas": 126,
 "creditos": null,
-"correlativas": [],
+"correlativas": [
+"2.2",
+"5.1",
+"5.2",
+"5.3",
+"2.1"
+],
 "tipo": "obligatoria",
-"requisito": "4.º y 5.º año"
+"requisito": "Además, 1 módulo de optativas del ciclo 2. Para rendir: 2.1, 2.2 y 5.1 a 5.3 aprobadas",
+"correlativas_regular": [
+"2.2",
+"5.1",
+"5.2",
+"5.3"
+],
+"correlativas_aprobada": [
+"2.1"
+]
 },
 {
-"codigo": "PCS",
-"nombre": "Práctica Final: Centro de Salud",
-"cuatrimestre": 11,
-"anio": 6,
-"horas": null,
+"codigo": "3.3",
+"nombre": "Clínica Quirúrgica",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 196,
 "creditos": null,
-"correlativas": [],
-"tipo": "pps",
-"requisito": "Requiere 300 h de optativas"
+"correlativas": [
+"2.2",
+"5.1",
+"5.2",
+"5.3",
+"2.1"
+],
+"tipo": "obligatoria",
+"requisito": "Además, 1 módulo de optativas del ciclo 2. Para rendir: 2.1, 2.2 y 5.1 a 5.3 aprobadas",
+"correlativas_regular": [
+"2.2",
+"5.1",
+"5.2",
+"5.3"
+],
+"correlativas_aprobada": [
+"2.1"
+]
 },
 {
-"codigo": "PUR",
-"nombre": "Práctica Final: Urgencias",
-"cuatrimestre": 11,
-"anio": 6,
-"horas": null,
+"codigo": "3.5",
+"nombre": "Materias Optativas (ciclo 3)",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 200,
 "creditos": null,
-"correlativas": [],
-"tipo": "pps",
-"requisito": "Requiere 300 h de optativas"
+"correlativas": [
+"2.2",
+"5.1",
+"5.2",
+"5.3",
+"2.1"
+],
+"tipo": "optativa",
+"requisito": "200 h",
+"correlativas_regular": [
+"2.2",
+"5.1",
+"5.2",
+"5.3"
+],
+"correlativas_aprobada": [
+"2.1"
+]
 },
 {
-"codigo": "PIN",
-"nombre": "Práctica Final: Internación",
+"codigo": "4.1",
+"nombre": "Práctica Final",
 "cuatrimestre": 11,
 "anio": 6,
-"horas": null,
+"horas": 1632,
 "creditos": null,
-"correlativas": [],
+"correlativas": [
+"1.1",
+"1.2",
+"1.3",
+"1.4",
+"1.5",
+"2.1",
+"2.2",
+"2.3",
+"3.1",
+"3.2",
+"3.3",
+"3.4",
+"3.5",
+"5.1",
+"5.2",
+"5.3"
+],
 "tipo": "pps",
-"requisito": "Requiere 300 h de optativas"
+"requisito": "36 semanas. Requiere todo el plan (1.1 a 3.5 y 5.1 a 5.3) aprobado",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"1.1",
+"1.2",
+"1.3",
+"1.4",
+"1.5",
+"2.1",
+"2.2",
+"2.3",
+"3.1",
+"3.2",
+"3.3",
+"3.4",
+"3.5",
+"5.1",
+"5.2",
+"5.3"
+]
 }
 ]
 },
@@ -15167,6 +15379,950 @@
 "137"
 ],
 "tipo": "pps"
+}
+]
+},
+"UNC|Ingeniería en Computación": {
+"universidad": "UNC",
+"carrera": "Ingeniería en Computación",
+"id": "UNC_ing_computacion",
+"unidad_academica": "Facultad de Ciencias Exactas, Físicas y Naturales",
+"plan": "Plan 2025 (aprobado por el HCD en sept. 2023, reemplaza al plan 285-05)",
+"duracion_cuatrimestres": 10,
+"carga_horaria_total": 3730,
+"creditos_totales": 300,
+"modalidad": "presencial",
+"fuente": "https://fcefyn.unc.edu.ar/documents/5200/Ing._Computaci%C3%B3n_Plan_de_estudio_2025.pdf",
+"notas": "Materias, semestres, horas y créditos (RTF) del plan oficial. El plan dice que las correlatividades se aprueban en una resolución aparte, por eso el mapa todavía no muestra flechas. Para recibirse hay que aprobar todo, incluida la Práctica Profesional Integradora, y sumar al menos 300 RTF. Las 2 Selectivas se eligen de la oferta de la Escuela. Antes de 1.er año se hace el CINEU (Ciclo de Iniciación a los Estudios Universitarios, 118 h).",
+"materias": [
+{
+"codigo": "CIN1",
+"nombre": "CINEU: Ambientación Universitaria",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 22,
+"creditos": 1,
+"correlativas": [],
+"tipo": "ingreso"
+},
+{
+"codigo": "CIN2",
+"nombre": "CINEU: Física y Química",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": 3,
+"correlativas": [],
+"tipo": "ingreso"
+},
+{
+"codigo": "CIN3",
+"nombre": "CINEU: Matemática",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": 3,
+"correlativas": [],
+"tipo": "ingreso"
+},
+{
+"codigo": "C01",
+"nombre": "Fundamentos de Programación",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": 7,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C02",
+"nombre": "Taller y Laboratorio",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 72,
+"creditos": 6,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C03",
+"nombre": "Análisis Matemático 1",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": 7,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C04",
+"nombre": "Estructuras Discretas",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": 7,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C05",
+"nombre": "Algoritmos y Estructuras de Datos",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": 7,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C06",
+"nombre": "Álgebra Lineal",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": 7,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C07",
+"nombre": "Física 1",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": 7,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C08",
+"nombre": "Módulo de Inglés",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 48,
+"creditos": 3,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C09",
+"nombre": "Programación Avanzada",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": 7,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C10",
+"nombre": "Electrónica Digital 1",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C11",
+"nombre": "Física 2",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": 7,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C12",
+"nombre": "Análisis Matemático 2",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": 7,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C13",
+"nombre": "Electrónica Digital 2",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C14",
+"nombre": "Electrónica",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 72,
+"creditos": 6,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C15",
+"nombre": "Análisis Matemático 3",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": 7,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C16",
+"nombre": "Probabilidad y Estadística",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 72,
+"creditos": 5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C17",
+"nombre": "Bases de Datos",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 72,
+"creditos": 7,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C18",
+"nombre": "Ingeniería de Software y Hardware",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": 8,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C19",
+"nombre": "Electrónica Digital 3",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": 8,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C20",
+"nombre": "Señales y Sistemas",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": 8,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C21",
+"nombre": "Sistemas de Control 1",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": 8,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C22",
+"nombre": "Programación Concurrente y Paralela",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": 8,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C23",
+"nombre": "Redes de Computadoras",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": 9,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C24",
+"nombre": "Procesamiento de Señales",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C25",
+"nombre": "Calidad de Software y Hardware",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 72,
+"creditos": 6,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C26",
+"nombre": "Sistemas Operativos",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 80,
+"creditos": 8,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C27",
+"nombre": "Sistemas Embebidos",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 80,
+"creditos": 8,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C28",
+"nombre": "Inteligencia Artificial",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 80,
+"creditos": 8,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C29",
+"nombre": "Seguridad Informática",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 80,
+"creditos": 8,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C30",
+"nombre": "Sistemas Distribuidos",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 96,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C31",
+"nombre": "Arquitectura de Computadoras",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 96,
+"creditos": 9,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C32",
+"nombre": "Sistemas de Control 2",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 96,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C33",
+"nombre": "Sistemas Ciberfísicos",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 80,
+"creditos": 8,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C34",
+"nombre": "Sistemas Informáticos",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 80,
+"creditos": 8,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C35",
+"nombre": "Selectiva 1",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 72,
+"creditos": 6,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "C36",
+"nombre": "Selectiva 2",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 72,
+"creditos": 6,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "C37",
+"nombre": "Ingeniería Económica y Legal",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 96,
+"creditos": 6,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C38",
+"nombre": "Higiene y Seguridad",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 72,
+"creditos": 7,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C39",
+"nombre": "Práctica Profesional Integradora",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 300,
+"creditos": 9,
+"correlativas": [],
+"tipo": "pps"
+}
+]
+},
+"UNR|Abogacía": {
+"universidad": "UNR",
+"carrera": "Abogacía",
+"id": "UNR_abogacia",
+"unidad_academica": "Facultad de Derecho",
+"plan": "Plan 2016 (texto ordenado RCS 841/18)",
+"duracion_cuatrimestres": 12,
+"carga_horaria_total": null,
+"modalidad": "presencial",
+"fuente": "https://www.fder.unr.edu.ar/contenidos-grado/ (materias por año del Plan 2016)",
+"notas": "Materias por año tomadas de la página de la Facultad; el PDF del plan está escaneado y no se pudo leer, así que faltan horas y correlativas. Cada materia aparece en el primer cuatrimestre de su año. El Ciclo de Formación Común abarca 11 semestres; el 12.º es el Ciclo de Formación Especial, con una orientación a elección (Derecho Penal, Administrativo, Derechos Humanos y Garantías, Finanzas Públicas y Tributario, Responsabilidad Patrimonial, Empresa, Trabajo y Seguridad Social, Niñez y Vejez, Internacional, Nuevas Perspectivas de la Juridicidad, Teoría Jurídica, o Agrario y Ambiental). Cada orientación tiene una materia de profundización, una de abordaje específico, un taller, la Práctica Profesional y Comunitaria Supervisada y un seminario disciplinar.",
+"materias": [
+{
+"codigo": "A01",
+"nombre": "Introducción a la Filosofía y a las Ciencias Sociales",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A02",
+"nombre": "Historia Constitucional Argentina",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A03",
+"nombre": "Introducción al Derecho",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A04",
+"nombre": "Derecho Constitucional",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A05",
+"nombre": "Derecho Privado Parte General",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A06",
+"nombre": "Taller de Acceso a la Información Jurídica",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A07",
+"nombre": "Derecho de las Obligaciones",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A08",
+"nombre": "Historia del Derecho",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A09",
+"nombre": "Economía Política",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A10",
+"nombre": "Derechos Humanos",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A11",
+"nombre": "Derechos Reales",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A12",
+"nombre": "Derecho de Daños",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A13",
+"nombre": "Finanzas y Derecho Financiero",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A14",
+"nombre": "Derecho Penal I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A15",
+"nombre": "Derecho de los Contratos",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A16",
+"nombre": "Derecho Político",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A17",
+"nombre": "Derecho Tributario",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A18",
+"nombre": "Derecho Procesal I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A19",
+"nombre": "Derecho de la Empresa y del Mercado",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A20",
+"nombre": "Práctica Profesional I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "A21",
+"nombre": "Derecho Agrario",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A22",
+"nombre": "Derecho de las Personas Jurídicas",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A23",
+"nombre": "Derecho Procesal II",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A24",
+"nombre": "Sociología General y del Derecho",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A25",
+"nombre": "Derecho Penal II",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A26",
+"nombre": "Derecho de las Familias",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A27",
+"nombre": "Derecho del Trabajo y de la Seguridad Social",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A28",
+"nombre": "Derecho Ambiental",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A29",
+"nombre": "Derecho del Consumidor",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A30",
+"nombre": "Administración Pública y Derecho Administrativo I",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A31",
+"nombre": "Derecho Procesal III",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A32",
+"nombre": "Políticas Democráticas de Seguridad Ciudadana",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A33",
+"nombre": "Títulos Valores",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A34",
+"nombre": "Práctica Profesional II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "A35",
+"nombre": "Derecho de la Insolvencia",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A36",
+"nombre": "Derecho Administrativo II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A37",
+"nombre": "Derecho Internacional Público",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A38",
+"nombre": "Derecho del Transporte y de la Navegación",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A39",
+"nombre": "Derecho Internacional Privado",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A40",
+"nombre": "Filosofía del Derecho",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A41",
+"nombre": "Derecho de la Integración",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A42",
+"nombre": "Derecho de las Sucesiones",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A43",
+"nombre": "Práctica Profesional III",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "A44",
+"nombre": "Idioma Extranjero",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CFE1",
+"nombre": "CFE: Materia de profundización de la orientación",
+"cuatrimestre": 12,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Ciclo de Formación Especial, según la orientación elegida"
+},
+{
+"codigo": "CFE2",
+"nombre": "CFE: Materia de abordaje específico",
+"cuatrimestre": 12,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Ciclo de Formación Especial, según la orientación elegida"
+},
+{
+"codigo": "CFE3",
+"nombre": "CFE: Taller de la orientación",
+"cuatrimestre": 12,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Ciclo de Formación Especial, según la orientación elegida"
+},
+{
+"codigo": "CFE4",
+"nombre": "CFE: Práctica Profesional y Comunitaria Supervisada",
+"cuatrimestre": 12,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps",
+"requisito": "Ciclo de Formación Especial, según la orientación elegida"
+},
+{
+"codigo": "CFE5",
+"nombre": "CFE: Seminario disciplinar",
+"cuatrimestre": 12,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Ciclo de Formación Especial, según la orientación elegida"
 }
 ]
 }
