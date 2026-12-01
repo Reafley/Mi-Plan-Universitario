@@ -395,7 +395,7 @@ function icsFile(evs){
     for(const [tr,tx] of [['-P6DT15H','Falta una semana'],['-P2DT15H','Faltan 3 días'],['-PT15H','Es mañana']])L.push('BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+icsEsc(tx+': '+e.t),'TRIGGER:'+tr,'END:VALARM');
     L.push('END:VEVENT')}
   L.push('END:VCALENDAR');return L.join('\r\n')}
-function bajarICS(evs){const b=new Blob([icsFile(evs)],{type:'text/calendar'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='mi-plan-recordatorios.ics';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000)}
+async function bajarICS(evs){const txt=icsFile(evs);if(window.claude?.use){try{const dl=await claude.use('downloads');if(dl){await dl.save({filename:'mi-plan-recordatorios.ics',data:txt});return}}catch(x){return}}const b=new Blob([txt],{type:'text/calendar'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='mi-plan-recordatorios.ics';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000)}
 const ETIPOS={examen:'Examen (parcial o final)',insc_final:'Inscripción a examen',insc_mat:'Inscripción a materias'};
 function addEvHTML(){const ms=[...plan.materias].sort((a,b)=>({C:0,R:1}[estado(a)]??2)-({C:0,R:1}[estado(b)]??2));
   return`<details class="addev"${cal?'':' open'}><summary>Agregar una fecha${cal?' que no esté cargada':''}</summary><div class="hrs">
