@@ -16751,7 +16751,25 @@
 "carga_horaria_total": null,
 "modalidad": "presencial",
 "fuente": "face.unt.edu.ar (materias por cuatrimestre y fichas de cada programa, capturas enviadas por Ron el 01/12/2026)",
-"notas": "Materias y cuatrimestres de la página de la Facultad. Horas y precorrelativas tomadas de los programas de cada materia; donde falta el dato, todavía no se cargó. Estadística también tiene un cursado especial en el 1.er cuatrimestre (63 h) para quien ya la tiene regularizada. Hay 2 optativas (4.º y 5.º año) y una Práctica Profesional Supervisada.",
+"notas": "Materias y cuatrimestres de la página de la Facultad. Horas y precorrelativas tomadas de los programas de cada materia; donde falta el dato, todavía no se cargó. Estadística también tiene un cursado especial en el 1.er cuatrimestre (63 h) para quien ya la tiene regularizada. Hay 2 optativas (4.º y 5.º año), cada una se elige de la lista de optativas, y una Práctica Profesional Supervisada. Sin ficha todavía: Sistemas de Información I, Sociedades y Seguros y la Práctica Profesional Supervisada; las de 1.er cuatrimestre no tienen correlativas.",
+"optativas": [
+"Administración y Contabilidad Pública II",
+"Aspectos Tributarios Especiales",
+"Auditoría de la Información Nivel Superior",
+"Comercialización I",
+"Comportamiento Organizacional",
+"Concursos y Práctica Judicial II",
+"Control de Gestión",
+"Costos III - Gestión de Costos",
+"Formulación y Evaluación de Proyectos",
+"Metodología de Investigación en las Ciencias Económicas",
+"Normas Internacionales de Información Financiera",
+"Problemáticas y Proyectos de Desarrollo Social",
+"Seguridad y Control en Sistemas Informáticos",
+"Sistema Administrativo y de Control Interno II",
+"Sistemas de Información II",
+"Temas Especiales de Valuación"
+],
 "materias": [
 {
 "codigo": "C01",
@@ -16820,7 +16838,7 @@
 "nombre": "Epistemología y Lógica",
 "cuatrimestre": 3,
 "anio": 2,
-"horas": null,
+"horas": 72,
 "creditos": null,
 "correlativas": [],
 "tipo": "obligatoria"
@@ -16842,7 +16860,7 @@
 "nombre": "Historia Económica y Social",
 "cuatrimestre": 3,
 "anio": 2,
-"horas": null,
+"horas": 72,
 "creditos": null,
 "correlativas": [],
 "tipo": "obligatoria"
@@ -16934,19 +16952,23 @@
 "nombre": "Teoría Económica Aplicada",
 "cuatrimestre": 6,
 "anio": 3,
-"horas": null,
+"horas": 84,
 "creditos": null,
-"correlativas": [],
+"correlativas": [
+"C11"
+],
 "tipo": "obligatoria"
 },
 {
 "codigo": "C18",
-"nombre": "Costos II",
+"nombre": "Costos II: Presupuestos y Costos para Decisiones",
 "cuatrimestre": 6,
 "anio": 3,
-"horas": null,
+"horas": 90,
 "creditos": null,
-"correlativas": [],
+"correlativas": [
+"C15"
+],
 "tipo": "obligatoria"
 },
 {
@@ -16954,9 +16976,12 @@
 "nombre": "Sistema Administrativo y de Control Interno I",
 "cuatrimestre": 6,
 "anio": 3,
-"horas": null,
+"horas": 96,
 "creditos": null,
-"correlativas": [],
+"correlativas": [
+"C10",
+"C15"
+],
 "tipo": "obligatoria"
 },
 {
@@ -16971,12 +16996,16 @@
 },
 {
 "codigo": "C21",
-"nombre": "Información Financiera Consolidada y Análisis de la Información Financiera",
+"nombre": "Información Financiera Consolidada y Análisis de los Estados Financieros",
 "cuatrimestre": 7,
 "anio": 4,
-"horas": null,
+"horas": 90,
 "creditos": null,
-"correlativas": [],
+"correlativas": [
+"C14",
+"C16",
+"C18"
+],
 "tipo": "obligatoria"
 },
 {
@@ -16984,9 +17013,13 @@
 "nombre": "Finanzas de Empresas I",
 "cuatrimestre": 7,
 "anio": 4,
-"horas": null,
+"horas": 90,
 "creditos": null,
-"correlativas": [],
+"correlativas": [
+"C05",
+"C15",
+"C14"
+],
 "tipo": "obligatoria"
 },
 {
@@ -16994,9 +17027,11 @@
 "nombre": "Derecho Constitucional y Tributario",
 "cuatrimestre": 7,
 "anio": 4,
-"horas": null,
+"horas": 72,
 "creditos": null,
-"correlativas": [],
+"correlativas": [
+"C13"
+],
 "tipo": "obligatoria"
 },
 {
@@ -17004,9 +17039,12 @@
 "nombre": "Auditoría de Gestión",
 "cuatrimestre": 8,
 "anio": 4,
-"horas": null,
+"horas": 84,
 "creditos": null,
-"correlativas": [],
+"correlativas": [
+"C16",
+"C19"
+],
 "tipo": "obligatoria"
 },
 {
@@ -17014,9 +17052,13 @@
 "nombre": "Impuestos Directos",
 "cuatrimestre": 8,
 "anio": 4,
-"horas": null,
+"horas": 90,
 "creditos": null,
-"correlativas": [],
+"correlativas": [
+"C16",
+"C23",
+"C20"
+],
 "tipo": "obligatoria"
 },
 {
@@ -17024,9 +17066,11 @@
 "nombre": "Derecho del Trabajo y la Seguridad Social",
 "cuatrimestre": 8,
 "anio": 4,
-"horas": null,
+"horas": 84,
 "creditos": null,
-"correlativas": [],
+"correlativas": [
+"C13"
+],
 "tipo": "obligatoria"
 },
 {
@@ -17037,16 +17081,19 @@
 "horas": null,
 "creditos": null,
 "correlativas": [],
-"tipo": "optativa"
+"tipo": "optativa",
+"requisito": "Elegir 1 de la lista de optativas"
 },
 {
 "codigo": "C28",
 "nombre": "Auditoría de la Información",
 "cuatrimestre": 9,
 "anio": 5,
-"horas": null,
+"horas": 84,
 "creditos": null,
-"correlativas": [],
+"correlativas": [
+"C24"
+],
 "tipo": "obligatoria"
 },
 {
@@ -17054,9 +17101,11 @@
 "nombre": "Administración y Contabilidad Pública I",
 "cuatrimestre": 9,
 "anio": 5,
-"horas": null,
+"horas": 90,
 "creditos": null,
-"correlativas": [],
+"correlativas": [
+"C08"
+],
 "tipo": "obligatoria"
 },
 {
@@ -17064,9 +17113,12 @@
 "nombre": "Concursos y Práctica Judicial I",
 "cuatrimestre": 9,
 "anio": 5,
-"horas": null,
+"horas": 84,
 "creditos": null,
-"correlativas": [],
+"correlativas": [
+"C26",
+"C25"
+],
 "tipo": "obligatoria"
 },
 {
@@ -17074,9 +17126,12 @@
 "nombre": "Impuestos Indirectos y Tributación sobre el Salario",
 "cuatrimestre": 10,
 "anio": 5,
-"horas": null,
+"horas": 90,
 "creditos": null,
-"correlativas": [],
+"correlativas": [
+"C26",
+"C25"
+],
 "tipo": "obligatoria"
 },
 {
@@ -17097,7 +17152,538 @@
 "horas": null,
 "creditos": null,
 "correlativas": [],
-"tipo": "optativa"
+"tipo": "optativa",
+"requisito": "Elegir 1 de la lista de optativas"
+}
+]
+},
+"UNT|Psicología": {
+"universidad": "UNT",
+"carrera": "Psicología",
+"id": "UNT_lic_psicologia",
+"unidad_academica": "Facultad de Psicología",
+"plan": "Licenciatura en Psicología (plan vigente)",
+"duracion_cuatrimestres": 10,
+"modalidad": "presencial",
+"calendario": "UNT_psicologia",
+"fuente": "Cuadro de asignaturas y correlatividades de la Facultad de Psicología (UNT), capturas enviadas por Ron el 01/12/2026",
+"notas": "Códigos, horas, régimen y correlativas del cuadro oficial. El cuadro no asigna año ni cuatrimestre: este es un recorrido sugerido de 5 años que respeta las correlativas. Las anuales y las de \"2 cuatrimestres\" se muestran en el 1.er cuatrimestre del año (ver requisito). Las correlativas no distinguen regular de aprobada. Las Prácticas Profesionales Supervisadas (dos de 60 h y una de 200 h, de Intervención o en Investigación) no tienen código: los códigos PPS1 a PPS3 son de la app. Optativas de 60 h: ver la lista.",
+"optativas": [
+"Psicoanálisis y Toxicomanías (1.er cuatrimestre)",
+"Salud Pública y Salud Mental II (2.º cuatrimestre)",
+"Contribuciones del Psicoanálisis (Escuela Francesa) (1.er cuatrimestre)",
+"Psicología y Discapacidad (1.er cuatrimestre)",
+"Técnicas de Psicoterapia (2.º cuatrimestre)"
+],
+"materias": [
+{
+"codigo": "10123",
+"nombre": "Integración Universitaria",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 40,
+"creditos": null,
+"correlativas": [],
+"tipo": "ingreso",
+"requisito": "Cuatrimestral"
+},
+{
+"codigo": "10101",
+"nombre": "Introducción a la Psicología",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 120,
+"creditos": null,
+"correlativas": [
+"10123"
+],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "10901",
+"nombre": "Psicología del Curso Vital I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 120,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "10110",
+"nombre": "Psicofisiología",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 120,
+"creditos": null,
+"correlativas": [
+"10123"
+],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "10131",
+"nombre": "Historia de la Psicología",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 60,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "2 cuatrimestres"
+},
+{
+"codigo": "19802",
+"nombre": "Temas de Antropología Cultural en Psicología",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 60,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "2 cuatrimestres"
+},
+{
+"codigo": "19803",
+"nombre": "Problemas Sociológicos en Psicología",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 60,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "1.er cuatrimestre"
+},
+{
+"codigo": "11022",
+"nombre": "Temas de Filosofía y Lógica en Psicología",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 60,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10100",
+"nombre": "Seminario-Taller: Producción de Textos Científicos",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 30,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10112",
+"nombre": "Psicoanálisis (Freud)",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 120,
+"creditos": null,
+"correlativas": [
+"10101"
+],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "10903",
+"nombre": "Psicología del Curso Vital II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 120,
+"creditos": null,
+"correlativas": [
+"10101",
+"10901"
+],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "11101",
+"nombre": "Psicología Social",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 120,
+"creditos": null,
+"correlativas": [
+"10101"
+],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "10802",
+"nombre": "Estadística Aplicada a la Psicología",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 120,
+"creditos": null,
+"correlativas": [
+"10101"
+],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "10805",
+"nombre": "Problemas Epistemológicos en Psicología",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 60,
+"creditos": null,
+"correlativas": [
+"10101"
+],
+"tipo": "obligatoria",
+"requisito": "2 cuatrimestres"
+},
+{
+"codigo": "10902",
+"nombre": "Neurobiología",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 60,
+"creditos": null,
+"correlativas": [
+"10101",
+"10110"
+],
+"tipo": "obligatoria",
+"requisito": "2 cuatrimestres"
+},
+{
+"codigo": "10111",
+"nombre": "Salud Pública / Salud Mental I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 60,
+"creditos": null,
+"correlativas": [
+"10101"
+],
+"tipo": "obligatoria",
+"requisito": "2 cuatrimestres"
+},
+{
+"codigo": "10207",
+"nombre": "Psicopatología I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 60,
+"creditos": null,
+"correlativas": [
+"10101",
+"10110"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10210",
+"nombre": "Evaluación y Diagnóstico Psicológico Infanto-Juvenil",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 120,
+"creditos": null,
+"correlativas": [
+"10901",
+"10207"
+],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "10209",
+"nombre": "Evaluación y Diagnóstico Psicológico Adulto",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 120,
+"creditos": null,
+"correlativas": [
+"10112",
+"10207"
+],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "11102",
+"nombre": "Teorías e Investigaciones en el Campo Grupal y Comunitario",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 120,
+"creditos": null,
+"correlativas": [
+"10112",
+"11101"
+],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "10208",
+"nombre": "Psicopatología II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 120,
+"creditos": null,
+"correlativas": [
+"10112",
+"10207"
+],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "11012",
+"nombre": "Deontología y Ética Profesional",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 120,
+"creditos": null,
+"correlativas": [
+"10112"
+],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "10803",
+"nombre": "Métodos Psicométricos",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 60,
+"creditos": null,
+"correlativas": [
+"10802"
+],
+"tipo": "obligatoria",
+"requisito": "2 cuatrimestres"
+},
+{
+"codigo": "10808",
+"nombre": "Metodología de la Investigación",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 60,
+"creditos": null,
+"correlativas": [
+"10100",
+"10805"
+],
+"tipo": "obligatoria",
+"requisito": "2 cuatrimestres"
+},
+{
+"codigo": "10115",
+"nombre": "Semiosis Social",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 120,
+"creditos": null,
+"correlativas": [
+"10112"
+],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "10114",
+"nombre": "Direcciones Contemporáneas de la Psicología",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 120,
+"creditos": null,
+"correlativas": [
+"10101"
+],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "11103",
+"nombre": "Estrategias de Prevención Psicológica",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 120,
+"creditos": null,
+"correlativas": [
+"10208"
+],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "10214",
+"nombre": "Psicología de la Personalidad",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 120,
+"creditos": null,
+"correlativas": [
+"10208"
+],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "10904",
+"nombre": "Psicología Jurídica",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 120,
+"creditos": null,
+"correlativas": [
+"11012"
+],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "11204",
+"nombre": "Trastornos Psicopatológicos de la Niñez y la Adolescencia",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 60,
+"creditos": null,
+"correlativas": [
+"10902",
+"10207"
+],
+"tipo": "obligatoria",
+"requisito": "1.er cuatrimestre"
+},
+{
+"codigo": "10121",
+"nombre": "Psicología Cognitiva",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 60,
+"creditos": null,
+"correlativas": [
+"10901"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10124",
+"nombre": "Psicología Laboral",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 120,
+"creditos": null,
+"correlativas": [
+"11102",
+"11012"
+],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "10215",
+"nombre": "Orientación Vocacional",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 120,
+"creditos": null,
+"correlativas": [
+"11102",
+"11012"
+],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "11105",
+"nombre": "Psicología Educacional",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 120,
+"creditos": null,
+"correlativas": [
+"10901",
+"11102",
+"11012"
+],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "10809",
+"nombre": "Psicología Clínica",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 60,
+"creditos": null,
+"correlativas": [
+"11012",
+"10214"
+],
+"tipo": "obligatoria",
+"requisito": "1.er cuatrimestre"
+},
+{
+"codigo": "10812",
+"nombre": "Psicología Clínica en la Niñez y la Adolescencia",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 60,
+"creditos": null,
+"correlativas": [
+"10112",
+"10208"
+],
+"tipo": "obligatoria",
+"requisito": "2 cuatrimestres"
+},
+{
+"codigo": "PPS1",
+"nombre": "PPS en Evaluación y Diagnóstico Psicológico Infanto-Juvenil",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 60,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps",
+"requisito": "2 cuatrimestres"
+},
+{
+"codigo": "PPS2",
+"nombre": "PPS en Evaluación y Diagnóstico Psicológico Adulto",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 60,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps",
+"requisito": "2 cuatrimestres"
+},
+{
+"codigo": "PPS3",
+"nombre": "PPS de Intervención o en Investigación",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 200,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps",
+"requisito": "Anual"
+},
+{
+"codigo": "OPT",
+"nombre": "Optativa",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 60,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Elegir de la lista de optativas"
 }
 ]
 }
