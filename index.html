@@ -180,7 +180,7 @@ kbd{font:600 11px ui-monospace,monospace;border:1px solid var(--line);border-bot
 .tools{align-items:flex-end;padding:12px max(5vw,16px) 0;gap:0 16px;position:sticky}
 .tabs{display:flex;flex-wrap:nowrap!important;gap:3px;background:none!important;padding:0!important;border-radius:0!important;margin-bottom:-1px;overflow-x:auto;scrollbar-width:none;max-width:100%}
 .tabs button{position:relative;flex:none;min-height:46px;padding:4px 20px 0!important;border:1px solid var(--line)!important;border-bottom:0!important;border-radius:14px 14px 0 0!important;background:var(--tt)!important;color:var(--mut);font-weight:600;box-shadow:none!important;transform:translateY(6px);transition:transform .15s,background .15s}
-.tabs button::before{content:'';position:absolute;left:12px;right:12px;top:-1px;height:5px;border-radius:0 0 5px 5px;background:var(--ta)}
+.tabs button{overflow:hidden;border-top-color:var(--ta)!important}.tabs button::before{content:'';position:absolute;left:0;right:0;top:0;height:4px;background:var(--ta);pointer-events:none}
 .tabs button:hover{transform:translateY(2px)}
 .tabs button[aria-pressed=true]{background:var(--bg)!important;color:var(--ink);transform:none;z-index:1;min-height:52px}
 .tabs [data-v=mapa]{--ta:var(--ok);--tt:var(--okt)}.tabs [data-v=lista]{--ta:var(--cel);--tt:var(--celt)}.tabs [data-v=fechas]{--ta:var(--pk);--tt:var(--pkt)}.tabs [data-v=semana]{--ta:var(--rd);--tt:light-dark(#fdecec,#33191a)}

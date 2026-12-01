@@ -12574,5 +12574,2600 @@
 "requisito": "Requiere 300 h de optativas"
 }
 ]
+},
+"UBA|Medicina": {
+"universidad": "UBA",
+"carrera": "Medicina",
+"id": "UBA_medicina",
+"unidad_academica": "Facultad de Medicina",
+"plan": "Res. (CS) 2861/92",
+"duracion_cuatrimestres": 14,
+"carga_horaria_total": null,
+"modalidad": "presencial",
+"fuente": "Cuadro de correlatividades de la Facultad de Medicina (UBA), capturas enviadas por Ron el 01/12/2026",
+"notas": "Materias y correlativas del cuadro oficial del plan 2861/92; no trae horas. El plan agrupa por ciclos y años: el cuatrimestre de cada materia del Ciclo Clínico es un recorrido sugerido que respeta las correlativas. Para inscribirse al Ciclo Clínico hay que tener aprobado todo el Ciclo Biomédico, salvo Microbiología, Parasitología e Inmunología (que se cursa en el 1.º semestre de 3.º año y en el 1.º del Ciclo Clínico). \"Medicina A\" es Medicina 1. Bioética II se cursa durante el Ciclo Clínico. Asignaturas electivas (Bioinformática, Inglés, Metodología de la Investigación) en cualquier ciclo.",
+"materias": [
+{
+"codigo": "CBC1",
+"nombre": "Química",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "CBC2",
+"nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "CBC3",
+"nombre": "Introducción al Pensamiento Científico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "CBC4",
+"nombre": "Matemática",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "CBC5",
+"nombre": "Física e Introducción a la Biofísica",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "CBC6",
+"nombre": "Biología e Introducción a la Biología Celular",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "ANA",
+"nombre": "Anatomía",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"CBC1",
+"CBC2",
+"CBC3",
+"CBC4",
+"CBC5",
+"CBC6"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"CBC1",
+"CBC2",
+"CBC3",
+"CBC4",
+"CBC5",
+"CBC6"
+]
+},
+{
+"codigo": "HIS",
+"nombre": "Histología, Biología Celular, Embriología y Genética",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"CBC1",
+"CBC2",
+"CBC3",
+"CBC4",
+"CBC5",
+"CBC6"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"CBC1",
+"CBC2",
+"CBC3",
+"CBC4",
+"CBC5",
+"CBC6"
+]
+},
+{
+"codigo": "SME",
+"nombre": "Salud Mental",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"CBC1",
+"CBC2",
+"CBC3",
+"CBC4",
+"CBC5",
+"CBC6"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"CBC1",
+"CBC2",
+"CBC3",
+"CBC4",
+"CBC5",
+"CBC6"
+]
+},
+{
+"codigo": "BIO1",
+"nombre": "Bioética I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"CBC1",
+"CBC2",
+"CBC3",
+"CBC4",
+"CBC5",
+"CBC6"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"CBC1",
+"CBC2",
+"CBC3",
+"CBC4",
+"CBC5",
+"CBC6"
+]
+},
+{
+"codigo": "MF1",
+"nombre": "Medicina Familiar I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"CBC1",
+"CBC2",
+"CBC3",
+"CBC4",
+"CBC5",
+"CBC6"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"CBC1",
+"CBC2",
+"CBC3",
+"CBC4",
+"CBC5",
+"CBC6"
+]
+},
+{
+"codigo": "QB",
+"nombre": "Química Biológica",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"ANA",
+"HIS"
+],
+"tipo": "obligatoria",
+"requisito": "Para rendir: Anatomía e Histología aprobadas",
+"correlativas_regular": [
+"ANA"
+],
+"correlativas_aprobada": [
+"HIS"
+]
+},
+{
+"codigo": "FIS",
+"nombre": "Fisiología y Biofísica",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"ANA",
+"HIS"
+],
+"tipo": "obligatoria",
+"requisito": "Para rendir: Anatomía e Histología aprobadas",
+"correlativas_regular": [
+"ANA"
+],
+"correlativas_aprobada": [
+"HIS"
+]
+},
+{
+"codigo": "MIC",
+"nombre": "Microbiología, Parasitología e Inmunología",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"FIS",
+"QB"
+],
+"tipo": "obligatoria",
+"requisito": "Para rendir: Química Biológica y Fisiología aprobadas. Se cursa en el 1.º semestre de 3.º año y en el 1.º del Ciclo Clínico",
+"correlativas_regular": [
+"FIS"
+],
+"correlativas_aprobada": [
+"QB"
+]
+},
+{
+"codigo": "PAT1",
+"nombre": "Patología I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"QB",
+"FIS"
+],
+"tipo": "obligatoria",
+"requisito": "Para rendir: Química Biológica y Fisiología aprobadas. Requisito para entrar al Ciclo Clínico",
+"correlativas_regular": [
+"QB"
+],
+"correlativas_aprobada": [
+"FIS"
+]
+},
+{
+"codigo": "FAR1",
+"nombre": "Farmacología I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"FIS",
+"QB"
+],
+"tipo": "obligatoria",
+"requisito": "Requisito para entrar al Ciclo Clínico",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"FIS",
+"QB"
+]
+},
+{
+"codigo": "MED1",
+"nombre": "Medicina 1 (Semiología-Fisiopatología)",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"MIC",
+"FAR1",
+"PAT1"
+],
+"tipo": "obligatoria",
+"requisito": "Haber cursado el 1.º cuatrimestre de Microbiología. Para rendir: Microbiología aprobada",
+"correlativas_regular": [
+"MIC"
+],
+"correlativas_aprobada": [
+"FAR1",
+"PAT1"
+]
+},
+{
+"codigo": "PAT2",
+"nombre": "Patología II",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"MIC",
+"FAR1",
+"PAT1"
+],
+"tipo": "obligatoria",
+"requisito": "Haber cursado el 1.º cuatrimestre de Microbiología",
+"correlativas_regular": [
+"MIC"
+],
+"correlativas_aprobada": [
+"FAR1",
+"PAT1"
+]
+},
+{
+"codigo": "SP1",
+"nombre": "Salud Pública I",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"MIC",
+"FAR1",
+"PAT1"
+],
+"tipo": "obligatoria",
+"requisito": "Haber cursado el 1.º cuatrimestre de Microbiología",
+"correlativas_regular": [
+"MIC"
+],
+"correlativas_aprobada": [
+"FAR1",
+"PAT1"
+]
+},
+{
+"codigo": "FAR2",
+"nombre": "Farmacología II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"MED1"
+],
+"tipo": "obligatoria",
+"requisito": "Regularidad de Medicina 1 para cursar y para rendir"
+},
+{
+"codigo": "SP2",
+"nombre": "Salud Pública II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"SP1"
+],
+"tipo": "obligatoria",
+"requisito": "Para rendir: Salud Pública I aprobada"
+},
+{
+"codigo": "MED2",
+"nombre": "Medicina 2 (Medicina Interna)",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"MED1",
+"PAT2"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"MED1",
+"PAT2"
+]
+},
+{
+"codigo": "NUT",
+"nombre": "Nutrición",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"MED1",
+"PAT2"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"MED1",
+"PAT2"
+]
+},
+{
+"codigo": "DXI",
+"nombre": "Diagnóstico por Imágenes",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"MED1",
+"PAT2"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"MED1",
+"PAT2"
+]
+},
+{
+"codigo": "DER",
+"nombre": "Dermatología",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"MED1",
+"PAT2"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"MED1",
+"PAT2"
+]
+},
+{
+"codigo": "PSQ",
+"nombre": "Psiquiatría",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"MED1",
+"PAT2"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"MED1",
+"PAT2"
+]
+},
+{
+"codigo": "INF",
+"nombre": "Infectología",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"MED1",
+"PAT2"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"MED1",
+"PAT2"
+]
+},
+{
+"codigo": "NEU",
+"nombre": "Neumonología",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"MED1",
+"PAT2"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"MED1",
+"PAT2"
+]
+},
+{
+"codigo": "NRL",
+"nombre": "Neurología",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"MED1",
+"PAT2"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"MED1",
+"PAT2"
+]
+},
+{
+"codigo": "TOX",
+"nombre": "Toxicología",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"MED1",
+"PAT2"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"MED1",
+"PAT2"
+]
+},
+{
+"codigo": "MLEG",
+"nombre": "Medicina Legal - Deontología Médica",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"PSQ"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"PSQ"
+]
+},
+{
+"codigo": "BIO2",
+"nombre": "Bioética II",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"BIO1"
+],
+"tipo": "obligatoria",
+"requisito": "Estar cursando el Ciclo Clínico",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"BIO1"
+]
+},
+{
+"codigo": "CIR",
+"nombre": "Cirugía General",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"MED1",
+"PAT2"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"MED1",
+"PAT2"
+]
+},
+{
+"codigo": "URO",
+"nombre": "Urología",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"MED1",
+"PAT2"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"MED1",
+"PAT2"
+]
+},
+{
+"codigo": "ORT",
+"nombre": "Ortopedia-Traumatología",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"MED1",
+"PAT2"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"MED1",
+"PAT2"
+]
+},
+{
+"codigo": "OFT",
+"nombre": "Oftalmología",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"MED1",
+"PAT2"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"MED1",
+"PAT2"
+]
+},
+{
+"codigo": "ORL",
+"nombre": "Otorrinolaringología",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"MED1",
+"PAT2"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"MED1",
+"PAT2"
+]
+},
+{
+"codigo": "NCX",
+"nombre": "Neurocirugía",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"MED1",
+"PAT2"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"MED1",
+"PAT2"
+]
+},
+{
+"codigo": "OBS",
+"nombre": "Obstetricia",
+"cuatrimestre": 12,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"MED1",
+"PAT2"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"MED1",
+"PAT2"
+]
+},
+{
+"codigo": "GIN",
+"nombre": "Ginecología",
+"cuatrimestre": 12,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"MED1",
+"PAT2"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"MED1",
+"PAT2"
+]
+},
+{
+"codigo": "PED",
+"nombre": "Pediatría",
+"cuatrimestre": 12,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"MED1",
+"PAT2"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"MED1",
+"PAT2"
+]
+},
+{
+"codigo": "IAR1",
+"nombre": "Internado: Medicina",
+"cuatrimestre": 13,
+"anio": 7,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps",
+"requisito": "Ciclo Internado Anual Rotatorio, al terminar el Ciclo Clínico"
+},
+{
+"codigo": "IAR2",
+"nombre": "Internado: Cirugía",
+"cuatrimestre": 13,
+"anio": 7,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps",
+"requisito": "Ciclo Internado Anual Rotatorio"
+},
+{
+"codigo": "IAR3",
+"nombre": "Internado: Tocoginecología",
+"cuatrimestre": 13,
+"anio": 7,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps",
+"requisito": "Ciclo Internado Anual Rotatorio"
+},
+{
+"codigo": "IAR4",
+"nombre": "Internado: Pediatría",
+"cuatrimestre": 14,
+"anio": 7,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps",
+"requisito": "Ciclo Internado Anual Rotatorio"
+},
+{
+"codigo": "IAR5",
+"nombre": "Internado: Salud Mental",
+"cuatrimestre": 14,
+"anio": 7,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps",
+"requisito": "Ciclo Internado Anual Rotatorio"
+},
+{
+"codigo": "IAR6",
+"nombre": "Internado: Atención Primaria en Áreas Programáticas (Medicina Familiar 2.º parte, Terapia y Urgencias)",
+"cuatrimestre": 14,
+"anio": 7,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps",
+"requisito": "Ciclo Internado Anual Rotatorio"
+},
+{
+"codigo": "EL1",
+"nombre": "Electiva: Bioinformática",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "En cualquier ciclo"
+},
+{
+"codigo": "EL2",
+"nombre": "Electiva: Inglés",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "En cualquier ciclo"
+},
+{
+"codigo": "EL3",
+"nombre": "Electiva: Metodología de la Investigación",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "En cualquier ciclo"
+}
+]
+},
+"UBA|Contador Público": {
+"universidad": "UBA",
+"carrera": "Contador Público",
+"id": "UBA_contador",
+"unidad_academica": "Facultad de Ciencias Económicas",
+"plan": "Plan 1997 (Res. CS 2210/03 para electivas y optativas)",
+"duracion_cuatrimestres": 8,
+"carga_horaria_total": 2808,
+"modalidad": "presencial",
+"fuente": "Plan de estudios de la Facultad de Ciencias Económicas (UBA), capturas enviadas por Ron el 01/12/2026",
+"notas": "Códigos, horas y requisitos previos del plan oficial (carga total 2808 h, 1025 de práctica). El primer tramo del Ciclo de Formación General es el CBC; para empezar el Segundo Tramo hay que tener aprobado todo el CBC. El plan no asigna cuatrimestres: este es un recorrido sugerido que respeta los requisitos. Se cursa 1 electiva u optativa de 72 h. Electivas (conjuntos cerrados): Poder Económico y Derechos Humanos, Administración de la Salud, Gestión en la Economía Social, Finanzas Públicas, Seminario de Sindicatura Concursal, Planeamiento y Control Presupuestario, Derecho de Seguros, Administración Pública, Economía y Delito, Contabilidad Financiera Superior. Optativas (oferta variable, vigentes en 2026): por ejemplo Analítica de Datos, Auditoría de Sistemas de Información, Fintech, Pagos Digitales y Criptoactivos, Gestión de la Inteligencia Artificial, Negociación, Oratoria, Tributación en el Sector Agropecuario.",
+"materias": [
+{
+"codigo": "241",
+"nombre": "Análisis Matemático I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 108,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "242",
+"nombre": "Economía",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 72,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "243",
+"nombre": "Sociología",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 72,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "244",
+"nombre": "Metodología de las Ciencias Sociales",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 72,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "245",
+"nombre": "Álgebra",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 72,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "246",
+"nombre": "Historia Económica y Social General",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 72,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "247",
+"nombre": "Teoría Contable",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 108,
+"creditos": null,
+"correlativas": [
+"241",
+"242",
+"243",
+"244",
+"245",
+"246"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"241",
+"242",
+"243",
+"244",
+"245",
+"246"
+]
+},
+{
+"codigo": "248",
+"nombre": "Estadística I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 108,
+"creditos": null,
+"correlativas": [
+"241",
+"242",
+"243",
+"244",
+"245",
+"246"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"241",
+"242",
+"243",
+"244",
+"245",
+"246"
+]
+},
+{
+"codigo": "249",
+"nombre": "Historia Económica y Social Argentina",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"241",
+"242",
+"243",
+"244",
+"245",
+"246"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"241",
+"242",
+"243",
+"244",
+"245",
+"246"
+]
+},
+{
+"codigo": "250",
+"nombre": "Microeconomía I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"241",
+"242",
+"243",
+"244",
+"245",
+"246"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"241",
+"242",
+"243",
+"244",
+"245",
+"246"
+]
+},
+{
+"codigo": "251",
+"nombre": "Instituciones de Derecho Público",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"241",
+"242",
+"243",
+"244",
+"245",
+"246"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"241",
+"242",
+"243",
+"244",
+"245",
+"246"
+]
+},
+{
+"codigo": "252",
+"nombre": "Administración General",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"241",
+"242",
+"243",
+"244",
+"245",
+"246"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"241",
+"242",
+"243",
+"244",
+"245",
+"246"
+]
+},
+{
+"codigo": "1359",
+"nombre": "Derecho Económico",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 72,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "278",
+"nombre": "Macroeconomía y Política Económica",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 108,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "274",
+"nombre": "Sistemas Administrativos",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"252"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "276",
+"nombre": "Cálculo Financiero",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"248"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "351",
+"nombre": "Sistemas Contables",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 108,
+"creditos": null,
+"correlativas": [
+"247"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "353",
+"nombre": "Sistemas de Costos",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"247"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "273",
+"nombre": "Instituciones de Derecho Privado",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"1359"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "275",
+"nombre": "Tecnología de la Información",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 108,
+"creditos": null,
+"correlativas": [
+"274"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "279",
+"nombre": "Administración Financiera",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 108,
+"creditos": null,
+"correlativas": [
+"276"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1352",
+"nombre": "Contabilidad Financiera",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 108,
+"creditos": null,
+"correlativas": [
+"351",
+"353"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "362",
+"nombre": "Gestión y Costos para Contadores",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 108,
+"creditos": null,
+"correlativas": [
+"353"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "354",
+"nombre": "Derecho del Trabajo y la Seguridad Social",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"251",
+"1359"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "356",
+"nombre": "Teoría y Técnica Impositiva I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 108,
+"creditos": null,
+"correlativas": [
+"251",
+"1352"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1330",
+"nombre": "Contabilidad Social y Ambiental",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 36,
+"creditos": null,
+"correlativas": [
+"1352"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1374",
+"nombre": "Contabilidad Gubernamental y Control de Gestión",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"278",
+"1352"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1360",
+"nombre": "Derecho Crediticio, Bursátil e Insolvencia",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"273",
+"354"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "355",
+"nombre": "Auditoría",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 108,
+"creditos": null,
+"correlativas": [
+"362",
+"1352"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "357",
+"nombre": "Teoría y Técnica Impositiva II",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 108,
+"creditos": null,
+"correlativas": [
+"356"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1358",
+"nombre": "Taller de Actuación Profesional Judicial",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"355",
+"1360"
+],
+"tipo": "pps"
+},
+{
+"codigo": "1361",
+"nombre": "Taller de Práctica Profesional en Organizaciones",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 108,
+"creditos": null,
+"correlativas": [
+"273",
+"279",
+"355",
+"1330"
+],
+"tipo": "pps"
+},
+{
+"codigo": "ELEC",
+"nombre": "Electiva u optativa",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 72,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Ver opciones en las notas"
+}
+]
+},
+"UNC|Medicina": {
+"universidad": "UNC",
+"carrera": "Medicina",
+"id": "UNC_medicina",
+"unidad_academica": "Facultad de Ciencias Médicas",
+"plan": "Plan de estudios por áreas (revisión 2024)",
+"duracion_cuatrimestres": 12,
+"carga_horaria_total": 6075,
+"modalidad": "presencial",
+"fuente": "https://fcm.unc.edu.ar/carrera-de-medicina/ (materias por año, capturas enviadas por Ron el 01/12/2026) y https://fcm.unc.edu.ar/wp-content/uploads/2024/10/PROGRAMAS-2024.pdf (carga total)",
+"notas": "Materias por año tomadas de la página de la Facultad; no publica correlatividades, por eso el mapa no muestra flechas. La carrera se organiza por áreas y casi todas las materias son anuales: cada una aparece en el primer cuatrimestre de su año. Clínica Médica y Clínica Quirúrgica se dictan en varias unidades hospitalarias (UHMI/UHC), acá van como una sola materia. Inglés Médico I, II y III (obligatorios) y los 4 Módulos Optativos se pueden cursar en cualquiera de los primeros cinco años. 6.º año: Práctica Final Obligatoria. Horas por materia: Anatomía 200, Bioquímica 150, Biología Celular 150, Fisiología 200 (programas 2024).",
+"materias": [
+{
+"codigo": "CONEUM",
+"nombre": "Ciclo de Orientación y Nivelación al Estudio Universitario en Medicina",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 200,
+"creditos": null,
+"correlativas": [],
+"tipo": "ingreso"
+},
+{
+"codigo": "ANA",
+"nombre": "Anatomía Normal",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 200,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "BQ",
+"nombre": "Bioquímica y Biología Molecular",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 150,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MANT",
+"nombre": "Medicina Antropológica",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SC1",
+"nombre": "Salud Comunitaria I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IMB",
+"nombre": "Informática Médica Básica",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ING1",
+"nombre": "Inglés Médico I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Se puede cursar en cualquiera de los primeros cinco años"
+},
+{
+"codigo": "FIS",
+"nombre": "Fisiología Humana",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 200,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FBM",
+"nombre": "Física Biomédica",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "BCH",
+"nombre": "Biología Celular, Histología y Embriología",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 150,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MPS",
+"nombre": "Medicina Psicosocial",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SC2",
+"nombre": "Salud Comunitaria II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IIC",
+"nombre": "Introducción a la Investigación Científica",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ING2",
+"nombre": "Inglés Médico II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Se puede cursar en cualquiera de los primeros cinco años"
+},
+{
+"codigo": "PAT",
+"nombre": "Patología",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SEM",
+"nombre": "Semiología",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "BVM",
+"nombre": "Bacteriología y Virología Médica",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PYM",
+"nombre": "Parasitología y Micología",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FG",
+"nombre": "Farmacología General",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SC3",
+"nombre": "Salud Comunitaria III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TI1",
+"nombre": "Taller de Integración I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ING3",
+"nombre": "Inglés Médico III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Se puede cursar en cualquiera de los primeros cinco años"
+},
+{
+"codigo": "CM1",
+"nombre": "Clínica Médica I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CQ1",
+"nombre": "Clínica Quirúrgica I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CDER",
+"nombre": "Clínica Dermatológica",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "COFT",
+"nombre": "Clínica Oftalmológica",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CNEU",
+"nombre": "Clínica Neurológica",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SM",
+"nombre": "Salud Mental",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DXI",
+"nombre": "Diagnóstico por Imágenes",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CGIN",
+"nombre": "Clínica Ginecológica",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MPS1",
+"nombre": "Medicina Preventiva y Social I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CINF1",
+"nombre": "Clínica Infectológica I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FA1",
+"nombre": "Farmacología Aplicada I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IMC",
+"nombre": "Informática Médica Clínica",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPT",
+"nombre": "Módulos optativos (4)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "4 módulos, en cualquiera de los primeros cinco años"
+},
+{
+"codigo": "CM2",
+"nombre": "Clínica Médica II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CQ2",
+"nombre": "Clínica Quirúrgica II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CORL",
+"nombre": "Clínica ORL",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CURO",
+"nombre": "Clínica Urológica",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CINF2",
+"nombre": "Clínica Infectológica II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TYO",
+"nombre": "Traumatología y Ortopedia",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "COBS",
+"nombre": "Clínica Obstétrica y Perinatología",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CPED",
+"nombre": "Clínica Pediátrica, Neonatológica y de la Adolescencia",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FA2",
+"nombre": "Farmacología Aplicada II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MPS2",
+"nombre": "Medicina Preventiva y Social II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MLT",
+"nombre": "Medicina Legal y Toxicológica",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TI2",
+"nombre": "Taller de Integración II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PFO",
+"nombre": "Práctica Final Obligatoria",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps",
+"requisito": "6.º año"
+}
+]
+},
+"UNC|Abogacía": {
+"universidad": "UNC",
+"carrera": "Abogacía",
+"id": "UNC_abogacia",
+"unidad_academica": "Facultad de Derecho",
+"plan": "Régimen de correlatividades Res. HCD 2/06",
+"duracion_cuatrimestres": 12,
+"carga_horaria_total": null,
+"modalidad": "presencial",
+"fuente": "Organigrama del Sistema de Correlatividades, Res. HCD 2/06 (PDF enviado por Ron el 01/12/2026)",
+"notas": "Materias, semestres y correlativas del organigrama oficial; no trae horas. Para cursar se pide la correlativa regular y, entre paréntesis en el original, otras aprobadas. Correlatividad horizontal: desde el 6.º semestre, para cursar hay que tener aprobado completo un semestre anterior (ver cada materia). Los nombres se completaron a partir de las abreviaturas del cuadro. IECA es el curso inicial.",
+"materias": [
+{
+"codigo": "100",
+"nombre": "IECA",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "ingreso"
+},
+{
+"codigo": "101",
+"nombre": "Derecho Romano",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"100"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "102",
+"nombre": "Problemas del Conocimiento",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"100"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "103",
+"nombre": "Introducción al Derecho",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"100"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "104",
+"nombre": "Derecho Constitucional",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"103",
+"100"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"103"
+],
+"correlativas_aprobada": [
+"100"
+]
+},
+{
+"codigo": "105",
+"nombre": "Derecho Privado I",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"103",
+"100"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"103"
+],
+"correlativas_aprobada": [
+"100"
+]
+},
+{
+"codigo": "106",
+"nombre": "Derecho Penal I",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"103",
+"100"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"103"
+],
+"correlativas_aprobada": [
+"100"
+]
+},
+{
+"codigo": "107",
+"nombre": "Derecho Privado II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"105",
+"103"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"105"
+],
+"correlativas_aprobada": [
+"103"
+]
+},
+{
+"codigo": "108",
+"nombre": "Teoría General del Proceso",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"102",
+"104",
+"103"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"102",
+"104"
+],
+"correlativas_aprobada": [
+"103"
+]
+},
+{
+"codigo": "109",
+"nombre": "Derecho Penal II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"106",
+"103"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"106"
+],
+"correlativas_aprobada": [
+"103"
+]
+},
+{
+"codigo": "110",
+"nombre": "Derecho Privado III",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"107",
+"105"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"107"
+],
+"correlativas_aprobada": [
+"105"
+]
+},
+{
+"codigo": "111",
+"nombre": "Derecho Público Provincial",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"104",
+"103"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"104"
+],
+"correlativas_aprobada": [
+"103"
+]
+},
+{
+"codigo": "112",
+"nombre": "Derecho Procesal Penal",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"108",
+"109",
+"102",
+"104",
+"106"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"108",
+"109"
+],
+"correlativas_aprobada": [
+"102",
+"104",
+"106"
+]
+},
+{
+"codigo": "113",
+"nombre": "Taller de Jurisprudencia I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"105",
+"106",
+"103"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"105",
+"106"
+],
+"correlativas_aprobada": [
+"103"
+]
+},
+{
+"codigo": "114",
+"nombre": "Derecho Privado IV",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"110",
+"107"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"110"
+],
+"correlativas_aprobada": [
+"107"
+]
+},
+{
+"codigo": "115",
+"nombre": "Derecho Administrativo",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"105",
+"111",
+"104"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"105",
+"111"
+],
+"correlativas_aprobada": [
+"104"
+]
+},
+{
+"codigo": "116",
+"nombre": "Derecho Procesal Civil",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"107",
+"108",
+"102",
+"104",
+"105"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"107",
+"108"
+],
+"correlativas_aprobada": [
+"102",
+"104",
+"105"
+]
+},
+{
+"codigo": "117",
+"nombre": "Derecho Privado V",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"114",
+"110"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"114"
+],
+"correlativas_aprobada": [
+"110"
+]
+},
+{
+"codigo": "118",
+"nombre": "Derecho Procesal Constitucional",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"108",
+"111",
+"102",
+"104"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"108",
+"111"
+],
+"correlativas_aprobada": [
+"102",
+"104"
+]
+},
+{
+"codigo": "119",
+"nombre": "Derecho Procesal Administrativo",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"108",
+"115",
+"111"
+],
+"tipo": "obligatoria",
+"requisito": "1.º semestre aprobado completo",
+"correlativas_regular": [
+"108",
+"115"
+],
+"correlativas_aprobada": [
+"111"
+]
+},
+{
+"codigo": "120",
+"nombre": "Derecho Laboral",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"104",
+"110",
+"107"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"104",
+"110"
+],
+"correlativas_aprobada": [
+"107"
+]
+},
+{
+"codigo": "121",
+"nombre": "Taller de Jurisprudencia II",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"113",
+"105",
+"106"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"113"
+],
+"correlativas_aprobada": [
+"105",
+"106"
+]
+},
+{
+"codigo": "122",
+"nombre": "Derecho Privado VI",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"117",
+"114"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"117"
+],
+"correlativas_aprobada": [
+"114"
+]
+},
+{
+"codigo": "123",
+"nombre": "Derecho Político",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"115",
+"111"
+],
+"tipo": "obligatoria",
+"requisito": "2.º semestre aprobado completo",
+"correlativas_regular": [
+"115"
+],
+"correlativas_aprobada": [
+"111"
+]
+},
+{
+"codigo": "124",
+"nombre": "Sociología",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "125",
+"nombre": "Práctica Profesional I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "126",
+"nombre": "Derecho Privado VII",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"122",
+"117"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"122"
+],
+"correlativas_aprobada": [
+"117"
+]
+},
+{
+"codigo": "127",
+"nombre": "Filosofía",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"102"
+],
+"tipo": "obligatoria",
+"requisito": "3.º semestre aprobado completo"
+},
+{
+"codigo": "128",
+"nombre": "Economía",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "129",
+"nombre": "Derecho Privado VIII",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"122",
+"117"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"122"
+],
+"correlativas_aprobada": [
+"117"
+]
+},
+{
+"codigo": "130",
+"nombre": "Derecho Concursal",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"126",
+"129",
+"122"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"126",
+"129"
+],
+"correlativas_aprobada": [
+"122"
+]
+},
+{
+"codigo": "131",
+"nombre": "Historia",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"101"
+],
+"tipo": "obligatoria",
+"requisito": "4.º semestre aprobado completo"
+},
+{
+"codigo": "132",
+"nombre": "Teoría del Conflicto",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"112",
+"116",
+"124",
+"127"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "133",
+"nombre": "Opcional I",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "134",
+"nombre": "Derecho Internacional Público",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"123"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "135",
+"nombre": "Ética",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"127"
+],
+"tipo": "obligatoria",
+"requisito": "5.º semestre aprobado completo"
+},
+{
+"codigo": "136",
+"nombre": "Opcional II",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "137",
+"nombre": "Práctica Profesional II",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"125"
+],
+"tipo": "pps"
+},
+{
+"codigo": "138",
+"nombre": "Derecho Internacional Privado",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"134",
+"123"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"134"
+],
+"correlativas_aprobada": [
+"123"
+]
+},
+{
+"codigo": "139",
+"nombre": "Derecho Tributario",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"119",
+"128"
+],
+"tipo": "obligatoria",
+"requisito": "6.º semestre aprobado completo"
+},
+{
+"codigo": "140",
+"nombre": "Opcional III",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "141",
+"nombre": "Derecho de los Recursos Naturales",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"115",
+"117",
+"128"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "142",
+"nombre": "Derecho de la Navegación",
+"cuatrimestre": 12,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"130",
+"126",
+"129"
+],
+"tipo": "obligatoria",
+"requisito": "7.º semestre aprobado completo",
+"correlativas_regular": [
+"130"
+],
+"correlativas_aprobada": [
+"126",
+"129"
+]
+},
+{
+"codigo": "143",
+"nombre": "Opcional IV",
+"cuatrimestre": 12,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "144",
+"nombre": "Práctica Profesional III",
+"cuatrimestre": 12,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"137"
+],
+"tipo": "pps"
+}
+]
 }
 }
