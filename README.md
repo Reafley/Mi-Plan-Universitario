@@ -2,7 +2,7 @@
 
 App para estudiantes de universidades argentinas: plan por cuatrimestre, mapa de correlativas, notas y promedio, fechas de inscripción y semana de cursada.
 
-Sitio: https://reafley.github.io/mi-plan/
+Sitio: https://reafley.github.io/Mi-Plan/
 
 - `index.html`: toda la app.
 - `planes.json`, `catalogo.json`, `calendarios.json`: datos de carreras, planes y calendarios.
