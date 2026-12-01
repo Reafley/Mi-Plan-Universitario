@@ -16325,5 +16325,780 @@
 "requisito": "Ciclo de Formación Especial, según la orientación elegida"
 }
 ]
+},
+"UNT|Abogacía": {
+"universidad": "UNT",
+"carrera": "Abogacía",
+"id": "UNT_abogacia",
+"unidad_academica": "Facultad de Derecho y Ciencias Sociales",
+"plan": "Plan 2023",
+"duracion_cuatrimestres": 12,
+"carga_horaria_total": null,
+"modalidad": "presencial",
+"fuente": "Cuadro de Estructura Curricular Cronológica del Plan de Estudios de Abogacía (UNT), captura enviada por Ron el 01/12/2026",
+"notas": "Materias y cuatrimestres del cuadro oficial de estructura curricular; el cuadro no trae correlatividades ni horas, por eso el mapa no muestra flechas. Destrezas V: Práctica Profesional Aplicada ocupa todo 6.º año. Optativas I y II se eligen entre Derecho Romano, Práctica Constitucional, Sistemas Electorales y Derecho Electoral, Pensamiento Político Contemporáneo y Teoría de la Democracia, Derecho Estado y Sociedad, Derecho de las Nuevas Tecnologías y Bioderecho en el Siglo XXI, Criminología, Ejecución de Sentencia y Régimen Penal Juvenil, Análisis y Redacción de Cláusulas Contractuales. Optativas III, IV y V, entre Ética Aplicada a la Práctica Jurídica, Técnicas de Mediación y Negociación, Feminismos Jurídicos, Derecho de Daños, Mercado de Capitales, Sociología Jurídica, Organizaciones y Teoría de la Decisión, Herramientas para la Enseñanza del Derecho, Defensa de la Competencia, Derecho de la Integración, DIDH y Sistemas Internacionales de Protección, Litigación Oral Penal, Destrezas para el Litigio Contencioso-Administrativo, Información Pública y Control de la Corrupción, Práctica Profesional de la Prueba, Procedimiento Laboral.",
+"materias": [
+{
+"codigo": "A01",
+"nombre": "Contenidos Transversales para la Construcción de Ciudadanía",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A02",
+"nombre": "Historia del Pensamiento Político y Jurídico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A03",
+"nombre": "Destrezas I: Interpretación y Escritura Jurídicas Básicas",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "A04",
+"nombre": "Teoría del Derecho y la Justicia",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A05",
+"nombre": "Teoría del Estado",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A06",
+"nombre": "Nociones de Economía",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A07",
+"nombre": "Lógica",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A08",
+"nombre": "Derecho Constitucional",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A09",
+"nombre": "Teoría de la Relación Jurídica y Derecho de la Persona",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A10",
+"nombre": "Nociones de Sociología",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A11",
+"nombre": "Derecho Penal I: Parte General",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A12",
+"nombre": "Obligaciones Civiles y Comerciales",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A13",
+"nombre": "Contratos",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A14",
+"nombre": "Derecho Penal II: Parte Especial",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A15",
+"nombre": "Optativa I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "A16",
+"nombre": "Derecho de la Empresa y los Negocios",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A17",
+"nombre": "Derechos Humanos",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A18",
+"nombre": "Derecho Procesal I: Teoría General del Proceso y Proceso Penal",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A19",
+"nombre": "Destrezas II: Argumentación Oral y Escrita",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "A20",
+"nombre": "Derecho Societario",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A21",
+"nombre": "Derecho Ambiental",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A22",
+"nombre": "Derecho Procesal II: Proceso Civil y Comercial",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A23",
+"nombre": "Optativa II",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "A24",
+"nombre": "Derechos Reales",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A25",
+"nombre": "Derechos del Consumidor",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A26",
+"nombre": "Derecho del Trabajo y de la Seguridad Social",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A27",
+"nombre": "Destrezas III: Investigación Jurídica",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "A28",
+"nombre": "Derecho de Familia y de las Sucesiones",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A29",
+"nombre": "Derecho del Transporte",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A30",
+"nombre": "Filosofía del Derecho",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A31",
+"nombre": "Concursos y Privilegios",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A32",
+"nombre": "Derecho Administrativo",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A33",
+"nombre": "Optativa III",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "A34",
+"nombre": "Destrezas IV: Habilidades para el Litigio",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "A35",
+"nombre": "Derecho Tributario y Financiero",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A36",
+"nombre": "Derecho Internacional Público",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A37",
+"nombre": "Optativa IV",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "A38",
+"nombre": "Destrezas V: Práctica Profesional Aplicada (anual)",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps",
+"requisito": "Ocupa los dos cuatrimestres de 6.º año"
+},
+{
+"codigo": "A39",
+"nombre": "Derecho Internacional Privado",
+"cuatrimestre": 12,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A40",
+"nombre": "Optativa V",
+"cuatrimestre": 12,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+}
+]
+},
+"UNT|Contador Público": {
+"universidad": "UNT",
+"carrera": "Contador Público",
+"id": "UNT_contador",
+"unidad_academica": "Facultad de Ciencias Económicas",
+"plan": "Plan 2018 (Res. 463-HCD-2018)",
+"duracion_cuatrimestres": 10,
+"carga_horaria_total": null,
+"modalidad": "presencial",
+"fuente": "face.unt.edu.ar (materias por cuatrimestre y fichas de cada programa, capturas enviadas por Ron el 01/12/2026)",
+"notas": "Materias y cuatrimestres de la página de la Facultad. Horas y precorrelativas tomadas de los programas de cada materia; donde falta el dato, todavía no se cargó. Estadística también tiene un cursado especial en el 1.er cuatrimestre (63 h) para quien ya la tiene regularizada. Hay 2 optativas (4.º y 5.º año) y una Práctica Profesional Supervisada.",
+"materias": [
+{
+"codigo": "C01",
+"nombre": "Principios de Economía I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C02",
+"nombre": "Matemática I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C03",
+"nombre": "Introducción al Sistema de Información Contable",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C04",
+"nombre": "Matemática II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"C02"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C05",
+"nombre": "Administración",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 84,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C06",
+"nombre": "Derecho Empresario I",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 72,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C07",
+"nombre": "Epistemología y Lógica",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C08",
+"nombre": "Conceptos de Medición",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 90,
+"creditos": null,
+"correlativas": [
+"C03"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C09",
+"nombre": "Historia Económica y Social",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C10",
+"nombre": "Sistemas de Información I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C11",
+"nombre": "Principios de Economía II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 84,
+"creditos": null,
+"correlativas": [
+"C01"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C12",
+"nombre": "Estadística",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 84,
+"creditos": null,
+"correlativas": [
+"C04"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C13",
+"nombre": "Derecho Empresario II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 84,
+"creditos": null,
+"correlativas": [
+"C06"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C14",
+"nombre": "Matemática Financiera",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 84,
+"creditos": null,
+"correlativas": [
+"C12"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C15",
+"nombre": "Costos I: Sistemas de Costos",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 90,
+"creditos": null,
+"correlativas": [
+"C08"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C16",
+"nombre": "Exposición de la Información Contable",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 90,
+"creditos": null,
+"correlativas": [
+"C08"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C17",
+"nombre": "Teoría Económica Aplicada",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C18",
+"nombre": "Costos II",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C19",
+"nombre": "Sistema Administrativo y de Control Interno I",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C20",
+"nombre": "Sociedades y Seguros",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C21",
+"nombre": "Información Financiera Consolidada y Análisis de la Información Financiera",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C22",
+"nombre": "Finanzas de Empresas I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C23",
+"nombre": "Derecho Constitucional y Tributario",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C24",
+"nombre": "Auditoría de Gestión",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C25",
+"nombre": "Impuestos Directos",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C26",
+"nombre": "Derecho del Trabajo y la Seguridad Social",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C27",
+"nombre": "Optativa I",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "C28",
+"nombre": "Auditoría de la Información",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C29",
+"nombre": "Administración y Contabilidad Pública I",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C30",
+"nombre": "Concursos y Práctica Judicial I",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C31",
+"nombre": "Impuestos Indirectos y Tributación sobre el Salario",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C32",
+"nombre": "Práctica Profesional Supervisada",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "C33",
+"nombre": "Optativa II",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+}
+]
 }
 }
