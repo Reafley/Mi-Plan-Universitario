@@ -1,4 +1,4 @@
-# Mi plan de estudios
+# Mi plan Universitario
 
 App para estudiantes de universidades argentinas: plan por cuatrimestre, mapa de correlativas, notas y promedio, fechas de inscripción y semana de cursada.
 
