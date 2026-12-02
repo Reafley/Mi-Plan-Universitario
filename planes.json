@@ -122622,5 +122622,9876 @@
 "tipo": "obligatoria"
 }
 ]
+},
+"UNC|Analista Universitario de Sistemas Informáticos": {
+"universidad": "UNC",
+"carrera": "Analista Universitario de Sistemas Informáticos",
+"id": "UNC_analista_sistemas",
+"unidad_academica": "Universidad Nacional de Córdoba",
+"plan": "Analista de Sistemas de Informática - Plan de Estudio 1999 (Res. HCS UNC 256/99; Res. MCyE 1659/99)",
+"duracion_cuatrimestres": 6,
+"modalidad": "presencial",
+"fuente": "http://www.mb.unc.edu.ar/?page_id=450",
+"fuente_correlatividades_detalle": "Escuela Superior de Comercio Manuel Belgrano",
+"notas": "Plan 1999 tomado del PDF oficial unc.edu.ar \"carreras terciario Belgrano\" (fechado oct. 2003) porque mb.unc.edu.ar devolvió Access Denied; puede no ser el plan vigente del Analista Universitario de Sistemas Informáticos, no indica correlatividades ni horas totales (carga 23 hs/sem), incluye un Trabajo Final en 2do año y exige 2 materias optativas de 3 hs/sem en 1er año de la oferta común de la Escuela. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "SISCOMP1",
+"nombre": "Sistemas de Computación I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PROGLOG",
+"nombre": "Programación Lógica",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ESTDAT",
+"nombre": "Estructura de Datos",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SOFT",
+"nombre": "Software",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MAT1",
+"nombre": "Matemática I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ING1",
+"nombre": "Inglés Técnico I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPT1",
+"nombre": "Materias optativas (2 de 3 hs semanales)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "PROGAP1",
+"nombre": "Programación Aplicada I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ANSIS",
+"nombre": "Análisis de Sistemas",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SISDAT",
+"nombre": "Sistemas de Datos",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MAT2",
+"nombre": "Matemática II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CONTB",
+"nombre": "Contabilidad Básica",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ETICA",
+"nombre": "Ética Profesional",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ING2",
+"nombre": "Inglés Técnico II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TF",
+"nombre": "Trabajo Final",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis"
+},
+{
+"codigo": "TECCOM",
+"nombre": "Tecnologías y Comunicaciones",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SISINF",
+"nombre": "Sistemas de Información",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MODSIS",
+"nombre": "Modelación de Sistemas",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PROGAP2",
+"nombre": "Programación Aplicada II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CONTS",
+"nombre": "Contabilidad Superior",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "RRHH",
+"nombre": "Relaciones Humanas",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LEGIS",
+"nombre": "Legislación",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+}
+]
+},
+"UNC|Arquitectura": {
+"universidad": "UNC",
+"carrera": "Arquitectura",
+"id": "UNC_arquitectura",
+"unidad_academica": "Universidad Nacional de Córdoba",
+"plan": "Plan de Estudios 2007 (adecuado a Res. MECyT 498/06; transición Res. HCD 222/07, Ord. HCD 142/07)",
+"duracion_cuatrimestres": 12,
+"carga_horaria_total": 4216,
+"modalidad": "presencial",
+"fuente": "https://faud.unc.edu.ar/carrera-de-arquitectura/",
+"fuente_correlatividades_detalle": "Facultad de Arquitectura, Urbanismo y Diseño",
+"notas": "Plan anual por niveles I–VI: se aprueban 3 electivas cuatrimestrales de 37,5 hs en 4° y/o 5° año, un módulo de idioma (inglés o portugués) de 50 hs y la Práctica Profesional Asistida de 120 hs, que se hace tras aprobar los niveles I–III y Arquitectura IV y debe completarse antes de rendir Arquitectura VI (Tesis); el documento obtenido trae incompleta la tabla de correlatividades. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "NIV",
+"nombre": "Curso de Nivelación",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 100,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ARQ1",
+"nombre": "Arquitectura I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 225,
+"creditos": null,
+"correlativas": [
+"NIV"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MOR1",
+"nombre": "Morfología I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 90,
+"creditos": null,
+"correlativas": [
+"NIV"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SGE",
+"nombre": "Sistemas Gráficos de Expresión",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 115,
+"creditos": null,
+"correlativas": [
+"NIV"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IHAU",
+"nombre": "Introducción a la Historia de la Arquitectura y el Urbanismo",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 62.5,
+"creditos": null,
+"correlativas": [
+"NIV"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ITEC",
+"nombre": "Introducción a la Tecnología",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 120,
+"creditos": null,
+"correlativas": [
+"NIV"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MAT1",
+"nombre": "Matemática I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 38,
+"creditos": null,
+"correlativas": [
+"NIV"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FIS",
+"nombre": "Física",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 30,
+"creditos": null,
+"correlativas": [
+"NIV"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ARQ2",
+"nombre": "Arquitectura II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 270,
+"creditos": null,
+"correlativas": [
+"ARQ1",
+"SGE"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CON1",
+"nombre": "Construcciones I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 100,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EST1",
+"nombre": "Estructuras I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 100,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "INS1",
+"nombre": "Instalaciones I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 100,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HIS1",
+"nombre": "Historia I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 75,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TYM",
+"nombre": "Teoría y Métodos",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 75,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MOR2",
+"nombre": "Morfología II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 75,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "INF",
+"nombre": "Informática",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 75,
+"creditos": null,
+"correlativas": [
+"SGE"
+],
+"tipo": "obligatoria",
+"requisito": "Se cursa en nivel II, III o IV"
+},
+{
+"codigo": "ARQ3",
+"nombre": "Arquitectura III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 270,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CON2",
+"nombre": "Construcciones II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 100,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EST2",
+"nombre": "Estructuras II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 100,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "INS2",
+"nombre": "Instalaciones II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 100,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MAT2",
+"nombre": "Matemática II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 42,
+"creditos": null,
+"correlativas": [
+"MAT1"
+],
+"tipo": "obligatoria",
+"requisito": "Matemática I regular"
+},
+{
+"codigo": "HIS2",
+"nombre": "Historia II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 75,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MOR3",
+"nombre": "Morfología III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 60,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ARQ4",
+"nombre": "Arquitectura IV",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 270,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "URB1",
+"nombre": "Urbanismo I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 100,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "APAI",
+"nombre": "Arquitectura Paisajista",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 100,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EST3",
+"nombre": "Estructuras III",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 100,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CON3",
+"nombre": "Construcciones III",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 100,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "INS3",
+"nombre": "Instalaciones III",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 42,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HIS3",
+"nombre": "Historia III",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 75,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ARQ5",
+"nombre": "Arquitectura V",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 270,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "URB2",
+"nombre": "Urbanismo II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 100,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EQU",
+"nombre": "Equipamiento",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 100,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TOP",
+"nombre": "Topografía",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 42,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EST4",
+"nombre": "Estructuras IV",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 42,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PYG",
+"nombre": "Producción y Gestión",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 75,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ELEC",
+"nombre": "Electivas (3 asignaturas cuatrimestrales de 37,5 hs)",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 112.5,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Cursar en 4° y/o 5° año según tema de tesis"
+},
+{
+"codigo": "IDI",
+"nombre": "Idioma (Inglés o Portugués)",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 50,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Obligatorio, aprobar uno"
+},
+{
+"codigo": "PPA",
+"nombre": "Práctica Profesional Asistida",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 120,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps",
+"requisito": "Aprobar niveles I, II y III y Arquitectura IV"
+},
+{
+"codigo": "ARQ6",
+"nombre": "Arquitectura VI (Tesis de Grado)",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": 120,
+"creditos": null,
+"correlativas": [
+"PPA"
+],
+"tipo": "tesis",
+"requisito": "Última asignatura; completar la PPA antes de rendirla"
+}
+]
+},
+"UNC|Ciencias Biológicas": {
+"universidad": "UNC",
+"carrera": "Ciencias Biológicas",
+"id": "UNC_ciencias_biologicas",
+"unidad_academica": "Universidad Nacional de Córdoba",
+"plan": "Plan 2015 Ciencias Biológicas (FCEFyN), título Biólogo/a",
+"duracion_cuatrimestres": 10,
+"modalidad": "presencial",
+"fuente": "https://fcefyn.unc.edu.ar/facultad/secretarias/academica/escuelas/biologia/ciencias-biologicas/",
+"fuente_correlatividades_detalle": "Facultad de Ciencias Exactas, Físicas y Naturales",
+"notas": "El ciclo básico tiene 32 asignaturas obligatorias en 3 años, y el ciclo superior suma asignaturas electivas/optativas (hoy se ofrecen 42), una Tesina y 30 h del Programa de Compromiso Estudiantil para recibir el título; la página oficial no publica horas, créditos ni correlatividades (están en el PDF del plan, que no se pudo abrir), y existe un Plan 2027 que todavía no rige. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "10-02001",
+"nombre": "Matemática (Nivelación)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "10-02003",
+"nombre": "Ambientación Universitaria",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "10-03038",
+"nombre": "Química (Nivelación)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "10-01828",
+"nombre": "Biología (Nivelación)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "10-03002",
+"nombre": "Matemática I (Cs. Biológicas)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-03003",
+"nombre": "Epistemología y Metodología de la Ciencia",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-03000",
+"nombre": "Introducción a la Biología",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-03001",
+"nombre": "Química General",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-03007",
+"nombre": "Fundamentos de Evolución",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-01606",
+"nombre": "Química Orgánica",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-03004",
+"nombre": "Matemática II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-03006",
+"nombre": "Física I",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-03008",
+"nombre": "Inglés",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-03010",
+"nombre": "Química Biológica",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-03009",
+"nombre": "Bioestadística I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-03011",
+"nombre": "Física II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-01736",
+"nombre": "Módulo de Informática",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-01605",
+"nombre": "Ambiente Físico",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-03017",
+"nombre": "Bioestadística II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-03015",
+"nombre": "Morfología Vegetal",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-03014",
+"nombre": "Biología Celular y Molecular",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-03016",
+"nombre": "Morfología Animal",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-03021",
+"nombre": "Diversidad Biológica II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-03019",
+"nombre": "Fisiología Animal",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-03020",
+"nombre": "Diversidad Biológica I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-03018",
+"nombre": "Fisiología Vegetal",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-01611",
+"nombre": "Genética",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DB3",
+"nombre": "Diversidad Biológica III",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-03026",
+"nombre": "Teoría y Métodos Taxonómicos",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-03024",
+"nombre": "Ecología y Conservación",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-03023",
+"nombre": "Diversidad Biológica IV",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-03039",
+"nombre": "Problemática Ambiental",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-01619",
+"nombre": "Microbiología",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-01615",
+"nombre": "Genética de Poblaciones y Evolución",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-01630",
+"nombre": "Biogeografía",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-03040",
+"nombre": "Legislación en Biología",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPT",
+"nombre": "Asignaturas electivas/optativas del ciclo superior",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Elegidas de la oferta vigente (p. ej. Etnobotánica, Entomología, Matemática III, Bioinformática, Biotecnología, Ecotoxicología)"
+},
+{
+"codigo": "3032",
+"nombre": "Tesina (Trabajo Final de Investigación)",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis"
+},
+{
+"codigo": "PCE",
+"nombre": "Programa de Compromiso Estudiantil",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 30,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Requisito para el título"
+}
+]
+},
+"UNC|Ciencias Geológicas": {
+"universidad": "UNC",
+"carrera": "Ciencias Geológicas",
+"id": "UNC_ciencias_geologicas",
+"unidad_academica": "Universidad Nacional de Córdoba",
+"plan": "Plan de Estudios 2024 Ciencias Geológicas (FCEFyN-UNC; número de resolución no indicado en el PDF oficial)",
+"duracion_cuatrimestres": 10,
+"carga_horaria_total": 3516,
+"modalidad": "presencial",
+"fuente": "https://fcefyn.unc.edu.ar/facultad/secretarias/academica/escuelas/escuela-de-geologia/carrera-ciencias-geologicas/",
+"fuente_correlatividades_detalle": "Facultad de Ciencias Exactas, Físicas y Naturales",
+"notas": "Título de Geólogo/a; el total de 3516 h incluye 118 h del Ciclo de Nivelación; se deben aprobar 2 asignaturas optativas de 60 h, la Práctica Profesional Supervisada (100 h) y el Trabajo Final (200 h), además de acreditar 30 h del Programa de Compromiso Estudiantil; el plan no publica créditos ni correlatividades. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "10-02003",
+"nombre": "Ambientación Universitaria",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 22,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc",
+"requisito": "Ciclo de Nivelación (ingreso)"
+},
+{
+"codigo": "10-02001",
+"nombre": "Matemática (Nivelación)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc",
+"requisito": "Ciclo de Nivelación (ingreso)"
+},
+{
+"codigo": "10-02000",
+"nombre": "Física y Química (Nivelación)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc",
+"requisito": "Ciclo de Nivelación (ingreso)"
+},
+{
+"codigo": "10-08200",
+"nombre": "Matemática I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 90,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08201",
+"nombre": "Química General",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08202",
+"nombre": "Introducción a la Geología",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 120,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08203",
+"nombre": "Matemática II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 60,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08204",
+"nombre": "Química Analítica",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 60,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08205",
+"nombre": "Geomorfología",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 90,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08206",
+"nombre": "Práctica de Campo I",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 20,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08207",
+"nombre": "Mineralogía",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 120,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08208",
+"nombre": "Física I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08209",
+"nombre": "Estadística",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 90,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08210",
+"nombre": "Cartografía Geológica 1",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 90,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08211",
+"nombre": "Petrología Sedimentaria",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 90,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08212",
+"nombre": "Geoquímica General e Isotópica",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 90,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08213",
+"nombre": "Física II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08214",
+"nombre": "Práctica de Campo II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 30,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08215",
+"nombre": "Paleontología",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 120,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08216",
+"nombre": "Geofísica",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 90,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08217",
+"nombre": "Petrología Ígnea y Metamórfica",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 90,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08218",
+"nombre": "Hidrología General",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 90,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08219",
+"nombre": "Estratigrafía y Geología Histórica",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 120,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08220",
+"nombre": "Geología Estructural",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 90,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08221",
+"nombre": "Cartografía Geológica 2",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 90,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08222",
+"nombre": "Práctica de Campo 3",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 50,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08223",
+"nombre": "Pedología y Cartografía de Suelos",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 90,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08224",
+"nombre": "Mecánica y Tratamiento de Suelos",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 90,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08225",
+"nombre": "Yacimientos Minerales",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 90,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08226",
+"nombre": "Geología de los Recursos Energéticos 1",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 60,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08227",
+"nombre": "Inglés Técnico",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 30,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08228",
+"nombre": "Geología y Explotación de los Recursos Mineros",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 90,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08229",
+"nombre": "Mecánica y Tratamiento de Rocas",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 90,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08230",
+"nombre": "Informática y Análisis de Datos",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 60,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08231",
+"nombre": "Hidrogeología",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 90,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08232",
+"nombre": "Práctica de Campo 4",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 50,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08233",
+"nombre": "Geología de los Recursos Energéticos 2",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 60,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08234",
+"nombre": "Geología Ambiental y Riesgo Geológico",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 60,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-08235",
+"nombre": "Geología Regional Argentina y Sudamericana",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 90,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPT1",
+"nombre": "Asignatura Optativa 1",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 60,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "10-08236",
+"nombre": "Práctica Profesional Supervisada",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 100,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "10-08237",
+"nombre": "Práctica de Campo 5",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 50,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPT2",
+"nombre": "Asignatura Optativa 2",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 60,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "10-08238",
+"nombre": "Trabajo Final",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 200,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis"
+}
+]
+},
+"UNC|Constructor": {
+"universidad": "UNC",
+"carrera": "Constructor",
+"id": "UNC_constructor",
+"unidad_academica": "Universidad Nacional de Córdoba",
+"plan": "Plan 2025 Constructor/a (Anexo I grilla curricular, Escuela de Ingeniería Civil FCEFyN-UNC, agosto 2024; número de resolución no indicado)",
+"duracion_cuatrimestres": 8,
+"carga_horaria_total": 2606,
+"creditos_totales": 240,
+"modalidad": "presencial",
+"fuente": "https://fcefyn.unc.edu.ar/facultad/secretarias/academica/escuelas/escuela-de-ingenieria-civil/carrera-constructor/",
+"fuente_correlatividades_detalle": "Facultad de Ciencias Exactas, Físicas y Naturales",
+"notas": "Título de Constructor/a (la carrera figura sin inscripción a nuevos ingresantes para Ingreso 2027); el total de 2606 h reloj (2488 presenciales y 118 asincrónicas) y los 240 créditos incluyen el Ciclo de Nivelación (CINEU); se exige la Práctica Supervisada (280 h) y acreditar 30 h del Programa de Compromiso Estudiantil; las correlatividades están en el Anexo III, que no se consultó. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "10-04050",
+"nombre": "Ambientación Universitaria",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 22,
+"creditos": 1,
+"correlativas": [],
+"tipo": "cbc",
+"requisito": "Ciclo de Nivelación (CINEU)"
+},
+{
+"codigo": "10-04052",
+"nombre": "Física y Química (Nivelación)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": 3,
+"correlativas": [],
+"tipo": "cbc",
+"requisito": "Ciclo de Nivelación (CINEU)"
+},
+{
+"codigo": "10-04051",
+"nombre": "Matemática (Nivelación)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": 3,
+"correlativas": [],
+"tipo": "cbc",
+"requisito": "Ciclo de Nivelación (CINEU)"
+},
+{
+"codigo": "10-04053",
+"nombre": "Análisis Matemático 1",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": 7,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04054",
+"nombre": "Introducción a la Ingeniería",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": 3,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04057",
+"nombre": "Química",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 72,
+"creditos": 5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04065",
+"nombre": "Economía",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 72,
+"creditos": 5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04059",
+"nombre": "Álgebra Lineal",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": 7,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04060",
+"nombre": "Física 1",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": 7,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04056",
+"nombre": "Sistemas de Representación",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": 7,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04066",
+"nombre": "Módulo de Inglés",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 48,
+"creditos": 3,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04063",
+"nombre": "Análisis Matemático 2",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": 7,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09006",
+"nombre": "Tecnología de los Materiales",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": 8,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09000",
+"nombre": "Estática",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": 8,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04067",
+"nombre": "Física 2",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": 7,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09002",
+"nombre": "Mecánica de las Estructuras",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": 8,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09008",
+"nombre": "Tecnología de la Construcción",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": 9.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09001",
+"nombre": "Topografía Básica",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": 8,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09015",
+"nombre": "Diseño Arquitectónico",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": 9.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09080",
+"nombre": "Técnicas Constructivas",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 72,
+"creditos": 12,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09011",
+"nombre": "Instalaciones Sanitarias y Eléctricas",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 72,
+"creditos": 7,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09018",
+"nombre": "Hormigón Armado y Pretensado",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 72,
+"creditos": 7,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09081",
+"nombre": "Técnicas y Planificación de Obra",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 72,
+"creditos": 12,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09020",
+"nombre": "Ingeniería Legal y Ética",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 72,
+"creditos": 5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09082",
+"nombre": "Fundaciones",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 120,
+"creditos": 16,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09013",
+"nombre": "Instalaciones de Gas y Termomecánicas",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 72,
+"creditos": 7,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09024",
+"nombre": "Proyecto, Dirección de Obras y Valuaciones",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": 6.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DISEST",
+"nombre": "Diseño Estructural",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 120,
+"creditos": 16,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09027",
+"nombre": "Higiene y Seguridad",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 48,
+"creditos": 3.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09029",
+"nombre": "Práctica Supervisada",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 280,
+"creditos": 32,
+"correlativas": [],
+"tipo": "pps"
+}
+]
+},
+"UNC|Diseño Industrial": {
+"universidad": "UNC",
+"carrera": "Diseño Industrial",
+"id": "UNC_diseno_industrial",
+"unidad_academica": "Universidad Nacional de Córdoba",
+"plan": "Plan de estudios de Diseño Industrial FAUD-UNC (sin resolución visible en la fuente)",
+"duracion_cuatrimestres": 10,
+"modalidad": "presencial",
+"fuente": "https://faud.unc.edu.ar/carrera-de-diseno-industrial/",
+"fuente_correlatividades_detalle": "Facultad de Arquitectura, Urbanismo y Diseño",
+"notas": "Carrera de 5 años organizada en ciclos de nivelación, básico, medio y superior; las electivas de 3° y 4° año se eligen de una oferta variable, y antes de presentar la tesis (Diseño Industrial IV) hay que aprobar los módulos de Informática Básica, Inglés y Portugués; la fuente (folleto oficial muestra.unc.edu.ar) no informa horas ni correlatividades, y el sitio faud.unc.edu.ar devolvió acceso denegado. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "PDE",
+"nombre": "Problemática del Diseño y su Expresión",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "EAP",
+"nombre": "Estrategias del Aprendizaje",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "IDI",
+"nombre": "Introducción al Diseño Industrial",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"PDE",
+"EAP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SR1",
+"nombre": "Sistemas de Representación I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"PDE",
+"EAP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HD1",
+"nombre": "Historia del Diseño I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"PDE",
+"EAP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MAT",
+"nombre": "Matemática",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"PDE",
+"EAP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MOR1",
+"nombre": "Morfología",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"PDE",
+"EAP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CHU",
+"nombre": "Ciencias Humanas",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"PDE",
+"EAP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ITEC",
+"nombre": "Introducción a la Tecnología",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"PDE",
+"EAP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DI1",
+"nombre": "Diseño Industrial I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MOR2",
+"nombre": "Morfología II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TEC1",
+"nombre": "Tecnología I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HD2",
+"nombre": "Historia del Diseño II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SR2",
+"nombre": "Sistemas de Representación II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ERG1",
+"nombre": "Ergonomía",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FIS",
+"nombre": "Física",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DI2",
+"nombre": "Diseño Industrial II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ERG2",
+"nombre": "Ergonomía II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MOR3",
+"nombre": "Morfología III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TEC2",
+"nombre": "Tecnología II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "INF",
+"nombre": "Informática",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ELEC1",
+"nombre": "Electiva (3° año; p. ej. Comercialización de Productos I, Gráfica de Productos I)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "DI3",
+"nombre": "Diseño Industrial III",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LEG",
+"nombre": "Legislación",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TEC3",
+"nombre": "Tecnología III",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TDI",
+"nombre": "Teoría del Diseño",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ELEC2",
+"nombre": "Electiva (4° año)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "MIB",
+"nombre": "Módulo Informática Básica",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Aprobar antes de presentar la tesis"
+},
+{
+"codigo": "MING",
+"nombre": "Módulo Inglés",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Aprobar antes de presentar la tesis"
+},
+{
+"codigo": "MPOR",
+"nombre": "Módulo Portugués",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Aprobar antes de presentar la tesis"
+},
+{
+"codigo": "DI4",
+"nombre": "Diseño Industrial IV (Trabajo Final)",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"MIB",
+"MING",
+"MPOR"
+],
+"tipo": "tesis"
+}
+]
+},
+"UNC|Ingeniería Aeroespacial": {
+"universidad": "UNC",
+"carrera": "Ingeniería Aeroespacial",
+"id": "UNC_ing_aeroespacial",
+"unidad_academica": "Universidad Nacional de Córdoba",
+"plan": "Plan de Estudios 2025 Ingeniería Aeroespacial (Res. HCD FCEFyN 08/09/2023, EX-2022-01041957--UNC-ME#FCEFYN; número no indicado)",
+"duracion_cuatrimestres": 10,
+"carga_horaria_total": 3774,
+"creditos_totales": 300,
+"modalidad": "presencial",
+"fuente": "https://fcefyn.unc.edu.ar/facultad/secretarias/academica/escuelas/escuela-de-ingenieria-mecanica-aeronautica/carrera-ingenieria-aeroespacial/",
+"fuente_correlatividades_detalle": "Facultad de Ciencias Exactas, Físicas y Naturales",
+"notas": "Título de Ingeniero/a Aeroespacial; para egresar hay que aprobar todas las asignaturas, incluidas 3 Materias Selectivas (de 72 h y 4,5 RTF como mínimo cada una), y la Práctica Profesional Integradora, que reúne la Práctica Profesional y el Proyecto Integrador; además se requieren 300 créditos RTF y 30 h del Programa de Compromiso Estudiantil; las correlatividades se aprueban por un acto aparte que no se consultó. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "10-04051",
+"nombre": "Matemática (Nivelación)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": 3,
+"correlativas": [],
+"tipo": "cbc",
+"requisito": "Ciclo de Nivelación (CINEU)"
+},
+{
+"codigo": "10-04052",
+"nombre": "Física y Química (Nivelación)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": 3,
+"correlativas": [],
+"tipo": "cbc",
+"requisito": "Ciclo de Nivelación (CINEU)"
+},
+{
+"codigo": "10-04050",
+"nombre": "Ambientación Universitaria",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 22,
+"creditos": 1,
+"correlativas": [],
+"tipo": "cbc",
+"requisito": "Ciclo de Nivelación (CINEU)"
+},
+{
+"codigo": "10-04055",
+"nombre": "Sistemas de Representación",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": 6,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04053",
+"nombre": "Análisis Matemático 1",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": 6,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04054",
+"nombre": "Introducción a la Ingeniería",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": 3,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04057",
+"nombre": "Química",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 72,
+"creditos": 4.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09300",
+"nombre": "Ciencias de Materiales",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": 6,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04059",
+"nombre": "Álgebra Lineal",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": 6,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04060",
+"nombre": "Física 1",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": 6,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09301",
+"nombre": "Dibujo Técnico",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": 6,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04067",
+"nombre": "Física 2",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": 6,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04062",
+"nombre": "Probabilidad y Estadística",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 72,
+"creditos": 4.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04069",
+"nombre": "Estructuras Isostáticas",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 72,
+"creditos": 4.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04063",
+"nombre": "Análisis Matemático 2",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": 6,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09302",
+"nombre": "Termodinámica",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 72,
+"creditos": 4.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04070",
+"nombre": "Análisis Matemático 3",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": 6,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04073",
+"nombre": "Mecánica de las Estructuras",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 72,
+"creditos": 4.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04080",
+"nombre": "Tecnología Mecánica",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": 4.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09303",
+"nombre": "Aeronáutica General, Seminarios y Aeropuertos",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": 6,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04066",
+"nombre": "Módulo de Inglés",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": 3,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09304",
+"nombre": "Electrotecnia y Electricidad",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 72,
+"creditos": 4.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09305",
+"nombre": "Mecánica Racional",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 72,
+"creditos": 4.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09306",
+"nombre": "Teoría del Control",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 72,
+"creditos": 4.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04072",
+"nombre": "Computación y Cálculo Numérico",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": 6,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09307",
+"nombre": "Mecánica de los Fluidos",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": 6,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04079",
+"nombre": "Mecanismos y Elementos de Máquinas",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": 6,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04083",
+"nombre": "Cálculo Estructural 1",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 72,
+"creditos": 4.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09308",
+"nombre": "Dinámica de los Gases 1",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 72,
+"creditos": 4.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09309",
+"nombre": "Aerodinámica 1",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 72,
+"creditos": 4.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04085",
+"nombre": "Organización Industrial y Empresarial",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": 6,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09310",
+"nombre": "Materia Selectiva 1",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 72,
+"creditos": 4.5,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "10-09311",
+"nombre": "Materia Selectiva 2",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 72,
+"creditos": 4.5,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "10-09312",
+"nombre": "Propulsión",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 72,
+"creditos": 4.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09313",
+"nombre": "Instrumentos y Aviónica",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 72,
+"creditos": 4.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04084",
+"nombre": "Cálculo Estructural 2",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 72,
+"creditos": 4.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09314",
+"nombre": "Mecánica del Vuelo",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 72,
+"creditos": 4.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09315",
+"nombre": "Cálculo Estructural 3",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 72,
+"creditos": 4.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09316",
+"nombre": "Sistemas y Equipos del Avión",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 72,
+"creditos": 4.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09317",
+"nombre": "Ingeniería de Diseño Asistido",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 48,
+"creditos": 3,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09318",
+"nombre": "Materia Selectiva 3",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 72,
+"creditos": 4.5,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "10-09319",
+"nombre": "Proyecto y Construcción de Aviones",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 96,
+"creditos": 6,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09320",
+"nombre": "Ingeniería Económica y Legal",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 96,
+"creditos": 6,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04078",
+"nombre": "Higiene y Seguridad",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 72,
+"creditos": 4.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09321",
+"nombre": "Mantenimiento de Aeronaves",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 72,
+"creditos": 4.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09322",
+"nombre": "Práctica Profesional Integradora",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 296,
+"creditos": 18.5,
+"correlativas": [],
+"tipo": "pps"
+}
+]
+},
+"UNC|Ingeniería Agronómica": {
+"universidad": "UNC",
+"carrera": "Ingeniería Agronómica",
+"id": "UNC_ing_agronomica",
+"unidad_academica": "Universidad Nacional de Córdoba",
+"plan": "Plan de Estudios 2026 de Ingeniería Agronómica (resolución no indicada en la fuente consultada)",
+"titulo_intermedio": "10",
+"modalidad": "presencial",
+"fuente": "https://agro.unc.edu.ar/estudios/carreras-de-grado/",
+"fuente_correlatividades_detalle": "Facultad de Ciencias Agropecuarias",
+"notas": "Listado tomado del folleto oficial de la Muestra UNC 2025 (muestra.unc.edu.ar), porque el PDF del plan en agro.unc.edu.ar devolvió acceso denegado; la fuente no indica horas, créditos ni correlatividades, e incluye una optativa en 3.º año, tres electivas de Campo Temático en 5.º (Sistemas Pecuarios, Sistemas Agrícolas y Fortalecimiento Profesional, cada una con su lista de espacios) y una Práctica Profesional Optativa. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"duracion_cuatrimestres": 10,
+"materias": [
+{
+"codigo": "ICA",
+"nombre": "Introducción a las Ciencias Agropecuarias",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Curso introductorio (matemática, biología y química)"
+},
+{
+"codigo": "MAT1",
+"nombre": "Matemática I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FIS1",
+"nombre": "Física I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "QGI",
+"nombre": "Química General e Inorgánica",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "BCEL",
+"nombre": "Biología Celular",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MAT2",
+"nombre": "Matemática II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FIS2",
+"nombre": "Física II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "QORG",
+"nombre": "Química Orgánica",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AOSA",
+"nombre": "Análisis y Observación de los Sistemas Agropecuarios",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "QBIO",
+"nombre": "Química Biológica",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EDAF",
+"nombre": "Edafología",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EST",
+"nombre": "Estadística",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "BMOR",
+"nombre": "Botánica Morfológica",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "BTAX",
+"nombre": "Botánica Taxonómica",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MICR",
+"nombre": "Microbiología",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GEN",
+"nombre": "Genética",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AFA",
+"nombre": "Anatomía y Fisiología Animal",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PPP1",
+"nombre": "Prácticas Pre-profesionales I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "AGCL",
+"nombre": "Agroclimatología",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PPP2",
+"nombre": "Prácticas Preprofesionalizantes II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "OPT",
+"nombre": "Optativa",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "FVEG",
+"nombre": "Fisiología Vegetal",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ZOOA",
+"nombre": "Zoología Agropecuaria",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FITO",
+"nombre": "Fitopatología",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ECOA",
+"nombre": "Ecología de Agroecosistemas",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MTUA",
+"nombre": "Maquinaria y Tecnología de Uso Agropecuario",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ECOAG",
+"nombre": "Economía Agraria",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "NAA",
+"nombre": "Nutrición y Alimentación Animal",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MSC",
+"nombre": "Manejo Sanitario de los Cultivos",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MGV",
+"nombre": "Mejoramiento Genético Vegetal",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MANI",
+"nombre": "Mejoramiento Animal",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MSA",
+"nombre": "Manejo de Suelo y Agua",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PPSA",
+"nombre": "Prácticas Profesionales de Suelo y Agua",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "FMP",
+"nombre": "Forrajes y Manejo de Pasturas",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CYO",
+"nombre": "Cereales y Oleaginosas",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CINT",
+"nombre": "Cultivos Intensivos",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FRUT",
+"nombre": "Fruticultura",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SILV",
+"nombre": "Silvicultura",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EGDS",
+"nombre": "Ética y Gestión del Desarrollo Sustentable",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ERS",
+"nombre": "Extensión Rural y Sociología",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AEA",
+"nombre": "Administración de la Empresa Agropecuaria",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PBC",
+"nombre": "Producción de Bovinos para Carne",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PBL",
+"nombre": "Producción de Bovinos para Leche",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GAL",
+"nombre": "Gestión Ambiental y Laboral",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ELSP",
+"nombre": "Electiva Campo Temático: Sistemas Pecuarios",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "ELSA",
+"nombre": "Electiva Campo Temático: Sistemas Agrícolas",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "ELFP",
+"nombre": "Electiva Campo Temático: Fortalecimiento Profesional",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "PPCP",
+"nombre": "Prácticas Pecuarias de Consolidación Profesional",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "PACP",
+"nombre": "Prácticas Agrícolas y Forestales de Consolidación Profesional",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "PPO",
+"nombre": "Práctica Profesional Optativa",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "FINT",
+"nombre": "Formación Integral",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+}
+]
+},
+"UNC|Ingeniería Ambiental": {
+"universidad": "UNC",
+"carrera": "Ingeniería Ambiental",
+"id": "UNC_ing_ambiental",
+"unidad_academica": "Universidad Nacional de Córdoba",
+"plan": "Plan de Estudios 2025 Ingeniería Ambiental (FCEFyN-UNC; resolución no indicada en la página oficial)",
+"duracion_cuatrimestres": 10,
+"modalidad": "presencial",
+"fuente": "https://fcefyn.unc.edu.ar/facultad/secretarias/academica/escuelas/escuela-de-ingenieria-civil/carrera-ingenieria-ambiental/",
+"fuente_correlatividades_detalle": "Facultad de Ciencias Exactas, Físicas y Naturales",
+"notas": "Título de Ingeniero/a Ambiental; el plan 2025 tiene 43 asignaturas (antes 47) y unas 200 h menos de dictado; incluye la Práctica Supervisada y, para el título, se deben acreditar 30 h del Programa de Compromiso Estudiantil; no se obtuvieron horas, créditos ni correlatividades porque el PDF oficial del plan 2025 devolvió error y el de correlatividades no se consultó por el límite de búsquedas. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "10-04051",
+"nombre": "Matemática (Nivelación)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc",
+"requisito": "Ciclo de Nivelación (CINEU)"
+},
+{
+"codigo": "10-04052",
+"nombre": "Física y Química (Nivelación)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc",
+"requisito": "Ciclo de Nivelación (CINEU)"
+},
+{
+"codigo": "10-04050",
+"nombre": "Ambientación Universitaria",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc",
+"requisito": "Ciclo de Nivelación (CINEU)"
+},
+{
+"codigo": "10-04053",
+"nombre": "Análisis Matemático 1",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04054",
+"nombre": "Introducción a la Ingeniería",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09050",
+"nombre": "Química",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04065",
+"nombre": "Economía",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04059",
+"nombre": "Álgebra Lineal",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04060",
+"nombre": "Física 1",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04056",
+"nombre": "Sistemas de Representación",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04066",
+"nombre": "Módulo de Inglés",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04063",
+"nombre": "Análisis Matemático 2",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04062",
+"nombre": "Probabilidad y Estadística",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09000",
+"nombre": "Estática",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09051",
+"nombre": "Biología y Ambiente",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04067",
+"nombre": "Física 2",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04072",
+"nombre": "Computación y Cálculo Numérico",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09052",
+"nombre": "Química Orgánica",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09004",
+"nombre": "Ingeniería Geológica y Geotécnica",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09053",
+"nombre": "Mecánica de las Estructuras",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09010",
+"nombre": "Mecánica de Suelos y Rocas",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09054",
+"nombre": "Microbiología Ambiental",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09055",
+"nombre": "Fundamentos de Ingeniería Ambiental",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09056",
+"nombre": "Química y Física de los Procesos Ambientales",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09001",
+"nombre": "Topografía Básica",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09007",
+"nombre": "Mecánica de los Fluidos",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09057",
+"nombre": "Termodinámica Química",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09012",
+"nombre": "Hidrología y Procesos Hidráulicos",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09058",
+"nombre": "Ecología",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09003",
+"nombre": "Topografía Aplicada",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09059",
+"nombre": "Hormigón Armado",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-04077",
+"nombre": "Higiene y Seguridad",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09060",
+"nombre": "Atmósfera y Energías Renovables",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09020",
+"nombre": "Ingeniería Legal y Ética",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09061",
+"nombre": "Geomorfología",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09062",
+"nombre": "Tecnología, Ambiente y Sociedad",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09022",
+"nombre": "Ingeniería Sanitaria",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09063",
+"nombre": "Gestión y Tecnologías Ambientales",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09024",
+"nombre": "Proyecto, Dirección de Obras y Valuaciones",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09026",
+"nombre": "Obras Hidráulicas",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09064",
+"nombre": "Ingeniería Geoambiental",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09065",
+"nombre": "Suelos y Ambiente",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10-09066",
+"nombre": "Práctica Supervisada",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+}
+]
+},
+"UNC|Licenciatura en Administración": {
+"universidad": "UNC",
+"carrera": "Licenciatura en Administración",
+"id": "UNC_lic_administracion",
+"unidad_academica": "Universidad Nacional de Córdoba",
+"plan": "Plan 2009 Licenciatura en Administración (RHCS 367/2008)",
+"duracion_cuatrimestres": 10,
+"carga_horaria_total": 2946,
+"modalidad": "presencial",
+"fuente": "https://www.eco.unc.edu.ar/index.php/carreras-de-grado-estudios/lic-en-administracion",
+"fuente_correlatividades_detalle": "Facultad de Ciencias Económicas",
+"notas": "Se ingresa con secundario completo y Ciclo de Nivelación; desde el 8° semestre se elige un Área de Profundización (Finanzas, Comercialización, Recursos Humanos o Dirección General) con 3 asignaturas obligatorias del área y 2 electivas (del área o del grupo común), y para el título se deben aprobar los módulos de Inglés, Portugués e Informática; el plan de 2009 puede tener modificaciones posteriores (OHCD 484, RD 2015-1168) que no se verificaron. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "IEUE",
+"nombre": "Introducción a los Estudios Universitarios y a la Economía",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 34,
+"creditos": 1.7,
+"correlativas": [],
+"tipo": "cbc",
+"requisito": "Ciclo de Nivelación"
+},
+{
+"codigo": "ICONT",
+"nombre": "Introducción a la Contabilidad",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 34,
+"creditos": 1.7,
+"correlativas": [],
+"tipo": "cbc",
+"requisito": "Ciclo de Nivelación"
+},
+{
+"codigo": "IMAT",
+"nombre": "Introducción a la Matemática",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 34,
+"creditos": 1.7,
+"correlativas": [],
+"tipo": "cbc",
+"requisito": "Ciclo de Nivelación"
+},
+{
+"codigo": "PEE",
+"nombre": "Principios y Estructura de la Economía",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"IEUE",
+"IMAT"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MAT1",
+"nombre": "Matemática I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 70,
+"creditos": 3.5,
+"correlativas": [
+"IMAT"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IADM",
+"nombre": "Introducción a la Administración",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 56,
+"creditos": 2.8,
+"correlativas": [
+"IEUE"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ICS",
+"nombre": "Introducción a las Ciencias Sociales",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 56,
+"creditos": 2.8,
+"correlativas": [
+"IEUE"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CONT1",
+"nombre": "Contabilidad I",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"ICONT"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MAT2",
+"nombre": "Matemática II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 70,
+"creditos": 3.5,
+"correlativas": [
+"MAT1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MIC1",
+"nombre": "Microeconomía I",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"PEE"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DCA",
+"nombre": "Derecho Constitucional y Administrativo",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 56,
+"creditos": 2.8,
+"correlativas": [
+"ICS"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PADM",
+"nombre": "Principios de Administración",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"IADM"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EST1",
+"nombre": "Estadística I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 70,
+"creditos": 3.5,
+"correlativas": [
+"MAT2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MAC1",
+"nombre": "Macroeconomía I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"MIC1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HES",
+"nombre": "Historia Económica y Social",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 56,
+"creditos": 2.8,
+"correlativas": [
+"MAC1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CONT2",
+"nombre": "Contabilidad II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"CONT1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EST2",
+"nombre": "Estadística II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 70,
+"creditos": 3.5,
+"correlativas": [
+"EST1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PSO",
+"nombre": "Psicosociología de las Organizaciones",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 70,
+"creditos": 3.5,
+"correlativas": [
+"PADM"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DPRIV",
+"nombre": "Derecho Privado",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 56,
+"creditos": 2.8,
+"correlativas": [
+"DCA"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CYG1",
+"nombre": "Costos y Gestión I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"CONT2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MFIN",
+"nombre": "Matemática Financiera",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 70,
+"creditos": 3.5,
+"correlativas": [
+"EST1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EPA",
+"nombre": "Evolución del Pensamiento Administrativo",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"PSO"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DLAB",
+"nombre": "Derecho Laboral y de la Seguridad Social",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 70,
+"creditos": 3.5,
+"correlativas": [
+"DPRIV"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DEMP",
+"nombre": "Derecho Empresario",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 56,
+"creditos": 2.8,
+"correlativas": [
+"DPRIV"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MCTD",
+"nombre": "Métodos Cuantitativos para la Toma de Decisiones",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 56,
+"creditos": 2.8,
+"correlativas": [
+"EST2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DORG",
+"nombre": "Diseño de Organizaciones",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 70,
+"creditos": 3.5,
+"correlativas": [
+"EPA"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AOP",
+"nombre": "Administración de Operaciones",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"CYG1",
+"PADM",
+"MCTD"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "RTE",
+"nombre": "Régimen Tributario de Empresas",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 70,
+"creditos": 3.5,
+"correlativas": [
+"DEMP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AF1",
+"nombre": "Administración Financiera I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"MFIN",
+"DORG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SPA",
+"nombre": "Sistemas y Procedimientos Administrativos",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 70,
+"creditos": 3.5,
+"correlativas": [
+"DORG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CINT",
+"nombre": "Comercio Internacional",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 70,
+"creditos": 3.5,
+"correlativas": [
+"DEMP",
+"HES"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "COM1",
+"nombre": "Comercialización I",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"MCTD",
+"DORG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "RRHH1",
+"nombre": "Administración de Recursos Humanos I",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"DLAB",
+"DORG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TI1",
+"nombre": "Tecnologías de Información I",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"PADM",
+"CONT1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AP1",
+"nombre": "Área de Profundización: obligatoria 1",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 70,
+"creditos": 3.5,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Según el área elegida; correlativas propias de cada asignatura"
+},
+{
+"codigo": "AP2",
+"nombre": "Área de Profundización: obligatoria 2",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 70,
+"creditos": 3.5,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Según el área elegida; correlativas propias de cada asignatura"
+},
+{
+"codigo": "AP3",
+"nombre": "Área de Profundización: obligatoria 3",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 70,
+"creditos": 3.5,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Según el área elegida; correlativas propias de cada asignatura"
+},
+{
+"codigo": "PNEG",
+"nombre": "Política de Negocios",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"AOP",
+"RRHH1",
+"AF1",
+"COM1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ELEC1",
+"nombre": "Electivas (2 asignaturas, 7 créditos)",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 140,
+"creditos": 7,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Del grupo del área elegida o una del área y una del grupo común"
+},
+{
+"codigo": "PEA",
+"nombre": "Política Económica Argentina",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 56,
+"creditos": 2.8,
+"correlativas": [
+"HES",
+"PNEG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SEM",
+"nombre": "Seminario de Aplicación",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 100,
+"creditos": 5,
+"correlativas": [
+"PNEG"
+],
+"tipo": "tesis",
+"requisito": "Además, dos asignaturas obligatorias del área elegida aprobadas"
+},
+{
+"codigo": "ING",
+"nombre": "Módulo de Inglés",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Requisito para el título"
+},
+{
+"codigo": "POR",
+"nombre": "Módulo de Portugués",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Requisito para el título"
+},
+{
+"codigo": "INFO",
+"nombre": "Módulo de Informática",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Requisito para el título"
+}
+]
+},
+"UNC|Licenciatura en Composición Musical": {
+"universidad": "UNC",
+"carrera": "Licenciatura en Composición Musical",
+"id": "UNC_lic_composicion_musical",
+"unidad_academica": "Universidad Nacional de Córdoba",
+"plan": "Plan 2017 publicado por la Facultad de Artes: RHCS 1039/2010 (orientación Lenguajes Contemporáneos), rectificado por RHCD-2021-33-E-UNC; correlatividades modificadas por RHCD 366/2020 (no leída)",
+"duracion_cuatrimestres": 10,
+"carga_horaria_total": 3292,
+"creditos_totales": 341,
+"modalidad": "presencial",
+"fuente": "https://artes.unc.edu.ar/departamentos/departamento-de-musica/carreras/",
+"fuente_correlatividades_detalle": "Facultad de Artes",
+"notas": "Requiere curso de ingreso de 100 h y prueba de suficiencia en un idioma extranjero (inglés, alemán, francés, italiano o portugués); el Ciclo Superior tiene cinco seminarios de 48 h, dos de ellos optativos del área histórica y el resto electivos (no se pueden rendir libres); Composición V exige presentar en público al menos 10 minutos de música; el Trabajo Final es un concierto público de unos 30 minutos más una defensa analítica; las correlatividades de 2° año no se leían en el escaneo y no se aplicó la RHCD 366/2020. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "IEMU",
+"nombre": "Introducción a los Estudios Musicales Universitarios (curso de ingreso)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 100,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Curso de ingreso obligatorio"
+},
+{
+"codigo": "COMP1",
+"nombre": "Composición I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ARM1",
+"nombre": "Armonía I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IA1",
+"nombre": "Instrumento Aplicado I (piano o guitarra)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TPVI1",
+"nombre": "Taller de Práctica de Conjunto Vocal e Instrumental I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AUD1",
+"nombre": "Audioperceptiva I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "INFO",
+"nombre": "Introducción a la Informática Musical Aplicada",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ICHM",
+"nombre": "Introducción Cultural a la Historia de la Música",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "BAR",
+"nombre": "Seminario de Historia de la Música y Apreciación Musical: Barroco",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MORF1",
+"nombre": "Morfología I",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "COMP2",
+"nombre": "Composición II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ARM2",
+"nombre": "Armonía II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CONT",
+"nombre": "Contrapunto",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IA2",
+"nombre": "Instrumento Aplicado II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TPVI2",
+"nombre": "Taller de Práctica Vocal e Instrumental II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IO1",
+"nombre": "Instrumentación y Orquestación I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AUD2",
+"nombre": "Audioperceptiva II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MORF2",
+"nombre": "Morfología II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CLAS",
+"nombre": "Seminario de Historia de la Música y Apreciación Musical: Clasicismo",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "COMP3",
+"nombre": "Composición III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"BAR",
+"COMP2",
+"ARM2",
+"CONT"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ACXX",
+"nombre": "Armonía y Contrapunto del Siglo XX",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"COMP2",
+"ARM2",
+"CONT"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FUGA",
+"nombre": "Fuga",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"COMP2",
+"ARM2",
+"CONT"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IA3",
+"nombre": "Instrumento Aplicado III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"IA2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TPVI3",
+"nombre": "Taller de Práctica Vocal e Instrumental III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"TPVI2",
+"AUD2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IO2",
+"nombre": "Instrumentación y Orquestación II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"COMP2",
+"ARM2",
+"CONT",
+"IO1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AUD3",
+"nombre": "Audioperceptiva III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"AUD2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ROM",
+"nombre": "Seminario de Historia de la Música y Apreciación Musical: Romanticismo",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"ARM2",
+"CLAS"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "COMP4",
+"nombre": "Composición IV",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"IA2",
+"COMP3",
+"ACXX"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ANCOMP",
+"nombre": "Análisis Compositivo",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"ACXX"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TMEA",
+"nombre": "Técnicas y Materiales Electroacústicos",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"INFO"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IA4",
+"nombre": "Instrumento Aplicado IV",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"IA3"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SXX1",
+"nombre": "Seminario de Historia de la Música y Apreciación Musical: Siglo XX (I)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"ROM"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TINV",
+"nombre": "Taller de Investigación en Artes",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPTH",
+"nombre": "Seminario de Historia de la Música y Apreciación Musical (opción a/b/c)",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "ELEC1",
+"nombre": "Seminarios electivos (3 de 48 h)",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 144,
+"creditos": 15,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "COMP5",
+"nombre": "Composición V",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 192,
+"creditos": 19,
+"correlativas": [
+"COMP4",
+"ANCOMP",
+"TINV"
+],
+"tipo": "obligatoria",
+"requisito": "Presentación pública de al menos 10 minutos de música"
+},
+{
+"codigo": "FEM",
+"nombre": "Filosofía y Estética Musical",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"TINV"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ELEC2",
+"nombre": "Seminario electivo",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "TF",
+"nombre": "Trabajo Final",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 120,
+"creditos": 12,
+"correlativas": [],
+"tipo": "tesis"
+},
+{
+"codigo": "IDIOMA",
+"nombre": "Prueba de suficiencia en idioma extranjero",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Inglés, alemán, francés, italiano o portugués"
+}
+]
+},
+"UNC|Licenciatura en Dirección Coral": {
+"universidad": "UNC",
+"carrera": "Licenciatura en Dirección Coral",
+"id": "UNC_lic_direccion_coral",
+"unidad_academica": "Universidad Nacional de Córdoba",
+"plan": "Plan 2013 (texto ordenado HCD Facultad de Artes, EXP-UNC 0015003/2013; Res. ME 481/2012)",
+"duracion_cuatrimestres": 10,
+"carga_horaria_total": 3148,
+"creditos_totales": 327,
+"modalidad": "presencial",
+"fuente": "https://artes.unc.edu.ar/departamentos/departamento-de-musica/carreras/",
+"fuente_correlatividades_detalle": "Facultad de Artes",
+"notas": "Requiere curso de ingreso de 100 h y prueba de suficiencia en un idioma moderno; no hay materias optativas; Interpretación y Repertorio Coral I y II no se pueden rendir libres; el Trabajo Final es de 120 h; los créditos por materia, la mayoría de las correlatividades y algunos cuatrimestres no se leían en el escaneo (los cuatrimestres faltantes se estimaron). Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "IEMU",
+"nombre": "Introducción a los Estudios Musicales Universitarios (curso nivelador)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 100,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Curso de ingreso obligatorio"
+},
+{
+"codigo": "AUD1",
+"nombre": "Audioperceptiva I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IIMA",
+"nombre": "Introducción a la Informática Musical Aplicada",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FLAT",
+"nombre": "Seminario de Fonética de Idiomas: Latín",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ARM1",
+"nombre": "Armonía I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IHA",
+"nombre": "Introducción a la Historia de las Artes",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IA1",
+"nombre": "Instrumento Aplicado I (Piano)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TV1",
+"nombre": "Técnica Vocal Básica y Cuidados de la Voz I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HMR",
+"nombre": "Seminario de Historia de la Música y Apreciación Musical: Medioevo-Renacimiento",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AUD2",
+"nombre": "Audioperceptiva II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CONT",
+"nombre": "Contrapunto",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ARM2",
+"nombre": "Armonía II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TV2",
+"nombre": "Técnica Vocal Básica y Cuidados de la Voz II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IA2",
+"nombre": "Instrumento Aplicado II (Piano)",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PDC1",
+"nombre": "Práctica y Dirección Coral I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HBAR",
+"nombre": "Seminario de Historia de la Música y Apreciación Musical: Barroco",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FITA",
+"nombre": "Seminario de Fonética de Idiomas: Italiano",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HCLA",
+"nombre": "Seminario de Historia de la Música y Apreciación Musical: Clasicismo",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FALE",
+"nombre": "Seminario de Fonética de Idiomas: Alemán",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IA3",
+"nombre": "Instrumento Aplicado III (Piano)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PDC2",
+"nombre": "Práctica y Dirección Coral II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TCVI1",
+"nombre": "Taller de Práctica de Conjunto Vocal e Instrumental I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HROM",
+"nombre": "Seminario de Historia de la Música y Apreciación Musical: Romanticismo",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FING",
+"nombre": "Seminario de Fonética de Idiomas: Inglés",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ACXX",
+"nombre": "Armonía y Contrapunto Siglo XX",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HSXX",
+"nombre": "Seminario de Historia de la Música y Apreciación Musical: Siglo XX",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FOLK",
+"nombre": "Seminario de Folklore Musical Argentino",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IA4",
+"nombre": "Instrumento Aplicado IV (Piano)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IRC1",
+"nombre": "Interpretación y Repertorio Coral I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "No se puede rendir libre"
+},
+{
+"codigo": "TCVI2",
+"nombre": "Taller de Práctica de Conjunto Vocal e Instrumental II",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DO1",
+"nombre": "Dirección Orquestal I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FFRA",
+"nombre": "Seminario de Fonética de Idiomas: Francés",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HMAL",
+"nombre": "Seminario de Historia de la Música Argentina y Latinoamericana",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TARR",
+"nombre": "Taller de Arreglos de Música Vocal e Instrumental",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IMVA",
+"nombre": "Seminario de Interpretación de la Música Vocal Antigua: Medioevo y Renacimiento",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SOG",
+"nombre": "Seminario de Organización y Gestión",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TINV",
+"nombre": "Taller de Investigación en Artes",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IRC2",
+"nombre": "Interpretación y Repertorio Coral II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "No se puede rendir libre"
+},
+{
+"codigo": "DO2",
+"nombre": "Dirección Orquestal II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ICBAR",
+"nombre": "Seminario de Interpretación Coral de la Música Antigua: Barroco",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FEM",
+"nombre": "Filosofía y Estética de la Música",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TF",
+"nombre": "Trabajo Final",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 120,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis"
+},
+{
+"codigo": "IDIOMA",
+"nombre": "Prueba de suficiencia en idioma moderno",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Inglés, francés, portugués, alemán o italiano"
+}
+]
+},
+"UNC|Licenciatura en Diseño del Paisaje": {
+"universidad": "UNC",
+"carrera": "Licenciatura en Diseño del Paisaje",
+"id": "UNC_lic_diseno_del_paisaje",
+"unidad_academica": "Universidad Nacional de Córdoba",
+"plan": "Plan de Estudios Licenciatura en Diseño del Paisaje (FCA–FAUD, UNC; sin resolución visible en la fuente)",
+"titulo_intermedio": "Técnico Universitario en Diseño del Paisaje",
+"duracion_cuatrimestres": 8,
+"carga_horaria_total": 2665,
+"creditos_totales": 198,
+"modalidad": "presencial",
+"fuente": "https://faud.unc.edu.ar/carrera-de-diseno-del-paisaje/",
+"fuente_correlatividades_detalle": "Facultad de Arquitectura, Urbanismo y Diseño",
+"notas": "Los créditos son RTF; las 2 optativas de 60 hs deben corresponder al ámbito del diseño del paisaje (oferta FCA/FAUD u otra institución, con acuerdo de la Comisión de Pases y Equivalencias); para graduarse hay que acreditar todos los espacios, el Practicanato y el Proyecto Académico Integrador, además de las obligatorias complementarias (Idioma, Compromiso Social Estudiantil y Ética y Desarrollo Personal); no se pudieron obtener las correlatividades por falta de cupo de consultas web. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "ICA",
+"nombre": "Introducción a las Ciencias Agropecuarias",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 113,
+"creditos": 3,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Previo al 1° cuatrimestre"
+},
+{
+"codigo": "MAT",
+"nombre": "Matemática",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 65,
+"creditos": 5.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FIS",
+"nombre": "Física",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": 3.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "BOTM",
+"nombre": "Botánica Morfológica",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 80,
+"creditos": 3.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SGE",
+"nombre": "Sistemas Gráficos de Expresión",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 120,
+"creditos": 7,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "PRO1",
+"nombre": "Proyecto I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 128,
+"creditos": 7,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "BOTT",
+"nombre": "Botánica Taxonómica",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 80,
+"creditos": 3.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TPDJ",
+"nombre": "Taller de Prácticas en Diseño de Jardinería",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 80,
+"creditos": 3.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SHO",
+"nombre": "Seguridad e Higiene en Obras",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 30,
+"creditos": 2.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "RYD",
+"nombre": "Riego y Drenaje",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 32,
+"creditos": 2.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TMS",
+"nombre": "Topografía y Manejo de Suelos",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 32,
+"creditos": 2.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EDP",
+"nombre": "Empresa de Diseño del Paisaje",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 32,
+"creditos": 2.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MT1",
+"nombre": "Manejo Técnico I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 128,
+"creditos": 12,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "INF",
+"nombre": "Informática",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 80,
+"creditos": 3.5,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "MOR",
+"nombre": "Morfología",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 120,
+"creditos": 12,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "PRO2",
+"nombre": "Proyecto II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 128,
+"creditos": 12,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "IP1",
+"nombre": "Infraestructura del Paisaje I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AGM",
+"nombre": "Agrometeorología",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 80,
+"creditos": 3.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FVE",
+"nombre": "Fisiología Vegetal",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 80,
+"creditos": 3.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SYS",
+"nombre": "Suelos y Sustratos",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 32,
+"creditos": 2.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IP2",
+"nombre": "Infraestructura del Paisaje II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MT2",
+"nombre": "Manejo Técnico II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 128,
+"creditos": 12,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "HAUP",
+"nombre": "Historia de la Arquitectura, Urbanismo y Paisaje",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 63,
+"creditos": 6,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "MURB",
+"nombre": "Morfología Urbana",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 60,
+"creditos": 6,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "APAI",
+"nombre": "Arquitectura Paisajista",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 100,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "FINT",
+"nombre": "Formación Integral",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 80,
+"creditos": 2,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Se acredita durante la carrera"
+},
+{
+"codigo": "MGP",
+"nombre": "Manejo y Gestión del Paisaje",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 50,
+"creditos": 5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPT1",
+"nombre": "Optativa I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 60,
+"creditos": 4,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "OPT2",
+"nombre": "Optativa II",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 60,
+"creditos": 4,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "PRAC",
+"nombre": "Practicanato",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 100,
+"creditos": 10,
+"correlativas": [],
+"tipo": "pps",
+"requisito": "Estancia de práctica profesional según el Reglamento de Enseñanza"
+},
+{
+"codigo": "PAI",
+"nombre": "Proyecto Académico Integrador",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 260,
+"creditos": 26,
+"correlativas": [],
+"tipo": "tesis",
+"requisito": "Anual; requisitos según el Reglamento de Enseñanza"
+},
+{
+"codigo": "IDI",
+"nombre": "Idioma",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 50,
+"creditos": 2,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Obligatoria complementaria"
+},
+{
+"codigo": "CSE",
+"nombre": "Compromiso Social Estudiantil",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 30,
+"creditos": 2.5,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Obligatoria complementaria"
+},
+{
+"codigo": "EDP2",
+"nombre": "Ética y Desarrollo Personal",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 40,
+"creditos": 3,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Obligatoria complementaria"
+}
+]
+},
+"UNC|Licenciatura Universitaria en Diseño del Paisaje": {
+"universidad": "UNC",
+"carrera": "Licenciatura Universitaria en Diseño del Paisaje",
+"id": "UNC_lic_diseno_del_paisaje2",
+"unidad_academica": "Universidad Nacional de Córdoba",
+"plan": "Plan de Estudios Licenciatura en Diseño del Paisaje (FCA-FAUD UNC; RHCS 1543/22 según título del archivo de FCA, no verificado)",
+"duracion_cuatrimestres": 8,
+"carga_horaria_total": 2665,
+"creditos_totales": 198,
+"modalidad": "presencial",
+"fuente": "https://agro.unc.edu.ar/estudios/carreras-de-grado/",
+"fuente_correlatividades_detalle": "Facultad de Ciencias Agropecuarias",
+"notas": "Se requieren 2 optativas (60 h, 4 RTF c/u) de la oferta FCA/FAUD u otras instituciones, Practicanato (práctica profesional), Proyecto Académico Integrador, Formación Integral (actividades extracurriculares) y las obligatorias complementarias Idioma, Compromiso Social Estudiantil y Ética y Desarrollo Personal; el documento obtenido (copia FAUD) no incluye correlatividades. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "ICA",
+"nombre": "Introducción a las Ciencias Agropecuarias",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 113,
+"creditos": 5.5,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Previo al 1° cuatrimestre"
+},
+{
+"codigo": "MAT",
+"nombre": "Matemática",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 65,
+"creditos": 3,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FIS",
+"nombre": "Física",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": 3.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "BOTM",
+"nombre": "Botánica Morfológica",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 80,
+"creditos": 3.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SGE",
+"nombre": "Sistemas Gráficos de Expresión",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 120,
+"creditos": 7,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "PROY1",
+"nombre": "Proyecto I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 128,
+"creditos": 7,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "BOTT",
+"nombre": "Botánica Taxonómica",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 80,
+"creditos": 3.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TPDJ",
+"nombre": "Taller de Prácticas en Diseño de Jardinería",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 80,
+"creditos": 3.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SHO",
+"nombre": "Seguridad e Higiene en Obras",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 30,
+"creditos": 2.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "RYD",
+"nombre": "Riego y Drenaje",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 32,
+"creditos": 2.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TMS",
+"nombre": "Topografía y Manejo de Suelos",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 32,
+"creditos": 2.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EDP",
+"nombre": "Empresa de Diseño del Paisaje",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 32,
+"creditos": 2.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MT1",
+"nombre": "Manejo Técnico I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 128,
+"creditos": 12,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "INF",
+"nombre": "Informática",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 80,
+"creditos": 3.5,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "MORF",
+"nombre": "Morfología",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 120,
+"creditos": 12,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "PROY2",
+"nombre": "Proyecto II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 128,
+"creditos": 12,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "INFP1",
+"nombre": "Infraestructura del Paisaje I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SYS",
+"nombre": "Suelos y Sustratos",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 32,
+"creditos": 2.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "INFP2",
+"nombre": "Infraestructura del Paisaje II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AGROM",
+"nombre": "Agrometeorología",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 80,
+"creditos": 3.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FISV",
+"nombre": "Fisiología Vegetal",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 80,
+"creditos": 3.5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MT2",
+"nombre": "Manejo Técnico II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 128,
+"creditos": 12,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "HAUP",
+"nombre": "Historia de la Arquitectura, Urbanismo y Paisaje",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 63,
+"creditos": 6,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "MORFU",
+"nombre": "Morfología Urbana",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 60,
+"creditos": 6,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "ARQP",
+"nombre": "Arquitectura Paisajista",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 100,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Anual"
+},
+{
+"codigo": "FINT",
+"nombre": "Formación Integral",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 80,
+"creditos": 2,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Actividades extracurriculares acreditadas durante la carrera"
+},
+{
+"codigo": "MGP",
+"nombre": "Manejo y Gestión del Paisaje",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 50,
+"creditos": 5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPT1",
+"nombre": "Optativa I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 60,
+"creditos": 4,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "OPT2",
+"nombre": "Optativa II",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 60,
+"creditos": 4,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "PRACT",
+"nombre": "Practicanato",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 100,
+"creditos": 10,
+"correlativas": [],
+"tipo": "pps",
+"requisito": "Anual; estadía de práctica profesional"
+},
+{
+"codigo": "PAI",
+"nombre": "Proyecto Académico Integrador (PAI)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 260,
+"creditos": 26,
+"correlativas": [],
+"tipo": "tesis",
+"requisito": "Anual"
+},
+{
+"codigo": "IDI",
+"nombre": "Idioma",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 50,
+"creditos": 2,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Obligatoria complementaria"
+},
+{
+"codigo": "CSE",
+"nombre": "Compromiso Social Estudiantil",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 30,
+"creditos": 2.5,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Obligatoria complementaria"
+},
+{
+"codigo": "EDP2",
+"nombre": "Ética y Desarrollo Personal",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 40,
+"creditos": 3,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Obligatoria complementaria"
+}
+]
+},
+"UNC|Licenciatura en Economía": {
+"universidad": "UNC",
+"carrera": "Licenciatura en Economía",
+"id": "UNC_lic_economia",
+"unidad_academica": "Universidad Nacional de Córdoba",
+"plan": "Plan de Estudios 2009 Licenciatura en Economía (RHCS 367/2008; mod. Ord. HCD 461/08, 484/09, 486/11, 501/11, 528/13, 533/14)",
+"duracion_cuatrimestres": 10,
+"carga_horaria_total": 2874,
+"modalidad": "presencial",
+"fuente": "https://www.eco.unc.edu.ar/index.php/carreras-de-grado-estudios/lic-en-economia",
+"fuente_correlatividades_detalle": "Facultad de Ciencias Económicas",
+"notas": "Se eligen un Área Específica (A Economía Pública y Políticas Sociales, B Planeamiento y Desarrollo, C Empresas y Finanzas, D Metodología/Historia/Enfoques Contemporáneos, E Métodos Cuantitativos) y 6 electivas de 84 h, al menos 3 del área; antes de cursar asignaturas del 5.º semestre hay que aprobar suficiencia de inglés e informática; el Trabajo Final puede iniciarse con 26 asignaturas aprobadas y exige suficiencia de portugués antes de la defensa (1 crédito = 20 h). Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "IEUE",
+"nombre": "Introducción a los Estudios Universitarios y a la Economía",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 34,
+"creditos": 1.7,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "ICONT",
+"nombre": "Introducción a la Contabilidad",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 34,
+"creditos": 1.7,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "IMAT",
+"nombre": "Introducción a la Matemática",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 34,
+"creditos": 1.7,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "PEEA",
+"nombre": "Principios y Estructura de la Economía",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"IEUE",
+"IMAT"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MAT1",
+"nombre": "Matemática I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 70,
+"creditos": 3.5,
+"correlativas": [
+"IMAT"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IADM",
+"nombre": "Introducción a la Administración",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 56,
+"creditos": 2.8,
+"correlativas": [
+"ICONT"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ICS",
+"nombre": "Introducción a las Ciencias Sociales",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 56,
+"creditos": 2.8,
+"correlativas": [
+"IEUE"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CONT1",
+"nombre": "Contabilidad I",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"ICONT"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MAT2",
+"nombre": "Matemática II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 70,
+"creditos": 3.5,
+"correlativas": [
+"MAT1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MIC1",
+"nombre": "Microeconomía I",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"PEEA"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DCA",
+"nombre": "Derecho Constitucional y Administrativo",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 56,
+"creditos": 2.8,
+"correlativas": [
+"ICS"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MAT3",
+"nombre": "Matemática III",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"MAT2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EST1",
+"nombre": "Estadística I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 70,
+"creditos": 3.5,
+"correlativas": [
+"MAT2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MAC1",
+"nombre": "Macroeconomía I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"MIC1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HES",
+"nombre": "Historia Económica y Social",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 70,
+"creditos": 3.5,
+"correlativas": [
+"ICS",
+"MAC1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MIC2",
+"nombre": "Microeconomía II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"MIC1",
+"MAT3"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EST2",
+"nombre": "Estadística II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"EST1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MAC2",
+"nombre": "Macroeconomía II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"MAC1"
+],
+"tipo": "obligatoria",
+"requisito": "Suficiencia de inglés e informática aprobada"
+},
+{
+"codigo": "EST3",
+"nombre": "Estadística III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"EST2"
+],
+"tipo": "obligatoria",
+"requisito": "Suficiencia de inglés e informática aprobada"
+},
+{
+"codigo": "MIC3",
+"nombre": "Microeconomía III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"MIC2"
+],
+"tipo": "obligatoria",
+"requisito": "Suficiencia de inglés e informática aprobada"
+},
+{
+"codigo": "EIND",
+"nombre": "Economía Industrial",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"MIC2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FPUB",
+"nombre": "Finanzas Públicas",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"MIC2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ECM1",
+"nombre": "Econometría I",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"EST3"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EINT",
+"nombre": "Economía Internacional",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"MIC3",
+"MAC2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EPI",
+"nombre": "Evaluación de Proyectos de Inversión",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"MIC3"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EMON",
+"nombre": "Economía Monetaria",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"MAT3",
+"MAC2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HEA",
+"nombre": "Historia Económica Argentina",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"HES",
+"MAC2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PFIS",
+"nombre": "Política Fiscal",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"EMON",
+"FPUB"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ELEC1",
+"nombre": "Electiva (1 asignatura)",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Correlativas según la electiva elegida"
+},
+{
+"codigo": "PMA",
+"nombre": "Política Macroeconómica en Argentina",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"HEA",
+"FPUB"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HPAE",
+"nombre": "Historia del Pensamiento y del Análisis Económico",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 84,
+"creditos": 4.2,
+"correlativas": [
+"MIC3",
+"MAC2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ELEC2",
+"nombre": "Electivas (2 asignaturas)",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 168,
+"creditos": 8.4,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Correlativas según la electiva elegida"
+},
+{
+"codigo": "ELEC3",
+"nombre": "Electivas (3 asignaturas)",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 252,
+"creditos": 12.6,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Al menos 3 de las 6 electivas del Área Específica elegida"
+},
+{
+"codigo": "TF",
+"nombre": "Trabajo Final",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 140,
+"creditos": 7,
+"correlativas": [],
+"tipo": "tesis",
+"requisito": "26 asignaturas aprobadas para iniciarlo; suficiencia de portugués antes de la defensa"
+}
+]
+},
+"UNC|Licenciatura en Educación Musical": {
+"universidad": "UNC",
+"carrera": "Licenciatura en Educación Musical",
+"id": "UNC_lic_educacion_musical",
+"unidad_academica": "Universidad Nacional de Córdoba",
+"plan": "Plan 2024 publicado por la Facultad de Artes (documento: RHCS 810/2012, EXP-UNC 0058704/2011)",
+"titulo_intermedio": "10",
+"carga_horaria_total": 2956,
+"modalidad": "presencial",
+"fuente": "https://artes.unc.edu.ar/departamentos/departamento-de-musica/carreras/",
+"fuente_correlatividades_detalle": "Facultad de Artes",
+"notas": "Requiere curso de ingreso de 100 h y prueba de suficiencia en un idioma extranjero; el ciclo básico (1° y 2° año) es común con el Profesorado en Educación Musical; hay cinco seminarios electivos que se renuevan cada año y no se pueden rendir libres; el Trabajo Final (120 h) es de investigación educativa en música; el documento no tiene correlatividades, y la mayoría de las horas y créditos por materia no se leían en el escaneo (los cuatrimestres se estimaron según el orden del listado). Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"duracion_cuatrimestres": 10,
+"materias": [
+{
+"codigo": "IEMU",
+"nombre": "Introducción a los Estudios Musicales Universitarios (curso de nivelación)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 100,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Curso de ingreso obligatorio"
+},
+{
+"codigo": "EARM",
+"nombre": "Elementos de Armonía",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IHA",
+"nombre": "Introducción a la Historia de las Artes",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IA1",
+"nombre": "Instrumento Aplicado I (piano o guitarra)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TVB",
+"nombre": "Técnica Vocal Básica y Cuidado de la Voz",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AUD1",
+"nombre": "Audioperceptiva I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IIAEM",
+"nombre": "Introducción a la Informática Aplicada a la Educación Musical",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PED",
+"nombre": "Pedagogía",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PI1",
+"nombre": "Práctica Instrumental I",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IA2",
+"nombre": "Instrumento Aplicado II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PDC1",
+"nombre": "Práctica y Dirección Coral I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CYM1",
+"nombre": "Cuerpo y Movimiento I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AUD2",
+"nombre": "Audioperceptiva II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HMED",
+"nombre": "Seminario de Historia de la Música y Apreciación Musical: Origen, Medioevo y Renacimiento",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DIDG",
+"nombre": "Didáctica General",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PI2",
+"nombre": "Práctica Instrumental II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HBAR",
+"nombre": "Seminario de Historia de la Música y Apreciación Musical: Barroco",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PI3",
+"nombre": "Práctica Instrumental III",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PSED",
+"nombre": "Psicología Educacional",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PDC2",
+"nombre": "Práctica y Dirección Coral II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IA3",
+"nombre": "Instrumento Aplicado III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ECED",
+"nombre": "Estudios Culturales y Educación",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HCLA",
+"nombre": "Seminario de Historia de la Música y Apreciación Musical: Clasicismo",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PI4",
+"nombre": "Práctica Instrumental IV",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ELEC1",
+"nombre": "Seminario electivo",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "HROM",
+"nombre": "Seminario de Historia de la Música y Apreciación Musical: Romanticismo",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FILED",
+"nombre": "Filosofía de la Educación",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TARR",
+"nombre": "Taller de Arreglos de Música Vocal e Instrumental",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IA4",
+"nombre": "Instrumento Aplicado IV",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FOLK",
+"nombre": "Seminario de Folclore Musical Argentino",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HSXX1",
+"nombre": "Seminario de Historia de la Música y Apreciación Musical: Siglo XX (I)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EDESP",
+"nombre": "Seminario de Educación Especial",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ELEC2",
+"nombre": "Seminario electivo (Práctica musical)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "INVED",
+"nombre": "Investigación Educativa",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TINV",
+"nombre": "Taller de Investigación en Artes",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HMAL",
+"nombre": "Seminario de Historia de la Música y Apreciación Musical: Música Argentina y Latinoamericana",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ELEC3",
+"nombre": "Seminario electivo",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "FEM",
+"nombre": "Filosofía y Estética Musical",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PEPEM",
+"nombre": "Políticas Educativas y Planificación de la Enseñanza Musical",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HSXX2",
+"nombre": "Seminario de Historia de la Música y Apreciación Musical: Siglo XX (II)",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ELEC4",
+"nombre": "Seminario electivo",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "DPM",
+"nombre": "Desarrollo de Proyectos en Música",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ELEC5",
+"nombre": "Seminario electivo",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "TF",
+"nombre": "Trabajo Final",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 120,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis"
+},
+{
+"codigo": "IDIOMA",
+"nombre": "Prueba de suficiencia en idioma extranjero",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Alemán, inglés, francés, italiano o portugués"
+}
+]
+},
+"UNC|Licenciatura en Gestión Universitaria": {
+"universidad": "UNC",
+"carrera": "Licenciatura en Gestión Universitaria",
+"id": "UNC_lic_gestion_universitaria",
+"unidad_academica": "Universidad Nacional de Córdoba",
+"plan": "Licenciatura en Gestión Universitaria, OHCD 555/2018 (correlatividades rectificadas por RD-2021-20; Res. ME 1768/2019)",
+"titulo_intermedio": "Bachiller Universitario en Gestión Universitaria (OHCD-2026-6)",
+"duracion_cuatrimestres": 9,
+"carga_horaria_total": 2613,
+"creditos_totales": 87,
+"modalidad": "presencial",
+"fuente": "https://www.eco.unc.edu.ar/carreras-de-grado-estudios/licenciatura-en-gestion-universitaria",
+"fuente_correlatividades_detalle": "Facultad de Ciencias Económicas",
+"notas": "Se transcribe la orientación Administración de Instituciones Universitarias; la orientación en Instituciones Universitarias de Salud cambia las asignaturas 20-28 (Administración Hospitalaria, Higiene y Seguridad Laboral, Administración de Servicios Informáticos en Salud, Taller de Bioética, Optativa 1, Auditoría Médica, Costos y Financiamiento de Instituciones Sanitarias, Bioseguridad, Portugués Básico); el plan incluye dos optativas de 70 h y un Trabajo Final de 240 h que requiere tener aprobadas todas las asignaturas; los créditos se expresan en RTF (87 en total). Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "1",
+"nombre": "Ciclo de Nivelación",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 63,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "2",
+"nombre": "Introducción al Estudio de las Organizaciones",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 70,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "3",
+"nombre": "Informática",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 84,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "4",
+"nombre": "Introducción al Derecho",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 84,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5",
+"nombre": "Problemática Universitaria I",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 84,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "6",
+"nombre": "Inglés",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 84,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "7",
+"nombre": "Sistemas de Información",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 84,
+"creditos": null,
+"correlativas": [
+"3"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "8",
+"nombre": "Economía y Finanzas",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 84,
+"creditos": null,
+"correlativas": [
+"2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "9",
+"nombre": "Técnicas Cuantitativas",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 84,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10",
+"nombre": "Organización Universitaria",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 70,
+"creditos": null,
+"correlativas": [
+"5"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "11",
+"nombre": "Política y Legislación Universitaria",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 84,
+"creditos": null,
+"correlativas": [
+"4"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "12",
+"nombre": "Problemática Universitaria II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 84,
+"creditos": null,
+"correlativas": [
+"5"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "13",
+"nombre": "Estructura, Organización y Control",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 84,
+"creditos": null,
+"correlativas": [
+"10"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "14",
+"nombre": "Administración Universitaria",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 84,
+"creditos": null,
+"correlativas": [
+"11"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "15",
+"nombre": "Gestión Universitaria",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 84,
+"creditos": null,
+"correlativas": [
+"2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "16",
+"nombre": "Psicología Institucional",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 84,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "17",
+"nombre": "Gestión del Capital Humano",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 84,
+"creditos": null,
+"correlativas": [
+"15"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "18",
+"nombre": "Gestión de la Información",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 84,
+"creditos": null,
+"correlativas": [
+"7"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "19",
+"nombre": "Estadística Aplicada",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 84,
+"creditos": null,
+"correlativas": [
+"7"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "20",
+"nombre": "Sistema de Educación Superior y Normativa",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 84,
+"creditos": null,
+"correlativas": [
+"13",
+"14"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "21",
+"nombre": "Costos y Financiamiento Universitario",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 84,
+"creditos": null,
+"correlativas": [
+"14"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "22",
+"nombre": "Planeamiento Estratégico",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 84,
+"creditos": null,
+"correlativas": [
+"15"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "23",
+"nombre": "Régimen Jurídico Laboral Docente y Nodocente",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 84,
+"creditos": null,
+"correlativas": [
+"4"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "24",
+"nombre": "Optativa 1",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 70,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "25",
+"nombre": "Políticas Universitarias Comparadas",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 84,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "26",
+"nombre": "Planificación y Evaluación de Proyectos",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 84,
+"creditos": null,
+"correlativas": [
+"22"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "27",
+"nombre": "Portugués Básico",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 84,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "28",
+"nombre": "Optativa 2",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 70,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "29",
+"nombre": "Seminario de Trabajo Final",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 84,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "30",
+"nombre": "Trabajo Final",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 240,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9",
+"10",
+"11",
+"12",
+"13",
+"14",
+"15",
+"16",
+"17",
+"18",
+"19",
+"20",
+"21",
+"22",
+"23",
+"24",
+"25",
+"26",
+"27",
+"28",
+"29"
+],
+"tipo": "tesis",
+"requisito": "Todas las asignaturas aprobadas; proyecto de intervención con tutor"
+}
+]
+},
+"UNC|Licenciatura en Interpretación Instrumental": {
+"universidad": "UNC",
+"carrera": "Licenciatura en Interpretación Instrumental",
+"id": "UNC_lic_interpretacion_instrumental",
+"unidad_academica": "Universidad Nacional de Córdoba",
+"plan": "Licenciatura en Interpretación Instrumental, Plan 2012 (Res. HCS 697/12; RD 136/2012), orientación Piano",
+"duracion_cuatrimestres": 10,
+"carga_horaria_total": 3100,
+"creditos_totales": 307,
+"modalidad": "presencial",
+"fuente": "https://artes.unc.edu.ar/departamentos/departamento-de-musica/carreras/",
+"fuente_correlatividades_detalle": "Facultad de Artes",
+"notas": "Se listan las materias de la orientación Piano. En Violín, Viola y Violoncello, Literatura Pianística I y II y Práctica de Acompañamiento se reemplazan por Instrumento Aplicado I y II (Piano) y Repertorio para Instrumentos de Cuerda. El plan tiene 4 seminarios electivos de 48 h (de Música, otros departamentos de Artes o la FFyH) y un seminario optativo (Folklore, Tango o Música Latinoamericana). Los seminarios no pueden rendirse libres. Para egresar se exige la Prueba de Suficiencia en Idioma Extranjero y el Trabajo Final (120 h), que incluye un concierto público. Las correlativas se corrigieron por un desfase de numeración del OCR de la fuente. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "IEMU",
+"nombre": "Introducción a los Estudios Musicales Universitarios (Nivelación)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 100,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Curso de ingreso obligatorio (intensivo feb/mar o cuatrimestral)"
+},
+{
+"codigo": "IP1",
+"nombre": "Instrumento Principal I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 128,
+"creditos": 13,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ARM",
+"nombre": "Elementos de Armonía",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IHA",
+"nombre": "Introducción a la Historia de las Artes",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TPC1",
+"nombre": "Taller de Práctica de Conjunto Vocal e Instrumental I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AUD1",
+"nombre": "Audioperceptiva I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "STC1",
+"nombre": "Seminario de Técnicas Corporales I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "STC2",
+"nombre": "Seminario de Técnicas Corporales II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"STC1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IP2",
+"nombre": "Instrumento Principal II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 128,
+"creditos": 13,
+"correlativas": [
+"IP1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AM1",
+"nombre": "Análisis Musical I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"ARM"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CC1",
+"nombre": "Conjunto de Cámara I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 128,
+"creditos": 13,
+"correlativas": [
+"IP1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TPC2",
+"nombre": "Taller de Práctica de Conjunto Vocal e Instrumental II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"TPC1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AUD2",
+"nombre": "Audioperceptiva II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"AUD1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HBAR",
+"nombre": "Seminario de Historia de la Música: Barroco",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"IHA"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HCLA",
+"nombre": "Seminario de Historia de la Música: Clasicismo",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"HBAR"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IP3",
+"nombre": "Instrumento Principal III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 128,
+"creditos": 13,
+"correlativas": [
+"IP2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AM2",
+"nombre": "Análisis Musical II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"AM1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CC2",
+"nombre": "Conjunto de Cámara II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 128,
+"creditos": 13,
+"correlativas": [
+"CC1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LP1",
+"nombre": "Literatura Pianística I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HROM",
+"nombre": "Seminario de Historia de la Música: Romanticismo",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"HCLA"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SOPT",
+"nombre": "Seminario Optativo (Folklore Musical Argentino / Tango / Música Latinoamericana)",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "ELEC1",
+"nombre": "Seminario Electivo I",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "IP4",
+"nombre": "Instrumento Principal IV",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 128,
+"creditos": 13,
+"correlativas": [
+"IP3"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CC3",
+"nombre": "Conjunto de Cámara III",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 128,
+"creditos": 13,
+"correlativas": [
+"CC2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LP2",
+"nombre": "Literatura Pianística II",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"LP1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FEM",
+"nombre": "Filosofía y Estética de la Música",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HS20",
+"nombre": "Seminario de Historia de la Música: Siglo XX",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"HROM"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PACO",
+"nombre": "Práctica de Acompañamiento",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"IP3"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ELEC2",
+"nombre": "Seminario Electivo II",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "TIA",
+"nombre": "Taller de Investigación en Artes",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IP5",
+"nombre": "Instrumento Principal V",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 128,
+"creditos": 13,
+"correlativas": [
+"IP4"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CC4",
+"nombre": "Conjunto de Cámara IV",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 128,
+"creditos": 13,
+"correlativas": [
+"CC3"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ELEC3",
+"nombre": "Seminario Electivo III",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "ELEC4",
+"nombre": "Seminario Electivo IV",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "HMAL",
+"nombre": "Seminario de Historia de la Música: Música Argentina y Latinoamericana",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"HS20"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TFL",
+"nombre": "Trabajo Final de Licenciatura",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 120,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis",
+"requisito": "Instancia teórica y concierto público; reglamentación específica"
+},
+{
+"codigo": "IDI",
+"nombre": "Prueba de Suficiencia en Idioma Extranjero",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Requisito de egreso (inglés, alemán, francés, italiano o portugués)"
+}
+]
+},
+"UNC|Licenciatura en Teatro": {
+"universidad": "UNC",
+"carrera": "Licenciatura en Teatro",
+"id": "UNC_lic_teatro",
+"unidad_academica": "Universidad Nacional de Córdoba",
+"plan": "Licenciatura en Teatro (Res. HCD FFyH 673/2011, EXP-UNC 0047305/2010), orientación Actuación",
+"titulo_intermedio": "Técnico en Escenotecnia (1684 h)",
+"duracion_cuatrimestres": 10,
+"carga_horaria_total": 3306,
+"modalidad": "presencial",
+"fuente": "https://artes.unc.edu.ar/departamentos/departamento-de-teatro/carreras/",
+"fuente_correlatividades_detalle": "Facultad de Artes",
+"notas": "El ciclo básico de dos años es común a las tres orientaciones; se listan las materias de la orientación Actuación (las otras son Teatrología y Artes Escenotécnicas). El plan exige materias electivas de cualquier unidad de la UNC y seminarios electivos propios del Departamento, que solo se aprueban por promoción y no pueden rendirse libres. Para egresar se exige la Prueba de Suficiencia en Idioma Extranjero y el Trabajo Final de Licenciatura (150 h), que tiene reglamento propio. La fuente no da créditos y la correlativa de Introducción a la Teatrología es ilegible. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "1",
+"nombre": "Curso de Nivelación",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 100,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "2",
+"nombre": "Actuación I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "3",
+"nombre": "Cuerpo y Movimiento I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "4",
+"nombre": "Voz y Lenguaje Sonoro I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5",
+"nombre": "Escenotecnia I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "6",
+"nombre": "Taller de Composición y Producción Escénica I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "7",
+"nombre": "Problemática de la Imagen Escénica",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "8",
+"nombre": "Problemáticas del Teatro y la Cultura",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "9",
+"nombre": "Teatro Occidental",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10",
+"nombre": "Actuación II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "11",
+"nombre": "Cuerpo y Movimiento II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"3"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "12",
+"nombre": "Voz y Lenguaje Sonoro II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"4"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "13",
+"nombre": "Diseño Escenográfico I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"7"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "14",
+"nombre": "Escenotecnia II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"5"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "15",
+"nombre": "Taller de Composición y Producción Escénica II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "16",
+"nombre": "Introducción a la Teatrología",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Correlativa ilegible en la fuente"
+},
+{
+"codigo": "17",
+"nombre": "Teatro Argentino",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"9"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "18",
+"nombre": "Actuación III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"10"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "19",
+"nombre": "Cuerpo y Movimiento III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"11"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "20",
+"nombre": "Voz y Lenguaje Sonoro III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"12"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "24",
+"nombre": "Taller de Composición y Producción Escénica III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"15"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "21",
+"nombre": "Teatro Latinoamericano",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"17"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "22",
+"nombre": "Análisis del Texto Dramático",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"16"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "23",
+"nombre": "Taller de Investigación en Artes",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"16"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "25",
+"nombre": "Materia electiva I",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "26",
+"nombre": "Texto Teatral",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"18"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "27",
+"nombre": "Taller de Composición y Producción Escénica IV",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"24"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "28",
+"nombre": "Análisis del Texto Escénico",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"22"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "29",
+"nombre": "Actuación en Cine y T.V.",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"18"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "30",
+"nombre": "Poéticas del Teatro Moderno y Contemporáneo",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"21"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "31",
+"nombre": "Dirección",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"18"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "32",
+"nombre": "Seminario electivo I",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"24"
+],
+"tipo": "optativa"
+},
+{
+"codigo": "33",
+"nombre": "Materia electiva II",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "34",
+"nombre": "Taller de Trabajo Final",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"27"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "32B",
+"nombre": "Seminario electivo II",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"27"
+],
+"tipo": "optativa"
+},
+{
+"codigo": "35",
+"nombre": "Trabajo Final de Licenciatura",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 150,
+"creditos": null,
+"correlativas": [
+"34"
+],
+"tipo": "tesis",
+"requisito": "Según reglamento específico"
+},
+{
+"codigo": "IDI",
+"nombre": "Prueba de Suficiencia en Idioma Extranjero",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Requisito de egreso (alemán, inglés, francés, italiano o portugués)"
+}
+]
+},
+"UNC|Profesorado en Educación Musical": {
+"universidad": "UNC",
+"carrera": "Profesorado en Educación Musical",
+"id": "UNC_prof_educacion_musical",
+"unidad_academica": "Universidad Nacional de Córdoba",
+"plan": "Profesorado en Educación Musical, Plan 2013 (Res. HCD FA 151/2013, EXP-UNC 0037617/2013)",
+"duracion_cuatrimestres": 8,
+"carga_horaria_total": 2788,
+"creditos_totales": 286,
+"modalidad": "presencial",
+"fuente": "https://artes.unc.edu.ar/departamentos/departamento-de-musica/carreras/",
+"fuente_correlatividades_detalle": "Facultad de Artes",
+"notas": "El plan exige 3 seminarios electivos (de la Facultad de Artes o la FFyH) y un seminario optativo de práctica musical. Los electivos y las Prácticas Docentes I a IV no pueden rendirse libres. Para egresar se exige la Prueba de Suficiencia en Idioma Extranjero. El reparto entre cuatrimestres de las materias cuatrimestrales se infirió del orden de la tabla. Las filas de 4.º año suman 48 h y 5 créditos menos que el total declarado (624 h y 64 créditos), así que falta un seminario en la fuente. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "0",
+"nombre": "Introducción a los Estudios Musicales Universitarios",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 100,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Curso de ingreso obligatorio (intensivo feb/mar o cuatrimestral)"
+},
+{
+"codigo": "1",
+"nombre": "Elementos de Armonía",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "2",
+"nombre": "Introducción a la Historia de las Artes",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "3",
+"nombre": "Instrumento Aplicado I (piano o guitarra)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "4",
+"nombre": "Técnica Vocal Básica y Cuidado de la Voz",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5",
+"nombre": "Audioperceptiva I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "6",
+"nombre": "Introducción a la Informática Musical Aplicada",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "7",
+"nombre": "Práctica Docente I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "8",
+"nombre": "Pedagogía",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": 6,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "9",
+"nombre": "Práctica Instrumental I",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10",
+"nombre": "Instrumento Aplicado II (piano o guitarra)",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"3"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "11",
+"nombre": "Práctica y Dirección Coral I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"4",
+"5"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "12",
+"nombre": "Cuerpo y Movimiento I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "13",
+"nombre": "Audioperceptiva II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"5"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "14",
+"nombre": "Seminario de Historia de la Música y Apreciación Musical: Orígenes, Medioevo y Renacimiento",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "15",
+"nombre": "Psicología y Educación",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": 6,
+"correlativas": [
+"8"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "16",
+"nombre": "Práctica Instrumental II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"9"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "17",
+"nombre": "Seminario de Historia de la Música y Apreciación Musical: Barroco",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"14"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "18",
+"nombre": "Práctica Instrumental III",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"16"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "19",
+"nombre": "Didáctica General",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": 6,
+"correlativas": [
+"8"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "20",
+"nombre": "Práctica Docente II: Contextos No Formales",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"7",
+"8"
+],
+"tipo": "pps"
+},
+{
+"codigo": "21",
+"nombre": "Práctica y Dirección Coral II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"11",
+"13"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "22",
+"nombre": "Instrumento Aplicado III (piano o guitarra)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"10"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "23",
+"nombre": "Práctica Docente y Residencia III: Nivel Inicial y Primario",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 128,
+"creditos": 13,
+"correlativas": [
+"15",
+"19",
+"20"
+],
+"tipo": "pps"
+},
+{
+"codigo": "24",
+"nombre": "Filosofía y Educación",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": 6,
+"correlativas": [
+"19"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "25",
+"nombre": "Seminario de Historia de la Música y Apreciación Musical: Clasicismo",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"17"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "26",
+"nombre": "Práctica Instrumental IV",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"18"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "27",
+"nombre": "Seminario Electivo I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "28",
+"nombre": "Seminario de Historia de la Música y Apreciación Musical: Romanticismo",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"25"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "29",
+"nombre": "Tecnología Educativa",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"19"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "30",
+"nombre": "Taller de Arreglos de Música Vocal e Instrumental",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"11",
+"18"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "31",
+"nombre": "Instrumento Aplicado IV (piano o guitarra)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"22"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "32",
+"nombre": "Práctica Docente y Residencia IV: Nivel Secundario",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 128,
+"creditos": 13,
+"correlativas": [
+"23",
+"25",
+"29"
+],
+"tipo": "pps"
+},
+{
+"codigo": "33",
+"nombre": "Seminario de Folclore Musical Argentino",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "34",
+"nombre": "Seminario de Historia de la Música y Apreciación Musical: Siglo XX",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"28"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "27B",
+"nombre": "Seminario Electivo II",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "35",
+"nombre": "Seminario Optativo (Práctica Musical)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "36",
+"nombre": "Seminario de Educación Especial",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "37",
+"nombre": "Seminario de Historia de la Música Argentina y Latinoamericana",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"28"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "27C",
+"nombre": "Seminario Electivo III",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "38",
+"nombre": "Estudios Culturales y Educación",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": 6,
+"correlativas": [
+"24"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IDI",
+"nombre": "Prueba de Suficiencia en Idioma Extranjero",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Requisito de egreso (alemán, inglés, francés, italiano o portugués)"
+}
+]
+},
+"UNC|Profesorado en Teatro": {
+"universidad": "UNC",
+"carrera": "Profesorado en Teatro",
+"id": "UNC_prof_teatro",
+"unidad_academica": "Universidad Nacional de Córdoba",
+"plan": "Profesorado de Teatro (Facultad de Artes UNC; el documento oficial no indica número de resolución)",
+"duracion_cuatrimestres": 8,
+"carga_horaria_total": 2852,
+"creditos_totales": 290,
+"modalidad": "presencial",
+"fuente": "https://artes.unc.edu.ar/departamentos/departamento-de-teatro/carreras/",
+"fuente_correlatividades_detalle": "Facultad de Artes",
+"notas": "Se requieren 34 espacios (31 obligatorios y 3 seminarios electivos elegidos de la oferta del Departamento de Teatro, de otros departamentos o de otras facultades con aval académico), más el Curso de Nivelación (100 h) y una prueba de idioma extranjero (alemán, inglés, francés, italiano o portugués); los Seminarios Electivos y las Prácticas Docentes I a IV no admiten condición de libre, y el plan no distingue entre correlativas regulares y aprobadas. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "0",
+"nombre": "Curso de Nivelación",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 100,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Curso de nivelación de ingreso"
+},
+{
+"codigo": "1",
+"nombre": "Actuación I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"0"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "2",
+"nombre": "Cuerpo y Movimiento I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"0"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "3",
+"nombre": "Voz y Lenguaje Sonoro I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"0"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "4",
+"nombre": "Escenotecnia I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"0"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5",
+"nombre": "Taller de Composición y Producción Escénica I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 128,
+"creditos": 13,
+"correlativas": [
+"0"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "7",
+"nombre": "Práctica Docente I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"0"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "6",
+"nombre": "Teatro Occidental",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 80,
+"creditos": 8,
+"correlativas": [
+"0"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "8",
+"nombre": "Pedagogía",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": 6,
+"correlativas": [
+"7"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "9",
+"nombre": "Actuación II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10",
+"nombre": "Cuerpo y Movimiento II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "11",
+"nombre": "Voz y Lenguaje Sonoro II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"3"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "12",
+"nombre": "Introducción a la Teatrología",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 80,
+"creditos": 8,
+"correlativas": [
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "14",
+"nombre": "Psicología y Educación",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": 6,
+"correlativas": [
+"8"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "15",
+"nombre": "Didáctica General",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": 6,
+"correlativas": [
+"8"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "13",
+"nombre": "Teatro Argentino",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 80,
+"creditos": 8,
+"correlativas": [
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "16",
+"nombre": "Práctica Docente II: Contextos no formales",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"7",
+"8"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "17",
+"nombre": "Actuación III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"9"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "18",
+"nombre": "Cuerpo y Movimiento III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"10"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "19",
+"nombre": "Voz y Lenguaje Sonoro III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"11"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "20",
+"nombre": "Teatro Latinoamericano",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 80,
+"creditos": 8,
+"correlativas": [
+"13"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "21",
+"nombre": "Filosofía y Educación",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": 6,
+"correlativas": [
+"15"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "23",
+"nombre": "Práctica Docente y Residencia III: Nivel inicial y primario",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 128,
+"creditos": 13,
+"correlativas": [
+"14",
+"15",
+"16"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "24",
+"nombre": "Metodología de la Enseñanza Teatral I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"16"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "22",
+"nombre": "Tecnología Educativa",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"15"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "25",
+"nombre": "Análisis del Texto Dramático",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 80,
+"creditos": 8,
+"correlativas": [
+"12"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "26",
+"nombre": "Estudios Culturales y Educación",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": 6,
+"correlativas": [
+"21"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "27",
+"nombre": "Seminario de Educación Especial",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "28",
+"nombre": "Análisis del Texto Escénico",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 80,
+"creditos": 8,
+"correlativas": [
+"25"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "29",
+"nombre": "Seminario Electivo",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "31",
+"nombre": "Metodología de la Enseñanza Teatral II",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"24"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "32",
+"nombre": "Práctica Docente y Residencia IV: Nivel Secundario",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 128,
+"creditos": 13,
+"correlativas": [
+"22",
+"23",
+"24"
+],
+"tipo": "obligatoria",
+"requisito": "En la tabla del plan también figura 13 como correlativa"
+},
+{
+"codigo": "33",
+"nombre": "Seminario Electivo",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "30",
+"nombre": "Poéticas del Teatro Moderno y Contemporáneo",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 80,
+"creditos": 8,
+"correlativas": [
+"20"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "34",
+"nombre": "Seminario Electivo",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "IDIOMA",
+"nombre": "Prueba de idioma extranjero",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Aprobar prueba de idioma extranjero (alemán, inglés, francés, italiano o portugués)"
+}
+]
+},
+"UNC|Tecnicatura Superior en Bromatología": {
+"universidad": "UNC",
+"carrera": "Tecnicatura Superior en Bromatología",
+"id": "UNC_tec_bromatologia",
+"unidad_academica": "Universidad Nacional de Córdoba",
+"plan": "Tecnicatura Superior en Bromatología (Colegio Nacional de Monserrat, UNC; resolución no indicada)",
+"duracion_cuatrimestres": 6,
+"modalidad": "presencial",
+"fuente": "https://carreras.monserrat.unc.edu.ar/tecnicatura-superior-en-bromatologia/",
+"fuente_correlatividades_detalle": "Colegio Nacional de Monserrat",
+"notas": "Plan de 3 años por año, según el folleto oficial de muestra.unc.edu.ar sin horas ni correlatividades; se ingresa con un examen de química orgánica e inorgánica, el cursado es de 18 a 22 hs y el plan incluye prácticas de laboratorio y en establecimientos alimentarios. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "QUI",
+"nombre": "Química",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MATAP",
+"nombre": "Matemática Aplicada",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IA1",
+"nombre": "Industrias Alimentarias I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LEGAL",
+"nombre": "Legislación Alimentaria",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "INFAP",
+"nombre": "Informática Aplicada",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PRA1",
+"nombre": "Práctica I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "QUIAN",
+"nombre": "Química Analítica",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "QUIAP",
+"nombre": "Química Aplicada",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AA1",
+"nombre": "Análisis de los Alimentos I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IA2",
+"nombre": "Industrias Alimentarias II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PRA2",
+"nombre": "Práctica II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "AA2",
+"nombre": "Análisis de los Alimentos II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MICRO",
+"nombre": "Microbiología de los Alimentos",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TOXI",
+"nombre": "Toxicología de los Alimentos",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PRA3",
+"nombre": "Práctica III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+}
+]
+},
+"UNC|Tecnicatura Superior Universitaria en Comercialización": {
+"universidad": "UNC",
+"carrera": "Tecnicatura Superior Universitaria en Comercialización",
+"id": "UNC_tec_comercializacion",
+"unidad_academica": "Universidad Nacional de Córdoba",
+"plan": "Tecnicatura Superior Universitaria en Comercialización (Escuela Superior de Comercio Manuel Belgrano, UNC; resolución no indicada)",
+"duracion_cuatrimestres": 6,
+"modalidad": "presencial",
+"fuente": "http://www.mb.unc.edu.ar/?page_id=458",
+"fuente_correlatividades_detalle": "Escuela Superior de Comercio Manuel Belgrano",
+"notas": "Plan de 3 años con materias anuales (A) y cuatrimestrales (C), según el folleto oficial de muestra.unc.edu.ar sin horas, correlatividades ni resolución; el título es Técnico/a Superior Universitario/a en Comercialización y el plan cierra con un Trabajo final anual. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "COM",
+"nombre": "Comercialización",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EST",
+"nombre": "Estadística",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TIM",
+"nombre": "Técnicas de investigación de mercado",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ECO",
+"nombre": "Economía",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CCNI",
+"nombre": "Cálculo de costos nacionales e internacionales",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ADM",
+"nombre": "Administración",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DCOM",
+"nombre": "Derecho comercial",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ING1",
+"nombre": "Inglés técnico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "POR1",
+"nombre": "Portugués",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OFI",
+"nombre": "Ofimática",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "COMU",
+"nombre": "Comunicaciones en comercialización",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CNI1",
+"nombre": "Comercio y negocios internacionales I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DINT",
+"nombre": "Derecho internacional",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EPS1",
+"nombre": "Estrategias de productos y servicios I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ETSA",
+"nombre": "Estado, trabajo y sociedad en la Argentina contemporánea",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ING2",
+"nombre": "Inglés técnico II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "POR2",
+"nombre": "Portugués II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TI1",
+"nombre": "Taller de integración I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TI2",
+"nombre": "Taller de integración II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CNI2",
+"nombre": "Comercio y negocios internacionales II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EPS2",
+"nombre": "Estrategias de productos y servicios II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PPL",
+"nombre": "Política de productos y logística",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ETI",
+"nombre": "Ética y deontología profesional",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CEL",
+"nombre": "Comercio electrónico",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ING3",
+"nombre": "Inglés técnico III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TF",
+"nombre": "Trabajo final",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis"
+},
+{
+"codigo": "POR3",
+"nombre": "Portugués III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+}
+]
+},
+"UNC|Tecnicatura Superior Universitaria en Administración de Cooperativas y Mutuales": {
+"universidad": "UNC",
+"carrera": "Tecnicatura Superior Universitaria en Administración de Cooperativas y Mutuales",
+"id": "UNC_tec_cooperativas_mutuales",
+"unidad_academica": "Universidad Nacional de Córdoba",
+"plan": "Técnico Superior en Administración Cooperativa y Mutual - Plan de Estudio 1999 (Res. HCS UNC 256/99; Res. MCyE 1659/99)",
+"duracion_cuatrimestres": 4,
+"modalidad": "presencial",
+"fuente": "http://www.mb.unc.edu.ar/?page_id=452",
+"fuente_correlatividades_detalle": "Escuela Superior de Comercio Manuel Belgrano",
+"notas": "Plan 1999 tomado del PDF oficial unc.edu.ar \"carreras terciario Belgrano\" (fechado oct. 2003) porque mb.unc.edu.ar devolvió Access Denied; puede no ser el plan vigente, no indica correlatividades ni horas totales (solo carga semanal: 24 hs/sem en 1er año y 23 hs/sem en 2do año), y exige 4 materias optativas de 3 hs/sem cada una de una oferta común (Estado, Trabajo y Sociedad en la Argentina Contemporánea; Desafíos Económicos en la Argentina Contemporánea; Problemática Política Contemporánea; Los Recursos Humanos y la Empresa; Psicología Organizacional). Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "ORGEMP",
+"nombre": "Organización Empresarial (Administración I)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "RLEG1",
+"nombre": "Régimen Legal I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ECOSOC",
+"nombre": "Economía Social (Cooperativismo y Mutualismo)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DOCHIS",
+"nombre": "Doctrina e Historia del Cooperativismo y Mutualismo",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CONT",
+"nombre": "Contabilidad",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OFIM",
+"nombre": "Ofimática",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TALLER",
+"nombre": "Taller de Integración",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPT1",
+"nombre": "Materias optativas (2 de 3 hs semanales)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "ADM2",
+"nombre": "Administración II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "RLEG2",
+"nombre": "Régimen Legal II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "RTRIB",
+"nombre": "Régimen Tributario",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ETICA",
+"nombre": "Ética Profesional",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MATFIN",
+"nombre": "Matemática Financiera",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPT2",
+"nombre": "Materias optativas (2 de 3 hs semanales)",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+}
+]
+},
+"UNC|Tecnicatura Superior Universitaria en Gestión Financiera": {
+"universidad": "UNC",
+"carrera": "Tecnicatura Superior Universitaria en Gestión Financiera",
+"id": "UNC_tec_gestion_financiera",
+"unidad_academica": "Universidad Nacional de Córdoba",
+"plan": "Técnico Superior en Gestión Financiera - Plan de Estudio 1999 (Res. HCS UNC 256/99; Res. MCyE 1659/99)",
+"duracion_cuatrimestres": 4,
+"modalidad": "presencial",
+"fuente": "http://www.mb.unc.edu.ar/?page_id=454",
+"fuente_correlatividades_detalle": "Escuela Superior de Comercio Manuel Belgrano",
+"notas": "Plan 1999 tomado del PDF oficial unc.edu.ar \"carreras terciario Belgrano\" (fechado oct. 2003) porque mb.unc.edu.ar devolvió Access Denied; puede no ser el plan vigente, no indica correlatividades ni horas totales (carga 23 hs/sem), y exige 3 materias optativas de 3 hs/sem cada una (2 en 1er año y 1 en 2do año) de la oferta común de la Escuela. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "CONT1",
+"nombre": "Contabilidad I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TECBAN",
+"nombre": "Técnica Bancaria",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MATFIN1",
+"nombre": "Matemática Financiera I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ECO1",
+"nombre": "Economía I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OFIM",
+"nombre": "Ofimática",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TALLER",
+"nombre": "Taller de Integración",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPT1",
+"nombre": "Materias optativas (2 de 3 hs semanales)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "POLCRED",
+"nombre": "Política Crediticia y Financiera",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GESTFIN",
+"nombre": "Gestión Financiera",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MATFIN2",
+"nombre": "Matemática Financiera II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DERCOM",
+"nombre": "Derecho Comercial",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ETICA",
+"nombre": "Ética Profesional",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ECO2",
+"nombre": "Economía II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CONT2",
+"nombre": "Contabilidad II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPT2",
+"nombre": "Materia optativa (1 de 3 hs semanales)",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+}
+]
+},
+"UNC|Tecnicatura Superior Universitaria en Recursos Humanos": {
+"universidad": "UNC",
+"carrera": "Tecnicatura Superior Universitaria en Recursos Humanos",
+"id": "UNC_tec_recursos_humanos",
+"unidad_academica": "Universidad Nacional de Córdoba",
+"plan": "Técnico Superior en Recursos Humanos - Plan de Estudio 1999 (Res. HCS UNC 256/99; Res. MCyE 1659/99)",
+"duracion_cuatrimestres": 4,
+"modalidad": "presencial",
+"fuente": "http://www.mb.unc.edu.ar/?page_id=456",
+"fuente_correlatividades_detalle": "Escuela Superior de Comercio Manuel Belgrano",
+"notas": "Plan 1999 tomado del PDF oficial unc.edu.ar \"carreras terciario Belgrano\" (fechado oct. 2003) porque mb.unc.edu.ar devolvió Access Denied; puede no ser el plan vigente, no indica correlatividades ni horas totales (carga 23 hs/sem), y exige 4 materias optativas de 3 hs/sem cada una (2 por año) de la oferta común de la Escuela. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "DERIND",
+"nombre": "Derecho Individual del Trabajo",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DERSS",
+"nombre": "Derecho de la Seguridad Social",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CONT",
+"nombre": "Contabilidad",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ECO",
+"nombre": "Economía",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OFIM",
+"nombre": "Ofimática",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TALLER",
+"nombre": "Taller de Integración",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPT1",
+"nombre": "Materias optativas (2 de 3 hs semanales)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "GESTRH",
+"nombre": "Gestión en Recursos Humanos",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CALCLIQ",
+"nombre": "Cálculo y Técnica Liquidatoria",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DERCOL",
+"nombre": "Derecho Colectivo del Trabajo",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ADM",
+"nombre": "Administración",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ETICA",
+"nombre": "Ética Profesional",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPT2",
+"nombre": "Materias optativas (2 de 3 hs semanales)",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+}
+]
 }
 }
