@@ -120373,5 +120373,2254 @@
 "tipo": "tesis"
 }
 ]
+},
+"UNAU|Licenciatura en Administración de Negocios": {
+"universidad": "UNAU",
+"carrera": "Licenciatura en Administración de Negocios",
+"id": "UNAU_lic_administracion_negocios",
+"unidad_academica": "Universidad Nacional del Alto Uruguay",
+"plan": "Licenciatura en Administración de Negocios (resolución no indicada)",
+"duracion_cuatrimestres": 8,
+"carga_horaria_total": 2784,
+"modalidad": "presencial",
+"fuente": "https://unau.edu.ar/carreras/ciencias_sociales/administracion_negocios",
+"fuente_correlatividades_detalle": "https://unau.edu.ar/contenido/carreras/administracion/plan-estudio.pdf",
+"notas": "Para egresar se deben aprobar las 39 asignaturas obligatorias (2784 horas reloj), sin electivas, y presentar y defender en forma escrita y oral una monografía de grado; el plan no publica créditos ni correlatividades (el PDF de correlativas no tiene texto legible). Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "B.1",
+"nombre": "Administración",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "B.2",
+"nombre": "Microeconomía",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "B.3",
+"nombre": "Elementos de Álgebra y Análisis",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "B.4",
+"nombre": "Sistemas de Información Contable",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C.1",
+"nombre": "Técnicas de Comunicación Empresarial",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.1",
+"nombre": "Marketing y Negocios",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "B.5",
+"nombre": "Matemática Financiera",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "B.6",
+"nombre": "Elementos de Derecho",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C.2",
+"nombre": "Portugués",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C.3",
+"nombre": "Gestión del Conocimiento",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "B.8",
+"nombre": "Estadística Aplicada",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "B.7",
+"nombre": "Derecho de la Empresa",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "B.9",
+"nombre": "Macroeconomía",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.2",
+"nombre": "Administración Estratégica",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C.4",
+"nombre": "Inglés",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.3",
+"nombre": "Contabilidad Gerencial",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.4",
+"nombre": "Investigación de Mercados",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.5",
+"nombre": "Planeamiento y Gestión de la Producción",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "B.10",
+"nombre": "Economía del Sector Público",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.6",
+"nombre": "Dirección Financiera Empresarial",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.7",
+"nombre": "Administración Tributaria",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.8",
+"nombre": "Costos para la Toma de Decisiones",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C.5",
+"nombre": "Sistemas Administrativos Informáticos",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C.6",
+"nombre": "Portugués Técnico",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.9",
+"nombre": "Liderazgo, Conflicto y Negociación",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.10",
+"nombre": "Psicología Laboral y Recursos Humanos",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.11",
+"nombre": "Formulación y Evaluación de Proyectos",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C.7",
+"nombre": "Inglés Técnico",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.12",
+"nombre": "Creatividad e Innovación",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.16",
+"nombre": "Gestión de Ventas y Negociación",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.13",
+"nombre": "Negocios Internacionales",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.14",
+"nombre": "Dirección General y Calidad de Gestión",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.15",
+"nombre": "Simulación de Negocios",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C.8",
+"nombre": "Metodología de la Investigación",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.17",
+"nombre": "Negocios Electrónicos",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.18",
+"nombre": "Administración de Negocios Sustentables",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C.9",
+"nombre": "Taller de Monografía de Grado",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis",
+"requisito": "Presentación escrita y defensa oral de la monografía de grado"
+},
+{
+"codigo": "C.10",
+"nombre": "Oratoria y Presentación Profesional",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C.11",
+"nombre": "Ética Profesional",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+}
+]
+},
+"UNAU|Licenciatura en Ciencias Ambientales": {
+"universidad": "UNAU",
+"carrera": "Licenciatura en Ciencias Ambientales",
+"id": "UNAU_lic_ciencias_ambientales",
+"unidad_academica": "Universidad Nacional del Alto Uruguay",
+"plan": "Licenciatura en Ciencias Ambientales (Res. CS 106/21)",
+"duracion_cuatrimestres": 8,
+"modalidad": "presencial",
+"fuente": "https://unau.edu.ar/carreras/ciencias_aplicadas/ciencias_ambientales",
+"fuente_correlatividades_detalle": "https://unau.edu.ar/contenido/carreras/ciencias_ambientales/plan_estudios.pdf",
+"notas": "Materias y cuatrimestres tomados del listado publicado en la página de la carrera; el PDF del plan es un escaneo, así que no se cargaron horas ni correlatividades (las materias anuales figuran en el primer cuatrimestre del año). Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "A01",
+"nombre": "Cultura Universitaria",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A02",
+"nombre": "Introducción a las Ciencias Ambientales",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A03",
+"nombre": "Biología General",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A04",
+"nombre": "Química General",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A05",
+"nombre": "Matemáticas",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A06",
+"nombre": "Bioquímica",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A07",
+"nombre": "Física",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A08",
+"nombre": "Informática",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A09",
+"nombre": "Lectura y Escritura Académica",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A10",
+"nombre": "Educación Ambiental",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A11",
+"nombre": "Botánica General (anual)",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A12",
+"nombre": "Inglés I (anual)",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A13",
+"nombre": "Zoología General I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A14",
+"nombre": "Estadística",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A15",
+"nombre": "Edafología",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A16",
+"nombre": "Zoología General II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A17",
+"nombre": "Microbiología General",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A18",
+"nombre": "Genética y Evolución",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A19",
+"nombre": "Inglés II (anual)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A20",
+"nombre": "Ordenamiento Territorial",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A21",
+"nombre": "Fisiología Vegetal",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A22",
+"nombre": "Climatología y Cambio Climático",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A23",
+"nombre": "Legislación Ambiental y Ética",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A24",
+"nombre": "Recursos Hídricos y Manejo de Cuencas",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A25",
+"nombre": "Taller de Cartografía y Sistemas de Información Geográfica",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A26",
+"nombre": "Ecología General",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A27",
+"nombre": "Contaminación Ambiental",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A28",
+"nombre": "Estudio de Impacto Ambiental (anual)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A29",
+"nombre": "Taller de Plan de Gestión Ambiental",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A30",
+"nombre": "Gestión y Conservación de los Recursos Naturales",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A31",
+"nombre": "Metodología de la Investigación Científica",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A32",
+"nombre": "Gestión y Responsabilidad Social Ambiental",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A33",
+"nombre": "Sociología y Antropología Ambiental",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A34",
+"nombre": "Economía Política Ambiental",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A35",
+"nombre": "Portugués",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A36",
+"nombre": "Ecoturismo",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A37",
+"nombre": "Taller de Trabajo Final",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis"
+}
+]
+},
+"UNAU|Licenciatura en Kinesiología y Fisiatría": {
+"universidad": "UNAU",
+"carrera": "Licenciatura en Kinesiología y Fisiatría",
+"id": "UNAU_lic_kinesiologia",
+"unidad_academica": "Universidad Nacional del Alto Uruguay",
+"plan": "Plan de estudios Licenciatura en Kinesiología y Fisiatría (UNAU, Dpto. Ciencias de la Salud; resolución no indicada)",
+"duracion_cuatrimestres": 10,
+"carga_horaria_total": 3808,
+"modalidad": "presencial",
+"fuente": "https://unau.edu.ar/carreras/ciencias_salud/kinesiologia_fisioterapia",
+"fuente_correlatividades_detalle": "https://unau.edu.ar/contenido/carreras/kinesiologia/plan-estudio.pdf",
+"notas": "Plan presencial de 5 años con 41 asignaturas y 3808 horas; incluye 3 espacios electivos de 32 h (E.1, E.2, E.3), cada uno con opción A o B, y para el título se exige aprobar todas las asignaturas; el documento no indica créditos y el PDF de correlativas no tiene texto legible. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "B.2",
+"nombre": "Anatomía Humana Descriptiva",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 192,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "B.3",
+"nombre": "Biología Celular",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 160,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "B.1",
+"nombre": "Introducción a la Kinesiología y Fisiatría",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "B.4",
+"nombre": "Química Biológica",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "B.5",
+"nombre": "Física Biomédica",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C.1",
+"nombre": "Portugués",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "B.6",
+"nombre": "Biomecánica",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "B.7",
+"nombre": "Fisiología Humana",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.1",
+"nombre": "Patología General",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C.2",
+"nombre": "Bioestadística",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C.3",
+"nombre": "Informática",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.2",
+"nombre": "Psicología y Psicomotricidad",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.3",
+"nombre": "Kinefilaxia",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.4",
+"nombre": "Práctica Preprofesional",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "E.1",
+"nombre": "Electiva I (A: Introducción al Drenaje Linfático / B: Técnicas de Masaje)",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "P.5",
+"nombre": "Fisioterapia",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.6",
+"nombre": "Kinesioterapia",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 160,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.7",
+"nombre": "Semiopatología Kinésica",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 160,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.8",
+"nombre": "Técnicas de Evaluación Funcional",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.9",
+"nombre": "Farmacología General y Kinésica",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.10",
+"nombre": "Diagnóstico por Imágenes",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.11",
+"nombre": "Actividad Práctica Kinésica",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E.2",
+"nombre": "Electiva II (A: Introducción a la Osteopatía / B: Introducción a la Kinesiología Pediátrica)",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "P.12",
+"nombre": "Clínica Kinésica Traumatológica",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.13",
+"nombre": "Clínica Kinésica General",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.14",
+"nombre": "Práctica Clínica Kinésica",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.15",
+"nombre": "Kinesiología Deportiva",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C.4",
+"nombre": "Inglés I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.16",
+"nombre": "Metodología de la Investigación",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.17",
+"nombre": "Kinesiología Legal y Bioética",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.18",
+"nombre": "Organización de la Salud y Bioseguridad",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.19",
+"nombre": "Prótesis y Órtesis",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E.3",
+"nombre": "Electiva III (A: Introducción a la Kinesiología Oncológica / B: Introducción a la Kinesiología Geriátrica)",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "P.23",
+"nombre": "Práctica Kinésica Obligatoria",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 480,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "P.20",
+"nombre": "Clínica Kinésica Quirúrgica",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.21",
+"nombre": "Clínica Kinésica Médica",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C.5",
+"nombre": "Inglés II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C.6",
+"nombre": "Bioinformática y Rehabilitación Computacional",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C.7",
+"nombre": "Organización, Gestión y Marketing de Servicios de Kinesiología",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.22",
+"nombre": "Planificación del Trabajo Científico y Trabajo Final",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis"
+},
+{
+"codigo": "C.8",
+"nombre": "Ética Profesional",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+}
+]
+},
+"UNAU|Licenciatura en Nutrición": {
+"universidad": "UNAU",
+"carrera": "Licenciatura en Nutrición",
+"id": "UNAU_lic_nutricion",
+"unidad_academica": "Universidad Nacional del Alto Uruguay",
+"plan": "Licenciatura en Nutrición (UNAU)",
+"duracion_cuatrimestres": 10,
+"modalidad": "presencial",
+"fuente": "https://unau.edu.ar/carreras/ciencias_salud/nutricion",
+"fuente_correlatividades_detalle": "https://unau.edu.ar/contenido/carreras/nutricion/plan-estudio.pdf",
+"notas": "Materias y cuatrimestres tomados del listado publicado en la página de la carrera; el PDF del plan es un escaneo, así que no se cargaron horas ni correlatividades (las materias anuales figuran en el primer cuatrimestre del año). Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "N01",
+"nombre": "Anatomía y Fisiología (anual)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N02",
+"nombre": "Bioquímica de la Nutrición (anual)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N03",
+"nombre": "Nutrición (anual)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N04",
+"nombre": "Antropología Alimentaria",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N05",
+"nombre": "Cultura Universitaria",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N06",
+"nombre": "Lectura y Escritura Académica",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N07",
+"nombre": "Portugués",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N08",
+"nombre": "Salud Colectiva",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N09",
+"nombre": "Informática",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N10",
+"nombre": "Técnica Dietética y Arte Culinario (anual)",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N11",
+"nombre": "Microbiología de los Alimentos",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N12",
+"nombre": "Nutrición Materno Infantil",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N13",
+"nombre": "Economía Regional y Alimentaria",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N14",
+"nombre": "Psicología Alimentaria",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N15",
+"nombre": "Bioestadística y Epidemiología",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N16",
+"nombre": "Bromatología y Tecnología de los Alimentos",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N17",
+"nombre": "Legislación Alimentaria",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N18",
+"nombre": "Nutrición en Salud Pública",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N19",
+"nombre": "Evaluación Nutricional",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N20",
+"nombre": "Inglés",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N21",
+"nombre": "Dietoterapia (anual)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N22",
+"nombre": "Fisiopatología (anual)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N23",
+"nombre": "Comercialización y Distribución de Alimentos",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N24",
+"nombre": "Programación y Proyectos Comunitarios",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N25",
+"nombre": "Técnica Dietoterápica",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N26",
+"nombre": "Gestión en Servicios de Alimentación",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N27",
+"nombre": "Nutrición y Didáctica",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N28",
+"nombre": "Fisiopatología y Dietoterapia del Niño",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N29",
+"nombre": "Ética Profesional",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N30",
+"nombre": "Educación Terapéutica en Pacientes Crónicos",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N31",
+"nombre": "Nutrición en Discapacidad y Gerontología",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N32",
+"nombre": "Taller de Emprendedurismo",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N33",
+"nombre": "Educación Alimentaria Nutricional y Comunicación",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N34",
+"nombre": "Marketing y Recursos Humanos",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N35",
+"nombre": "Metodología de la Investigación",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N36",
+"nombre": "Políticas Alimentarias y Nutrición Comunitaria",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N37",
+"nombre": "Nutrición Enteral y Parenteral",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N38",
+"nombre": "Medicamentos y Nutrición",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N39",
+"nombre": "Desarrollo Empresarial Regional",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N40",
+"nombre": "Investigación y Desarrollo",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N41",
+"nombre": "Nutrición Deportiva",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N42",
+"nombre": "Taller de Trabajo Final (anual)",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis"
+},
+{
+"codigo": "N43",
+"nombre": "Prácticas Comunitarias",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "N44",
+"nombre": "Prácticas de Producción",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "N45",
+"nombre": "Prácticas Clínicas",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+}
+]
+},
+"UNAU|Tecnicatura Universitaria en Desarrollo Agropecuario": {
+"universidad": "UNAU",
+"carrera": "Tecnicatura Universitaria en Desarrollo Agropecuario",
+"id": "UNAU_tec_desarrollo_agropecuario",
+"unidad_academica": "Universidad Nacional del Alto Uruguay",
+"plan": "Tecnicatura Universitaria en Desarrollo Agropecuario para Pequeños y Medianos Productores (resolución no indicada)",
+"duracion_cuatrimestres": 6,
+"carga_horaria_total": 1872,
+"modalidad": "presencial",
+"fuente": "https://unau.edu.ar/carreras/ciencias_aplicadas/desarrollo_agropecuario",
+"fuente_correlatividades_detalle": "https://unau.edu.ar/contenido/carreras/desarrollo-agropecuario/plan-estudio.pdf",
+"notas": "Para egresar se deben aprobar las 27 asignaturas obligatorias (1872 horas reloj), sin electivas; las Prácticas Pre-Profesionales son anuales, a campo, e integran los contenidos del año, y la PPP III se articula con el Proyecto Integrador; el plan no publica créditos ni correlatividades (el PDF de correlativas no tiene texto legible). Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "P.2",
+"nombre": "Prácticas Pre-Profesionales I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "B.1",
+"nombre": "Matemáticas",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "B.2",
+"nombre": "Fisicoquímica Agrícola",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "B.3",
+"nombre": "Biología Agrícola",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "B.4",
+"nombre": "Administración",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.1",
+"nombre": "Extensión Rural",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "B.5",
+"nombre": "Suelo y Clima",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "B.6",
+"nombre": "Maquinaria Agrícola",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.3",
+"nombre": "Apoyo a las organizaciones",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.4",
+"nombre": "Viveros",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C.1",
+"nombre": "Portugués",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.6",
+"nombre": "Frutales",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.7",
+"nombre": "Cultivos Industriales",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.8",
+"nombre": "Cultivos Intensivos",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.9",
+"nombre": "Prácticas Pre-Profesionales II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "P.5",
+"nombre": "Desarrollo Rural",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C.2",
+"nombre": "Inglés",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.10",
+"nombre": "Herramientas de Gestión de Calidad",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.11",
+"nombre": "Granja",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.13",
+"nombre": "Agroecología y Desarrollo Sustentable",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.14",
+"nombre": "Acuicultura",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.15",
+"nombre": "Apicultura",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.16",
+"nombre": "Prácticas Pre-Profesionales III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "P.12",
+"nombre": "Sistemas Silvopastoriles",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C.3",
+"nombre": "Sistemas Administrativos Informáticos",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.17",
+"nombre": "Proyecto Integrador",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis"
+},
+{
+"codigo": "C.4",
+"nombre": "Ética Profesional",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+}
+]
+},
+"UNAU|Tecnicatura Universitaria en Instrumentación Quirúrgica": {
+"universidad": "UNAU",
+"carrera": "Tecnicatura Universitaria en Instrumentación Quirúrgica",
+"id": "UNAU_tec_instrumentacion_quirurgica",
+"unidad_academica": "Universidad Nacional del Alto Uruguay",
+"plan": "Plan de estudios Tecnicatura Universitaria en Instrumentación Quirúrgica (UNAU, Dpto. Ciencias de la Salud; resolución no indicada)",
+"duracion_cuatrimestres": 6,
+"carga_horaria_total": 1968,
+"modalidad": "presencial",
+"fuente": "https://unau.edu.ar/carreras/ciencias_salud/instrumentacion_quirurgica",
+"fuente_correlatividades_detalle": "https://unau.edu.ar/contenido/carreras/quirurgico/plan-estudio.pdf",
+"notas": "Plan presencial de 3 años con 27 asignaturas y 1968 horas; incluye 2 espacios electivos de 64 h (E.1 y E.2) con dos opciones cada uno, y para recibirse se deben aprobar todas las asignaturas y el Trabajo Final; el documento no indica créditos y el PDF de correlativas no tiene texto legible. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "B.1",
+"nombre": "Fundamentos Quirúrgicos",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 192,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "B.2",
+"nombre": "Taller de Lectura y Escritura",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "B.3",
+"nombre": "Psicosociología",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.1",
+"nombre": "Anatomía y Fisiología",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.2",
+"nombre": "Bioquímica",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C.1",
+"nombre": "Inglés I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "B.4",
+"nombre": "Actividad Hospitalaria y Primeros Auxilios",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.3",
+"nombre": "Técnica Quirúrgica I",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.4",
+"nombre": "Microbiología, Parasitología y Virología",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C.2",
+"nombre": "Portugués",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E.1",
+"nombre": "Electiva I (Lengua de Señas o Teatro en Salud)",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "P.5",
+"nombre": "Práctica Profesional I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 192,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "B.5",
+"nombre": "Proceso de Esterilización",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "B.6",
+"nombre": "Bioseguridad",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "B.7",
+"nombre": "Proceso de Salud",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C.3",
+"nombre": "Inglés II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "B.8",
+"nombre": "Anestesia y Farmacología",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.6",
+"nombre": "Técnica Quirúrgica II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E.2",
+"nombre": "Electiva II (Ergonomía Laboral o Motivación Laboral)",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "P.7",
+"nombre": "Práctica Profesional II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 256,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "B.9",
+"nombre": "Introducción a la Metodología de la Investigación Científica",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.8",
+"nombre": "Técnica Quirúrgica III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C.4",
+"nombre": "Informática y Gestión de Plataformas",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "B.10",
+"nombre": "Principios de Planificación y Gestión Quirúrgica",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "B.11",
+"nombre": "Seguridad del Paciente",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "P.9",
+"nombre": "Taller Final Integrador",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis"
+},
+{
+"codigo": "C.5",
+"nombre": "Ética y Deontología Profesional",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+}
+]
 }
 }
