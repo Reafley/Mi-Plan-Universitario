@@ -122627,12 +122627,11 @@
 "universidad": "UNC",
 "carrera": "Analista Universitario de Sistemas Informáticos",
 "id": "UNC_analista_sistemas",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Escuela Superior de Comercio Manuel Belgrano",
 "plan": "Analista de Sistemas de Informática - Plan de Estudio 1999 (Res. HCS UNC 256/99; Res. MCyE 1659/99)",
 "duracion_cuatrimestres": 6,
 "modalidad": "presencial",
 "fuente": "http://www.mb.unc.edu.ar/?page_id=450",
-"fuente_correlatividades_detalle": "Escuela Superior de Comercio Manuel Belgrano",
 "notas": "Plan 1999 tomado del PDF oficial unc.edu.ar \"carreras terciario Belgrano\" (fechado oct. 2003) porque mb.unc.edu.ar devolvió Access Denied; puede no ser el plan vigente del Analista Universitario de Sistemas Informáticos, no indica correlatividades ni horas totales (carga 23 hs/sem), incluye un Trabajo Final en 2do año y exige 2 materias optativas de 3 hs/sem en 1er año de la oferta común de la Escuela. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -122861,13 +122860,12 @@
 "universidad": "UNC",
 "carrera": "Arquitectura",
 "id": "UNC_arquitectura",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Arquitectura, Urbanismo y Diseño",
 "plan": "Plan de Estudios 2007 (adecuado a Res. MECyT 498/06; transición Res. HCD 222/07, Ord. HCD 142/07)",
 "duracion_cuatrimestres": 12,
 "carga_horaria_total": 4216,
 "modalidad": "presencial",
 "fuente": "https://faud.unc.edu.ar/carrera-de-arquitectura/",
-"fuente_correlatividades_detalle": "Facultad de Arquitectura, Urbanismo y Diseño",
 "notas": "Plan anual por niveles I–VI: se aprueban 3 electivas cuatrimestrales de 37,5 hs en 4° y/o 5° año, un módulo de idioma (inglés o portugués) de 50 hs y la Práctica Profesional Asistida de 120 hs, que se hace tras aprobar los niveles I–III y Arquitectura IV y debe completarse antes de rendir Arquitectura VI (Tesis); el documento obtenido trae incompleta la tabla de correlatividades. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -123305,12 +123303,11 @@
 "universidad": "UNC",
 "carrera": "Ciencias Biológicas",
 "id": "UNC_ciencias_biologicas",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Ciencias Exactas, Físicas y Naturales",
 "plan": "Plan 2015 Ciencias Biológicas (FCEFyN), título Biólogo/a",
 "duracion_cuatrimestres": 10,
 "modalidad": "presencial",
 "fuente": "https://fcefyn.unc.edu.ar/facultad/secretarias/academica/escuelas/biologia/ciencias-biologicas/",
-"fuente_correlatividades_detalle": "Facultad de Ciencias Exactas, Físicas y Naturales",
 "notas": "El ciclo básico tiene 32 asignaturas obligatorias en 3 años, y el ciclo superior suma asignaturas electivas/optativas (hoy se ofrecen 42), una Tesina y 30 h del Programa de Compromiso Estudiantil para recibir el título; la página oficial no publica horas, créditos ni correlatividades (están en el PDF del plan, que no se pudo abrir), y existe un Plan 2027 que todavía no rige. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -123711,13 +123708,12 @@
 "universidad": "UNC",
 "carrera": "Ciencias Geológicas",
 "id": "UNC_ciencias_geologicas",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Ciencias Exactas, Físicas y Naturales",
 "plan": "Plan de Estudios 2024 Ciencias Geológicas (FCEFyN-UNC; número de resolución no indicado en el PDF oficial)",
 "duracion_cuatrimestres": 10,
 "carga_horaria_total": 3516,
 "modalidad": "presencial",
 "fuente": "https://fcefyn.unc.edu.ar/facultad/secretarias/academica/escuelas/escuela-de-geologia/carrera-ciencias-geologicas/",
-"fuente_correlatividades_detalle": "Facultad de Ciencias Exactas, Físicas y Naturales",
 "notas": "Título de Geólogo/a; el total de 3516 h incluye 118 h del Ciclo de Nivelación; se deben aprobar 2 asignaturas optativas de 60 h, la Práctica Profesional Supervisada (100 h) y el Trabajo Final (200 h), además de acreditar 30 h del Programa de Compromiso Estudiantil; el plan no publica créditos ni correlatividades. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -124169,14 +124165,13 @@
 "universidad": "UNC",
 "carrera": "Constructor",
 "id": "UNC_constructor",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Ciencias Exactas, Físicas y Naturales",
 "plan": "Plan 2025 Constructor/a (Anexo I grilla curricular, Escuela de Ingeniería Civil FCEFyN-UNC, agosto 2024; número de resolución no indicado)",
 "duracion_cuatrimestres": 8,
 "carga_horaria_total": 2606,
 "creditos_totales": 240,
 "modalidad": "presencial",
 "fuente": "https://fcefyn.unc.edu.ar/facultad/secretarias/academica/escuelas/escuela-de-ingenieria-civil/carrera-constructor/",
-"fuente_correlatividades_detalle": "Facultad de Ciencias Exactas, Físicas y Naturales",
 "notas": "Título de Constructor/a (la carrera figura sin inscripción a nuevos ingresantes para Ingreso 2027); el total de 2606 h reloj (2488 presenciales y 118 asincrónicas) y los 240 créditos incluyen el Ciclo de Nivelación (CINEU); se exige la Práctica Supervisada (280 h) y acreditar 30 h del Programa de Compromiso Estudiantil; las correlatividades están en el Anexo III, que no se consultó. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -124488,12 +124483,11 @@
 "universidad": "UNC",
 "carrera": "Diseño Industrial",
 "id": "UNC_diseno_industrial",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Arquitectura, Urbanismo y Diseño",
 "plan": "Plan de estudios de Diseño Industrial FAUD-UNC (sin resolución visible en la fuente)",
 "duracion_cuatrimestres": 10,
 "modalidad": "presencial",
 "fuente": "https://faud.unc.edu.ar/carrera-de-diseno-industrial/",
-"fuente_correlatividades_detalle": "Facultad de Arquitectura, Urbanismo y Diseño",
 "notas": "Carrera de 5 años organizada en ciclos de nivelación, básico, medio y superior; las electivas de 3° y 4° año se eligen de una oferta variable, y antes de presentar la tesis (Diseño Industrial IV) hay que aprobar los módulos de Informática Básica, Inglés y Portugués; la fuente (folleto oficial muestra.unc.edu.ar) no informa horas ni correlatividades, y el sitio faud.unc.edu.ar devolvió acceso denegado. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -124840,14 +124834,13 @@
 "universidad": "UNC",
 "carrera": "Ingeniería Aeroespacial",
 "id": "UNC_ing_aeroespacial",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Ciencias Exactas, Físicas y Naturales",
 "plan": "Plan de Estudios 2025 Ingeniería Aeroespacial (Res. HCD FCEFyN 08/09/2023, EX-2022-01041957--UNC-ME#FCEFYN; número no indicado)",
 "duracion_cuatrimestres": 10,
 "carga_horaria_total": 3774,
 "creditos_totales": 300,
 "modalidad": "presencial",
 "fuente": "https://fcefyn.unc.edu.ar/facultad/secretarias/academica/escuelas/escuela-de-ingenieria-mecanica-aeronautica/carrera-ingenieria-aeroespacial/",
-"fuente_correlatividades_detalle": "Facultad de Ciencias Exactas, Físicas y Naturales",
 "notas": "Título de Ingeniero/a Aeroespacial; para egresar hay que aprobar todas las asignaturas, incluidas 3 Materias Selectivas (de 72 h y 4,5 RTF como mínimo cada una), y la Práctica Profesional Integradora, que reúne la Práctica Profesional y el Proyecto Integrador; además se requieren 300 créditos RTF y 30 h del Programa de Compromiso Estudiantil; las correlatividades se aprueban por un acto aparte que no se consultó. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -125319,12 +125312,11 @@
 "universidad": "UNC",
 "carrera": "Ingeniería Agronómica",
 "id": "UNC_ing_agronomica",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Ciencias Agropecuarias",
 "plan": "Plan de Estudios 2026 de Ingeniería Agronómica (resolución no indicada en la fuente consultada)",
 "titulo_intermedio": "10",
 "modalidad": "presencial",
 "fuente": "https://agro.unc.edu.ar/estudios/carreras-de-grado/",
-"fuente_correlatividades_detalle": "Facultad de Ciencias Agropecuarias",
 "notas": "Listado tomado del folleto oficial de la Muestra UNC 2025 (muestra.unc.edu.ar), porque el PDF del plan en agro.unc.edu.ar devolvió acceso denegado; la fuente no indica horas, créditos ni correlatividades, e incluye una optativa en 3.º año, tres electivas de Campo Temático en 5.º (Sistemas Pecuarios, Sistemas Agrícolas y Fortalecimiento Profesional, cada una con su lista de espacios) y una Práctica Profesional Optativa. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "duracion_cuatrimestres": 10,
 "materias": [
@@ -125845,12 +125837,11 @@
 "universidad": "UNC",
 "carrera": "Ingeniería Ambiental",
 "id": "UNC_ing_ambiental",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Ciencias Exactas, Físicas y Naturales",
 "plan": "Plan de Estudios 2025 Ingeniería Ambiental (FCEFyN-UNC; resolución no indicada en la página oficial)",
 "duracion_cuatrimestres": 10,
 "modalidad": "presencial",
 "fuente": "https://fcefyn.unc.edu.ar/facultad/secretarias/academica/escuelas/escuela-de-ingenieria-civil/carrera-ingenieria-ambiental/",
-"fuente_correlatividades_detalle": "Facultad de Ciencias Exactas, Físicas y Naturales",
 "notas": "Título de Ingeniero/a Ambiental; el plan 2025 tiene 43 asignaturas (antes 47) y unas 200 h menos de dictado; incluye la Práctica Supervisada y, para el título, se deben acreditar 30 h del Programa de Compromiso Estudiantil; no se obtuvieron horas, créditos ni correlatividades porque el PDF oficial del plan 2025 devolvió error y el de correlatividades no se consultó por el límite de búsquedas. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -126292,13 +126283,12 @@
 "universidad": "UNC",
 "carrera": "Licenciatura en Administración",
 "id": "UNC_lic_administracion",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Ciencias Económicas",
 "plan": "Plan 2009 Licenciatura en Administración (RHCS 367/2008)",
 "duracion_cuatrimestres": 10,
 "carga_horaria_total": 2946,
 "modalidad": "presencial",
 "fuente": "https://www.eco.unc.edu.ar/index.php/carreras-de-grado-estudios/lic-en-administracion",
-"fuente_correlatividades_detalle": "Facultad de Ciencias Económicas",
 "notas": "Se ingresa con secundario completo y Ciclo de Nivelación; desde el 8° semestre se elige un Área de Profundización (Finanzas, Comercialización, Recursos Humanos o Dirección General) con 3 asignaturas obligatorias del área y 2 electivas (del área o del grupo común), y para el título se deben aprobar los módulos de Inglés, Portugués e Informática; el plan de 2009 puede tener modificaciones posteriores (OHCD 484, RD 2015-1168) que no se verificaron. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -126838,14 +126828,13 @@
 "universidad": "UNC",
 "carrera": "Licenciatura en Composición Musical",
 "id": "UNC_lic_composicion_musical",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Artes",
 "plan": "Plan 2017 publicado por la Facultad de Artes: RHCS 1039/2010 (orientación Lenguajes Contemporáneos), rectificado por RHCD-2021-33-E-UNC; correlatividades modificadas por RHCD 366/2020 (no leída)",
 "duracion_cuatrimestres": 10,
 "carga_horaria_total": 3292,
 "creditos_totales": 341,
 "modalidad": "presencial",
 "fuente": "https://artes.unc.edu.ar/departamentos/departamento-de-musica/carreras/",
-"fuente_correlatividades_detalle": "Facultad de Artes",
 "notas": "Requiere curso de ingreso de 100 h y prueba de suficiencia en un idioma extranjero (inglés, alemán, francés, italiano o portugués); el Ciclo Superior tiene cinco seminarios de 48 h, dos de ellos optativos del área histórica y el resto electivos (no se pueden rendir libres); Composición V exige presentar en público al menos 10 minutos de música; el Trabajo Final es un concierto público de unos 30 minutos más una defensa analítica; las correlatividades de 2° año no se leían en el escaneo y no se aplicó la RHCD 366/2020. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -127303,14 +127292,13 @@
 "universidad": "UNC",
 "carrera": "Licenciatura en Dirección Coral",
 "id": "UNC_lic_direccion_coral",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Artes",
 "plan": "Plan 2013 (texto ordenado HCD Facultad de Artes, EXP-UNC 0015003/2013; Res. ME 481/2012)",
 "duracion_cuatrimestres": 10,
 "carga_horaria_total": 3148,
 "creditos_totales": 327,
 "modalidad": "presencial",
 "fuente": "https://artes.unc.edu.ar/departamentos/departamento-de-musica/carreras/",
-"fuente_correlatividades_detalle": "Facultad de Artes",
 "notas": "Requiere curso de ingreso de 100 h y prueba de suficiencia en un idioma moderno; no hay materias optativas; Interpretación y Repertorio Coral I y II no se pueden rendir libres; el Trabajo Final es de 120 h; los créditos por materia, la mayoría de las correlatividades y algunos cuatrimestres no se leían en el escaneo (los cuatrimestres faltantes se estimaron). Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -127753,7 +127741,7 @@
 "universidad": "UNC",
 "carrera": "Licenciatura en Diseño del Paisaje",
 "id": "UNC_lic_diseno_del_paisaje",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Arquitectura, Urbanismo y Diseño",
 "plan": "Plan de Estudios Licenciatura en Diseño del Paisaje (FCA–FAUD, UNC; sin resolución visible en la fuente)",
 "titulo_intermedio": "Técnico Universitario en Diseño del Paisaje",
 "duracion_cuatrimestres": 8,
@@ -127761,7 +127749,6 @@
 "creditos_totales": 198,
 "modalidad": "presencial",
 "fuente": "https://faud.unc.edu.ar/carrera-de-diseno-del-paisaje/",
-"fuente_correlatividades_detalle": "Facultad de Arquitectura, Urbanismo y Diseño",
 "notas": "Los créditos son RTF; las 2 optativas de 60 hs deben corresponder al ámbito del diseño del paisaje (oferta FCA/FAUD u otra institución, con acuerdo de la Comisión de Pases y Equivalencias); para graduarse hay que acreditar todos los espacios, el Practicanato y el Proyecto Académico Integrador, además de las obligatorias complementarias (Idioma, Compromiso Social Estudiantil y Ética y Desarrollo Personal); no se pudieron obtener las correlatividades por falta de cupo de consultas web. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -128127,14 +128114,13 @@
 "universidad": "UNC",
 "carrera": "Licenciatura Universitaria en Diseño del Paisaje",
 "id": "UNC_lic_diseno_del_paisaje2",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Ciencias Agropecuarias",
 "plan": "Plan de Estudios Licenciatura en Diseño del Paisaje (FCA-FAUD UNC; RHCS 1543/22 según título del archivo de FCA, no verificado)",
 "duracion_cuatrimestres": 8,
 "carga_horaria_total": 2665,
 "creditos_totales": 198,
 "modalidad": "presencial",
 "fuente": "https://agro.unc.edu.ar/estudios/carreras-de-grado/",
-"fuente_correlatividades_detalle": "Facultad de Ciencias Agropecuarias",
 "notas": "Se requieren 2 optativas (60 h, 4 RTF c/u) de la oferta FCA/FAUD u otras instituciones, Practicanato (práctica profesional), Proyecto Académico Integrador, Formación Integral (actividades extracurriculares) y las obligatorias complementarias Idioma, Compromiso Social Estudiantil y Ética y Desarrollo Personal; el documento obtenido (copia FAUD) no incluye correlatividades. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -128500,13 +128486,12 @@
 "universidad": "UNC",
 "carrera": "Licenciatura en Economía",
 "id": "UNC_lic_economia",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Ciencias Económicas",
 "plan": "Plan de Estudios 2009 Licenciatura en Economía (RHCS 367/2008; mod. Ord. HCD 461/08, 484/09, 486/11, 501/11, 528/13, 533/14)",
 "duracion_cuatrimestres": 10,
 "carga_horaria_total": 2874,
 "modalidad": "presencial",
 "fuente": "https://www.eco.unc.edu.ar/index.php/carreras-de-grado-estudios/lic-en-economia",
-"fuente_correlatividades_detalle": "Facultad de Ciencias Económicas",
 "notas": "Se eligen un Área Específica (A Economía Pública y Políticas Sociales, B Planeamiento y Desarrollo, C Empresas y Finanzas, D Metodología/Historia/Enfoques Contemporáneos, E Métodos Cuantitativos) y 6 electivas de 84 h, al menos 3 del área; antes de cursar asignaturas del 5.º semestre hay que aprobar suficiencia de inglés e informática; el Trabajo Final puede iniciarse con 26 asignaturas aprobadas y exige suficiencia de portugués antes de la defensa (1 crédito = 20 h). Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -128925,13 +128910,12 @@
 "universidad": "UNC",
 "carrera": "Licenciatura en Educación Musical",
 "id": "UNC_lic_educacion_musical",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Artes",
 "plan": "Plan 2024 publicado por la Facultad de Artes (documento: RHCS 810/2012, EXP-UNC 0058704/2011)",
 "titulo_intermedio": "10",
 "carga_horaria_total": 2956,
 "modalidad": "presencial",
 "fuente": "https://artes.unc.edu.ar/departamentos/departamento-de-musica/carreras/",
-"fuente_correlatividades_detalle": "Facultad de Artes",
 "notas": "Requiere curso de ingreso de 100 h y prueba de suficiencia en un idioma extranjero; el ciclo básico (1° y 2° año) es común con el Profesorado en Educación Musical; hay cinco seminarios electivos que se renuevan cada año y no se pueden rendir libres; el Trabajo Final (120 h) es de investigación educativa en música; el documento no tiene correlatividades, y la mayoría de las horas y créditos por materia no se leían en el escaneo (los cuatrimestres se estimaron según el orden del listado). Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "duracion_cuatrimestres": 10,
 "materias": [
@@ -129393,7 +129377,7 @@
 "universidad": "UNC",
 "carrera": "Licenciatura en Gestión Universitaria",
 "id": "UNC_lic_gestion_universitaria",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Ciencias Económicas",
 "plan": "Licenciatura en Gestión Universitaria, OHCD 555/2018 (correlatividades rectificadas por RD-2021-20; Res. ME 1768/2019)",
 "titulo_intermedio": "Bachiller Universitario en Gestión Universitaria (OHCD-2026-6)",
 "duracion_cuatrimestres": 9,
@@ -129401,7 +129385,6 @@
 "creditos_totales": 87,
 "modalidad": "presencial",
 "fuente": "https://www.eco.unc.edu.ar/carreras-de-grado-estudios/licenciatura-en-gestion-universitaria",
-"fuente_correlatividades_detalle": "Facultad de Ciencias Económicas",
 "notas": "Se transcribe la orientación Administración de Instituciones Universitarias; la orientación en Instituciones Universitarias de Salud cambia las asignaturas 20-28 (Administración Hospitalaria, Higiene y Seguridad Laboral, Administración de Servicios Informáticos en Salud, Taller de Bioética, Optativa 1, Auditoría Médica, Costos y Financiamiento de Instituciones Sanitarias, Bioseguridad, Portugués Básico); el plan incluye dos optativas de 70 h y un Trabajo Final de 240 h que requiere tener aprobadas todas las asignaturas; los créditos se expresan en RTF (87 en total). Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -129774,14 +129757,13 @@
 "universidad": "UNC",
 "carrera": "Licenciatura en Interpretación Instrumental",
 "id": "UNC_lic_interpretacion_instrumental",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Artes",
 "plan": "Licenciatura en Interpretación Instrumental, Plan 2012 (Res. HCS 697/12; RD 136/2012), orientación Piano",
 "duracion_cuatrimestres": 10,
 "carga_horaria_total": 3100,
 "creditos_totales": 307,
 "modalidad": "presencial",
 "fuente": "https://artes.unc.edu.ar/departamentos/departamento-de-musica/carreras/",
-"fuente_correlatividades_detalle": "Facultad de Artes",
 "notas": "Se listan las materias de la orientación Piano. En Violín, Viola y Violoncello, Literatura Pianística I y II y Práctica de Acompañamiento se reemplazan por Instrumento Aplicado I y II (Piano) y Repertorio para Instrumentos de Cuerda. El plan tiene 4 seminarios electivos de 48 h (de Música, otros departamentos de Artes o la FFyH) y un seminario optativo (Folklore, Tango o Música Latinoamericana). Los seminarios no pueden rendirse libres. Para egresar se exige la Prueba de Suficiencia en Idioma Extranjero y el Trabajo Final (120 h), que incluye un concierto público. Las correlativas se corrigieron por un desfase de numeración del OCR de la fuente. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -130203,14 +130185,13 @@
 "universidad": "UNC",
 "carrera": "Licenciatura en Teatro",
 "id": "UNC_lic_teatro",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Artes",
 "plan": "Licenciatura en Teatro (Res. HCD FFyH 673/2011, EXP-UNC 0047305/2010), orientación Actuación",
 "titulo_intermedio": "Técnico en Escenotecnia (1684 h)",
 "duracion_cuatrimestres": 10,
 "carga_horaria_total": 3306,
 "modalidad": "presencial",
 "fuente": "https://artes.unc.edu.ar/departamentos/departamento-de-teatro/carreras/",
-"fuente_correlatividades_detalle": "Facultad de Artes",
 "notas": "El ciclo básico de dos años es común a las tres orientaciones; se listan las materias de la orientación Actuación (las otras son Teatrología y Artes Escenotécnicas). El plan exige materias electivas de cualquier unidad de la UNC y seminarios electivos propios del Departamento, que solo se aprueban por promoción y no pueden rendirse libres. Para egresar se exige la Prueba de Suficiencia en Idioma Extranjero y el Trabajo Final de Licenciatura (150 h), que tiene reglamento propio. La fuente no da créditos y la correlativa de Introducción a la Teatrología es ilegible. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -130650,14 +130631,13 @@
 "universidad": "UNC",
 "carrera": "Profesorado en Educación Musical",
 "id": "UNC_prof_educacion_musical",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Artes",
 "plan": "Profesorado en Educación Musical, Plan 2013 (Res. HCD FA 151/2013, EXP-UNC 0037617/2013)",
 "duracion_cuatrimestres": 8,
 "carga_horaria_total": 2788,
 "creditos_totales": 286,
 "modalidad": "presencial",
 "fuente": "https://artes.unc.edu.ar/departamentos/departamento-de-musica/carreras/",
-"fuente_correlatividades_detalle": "Facultad de Artes",
 "notas": "El plan exige 3 seminarios electivos (de la Facultad de Artes o la FFyH) y un seminario optativo de práctica musical. Los electivos y las Prácticas Docentes I a IV no pueden rendirse libres. Para egresar se exige la Prueba de Suficiencia en Idioma Extranjero. El reparto entre cuatrimestres de las materias cuatrimestrales se infirió del orden de la tabla. Las filas de 4.º año suman 48 h y 5 créditos menos que el total declarado (624 h y 64 créditos), así que falta un seminario en la fuente. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -131144,14 +131124,13 @@
 "universidad": "UNC",
 "carrera": "Profesorado en Teatro",
 "id": "UNC_prof_teatro",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Artes",
 "plan": "Profesorado de Teatro (Facultad de Artes UNC; el documento oficial no indica número de resolución)",
 "duracion_cuatrimestres": 8,
 "carga_horaria_total": 2852,
 "creditos_totales": 290,
 "modalidad": "presencial",
 "fuente": "https://artes.unc.edu.ar/departamentos/departamento-de-teatro/carreras/",
-"fuente_correlatividades_detalle": "Facultad de Artes",
 "notas": "Se requieren 34 espacios (31 obligatorios y 3 seminarios electivos elegidos de la oferta del Departamento de Teatro, de otros departamentos o de otras facultades con aval académico), más el Curso de Nivelación (100 h) y una prueba de idioma extranjero (alemán, inglés, francés, italiano o portugués); los Seminarios Electivos y las Prácticas Docentes I a IV no admiten condición de libre, y el plan no distingue entre correlativas regulares y aprobadas. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -131588,12 +131567,11 @@
 "universidad": "UNC",
 "carrera": "Tecnicatura Superior en Bromatología",
 "id": "UNC_tec_bromatologia",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Colegio Nacional de Monserrat",
 "plan": "Tecnicatura Superior en Bromatología (Colegio Nacional de Monserrat, UNC; resolución no indicada)",
 "duracion_cuatrimestres": 6,
 "modalidad": "presencial",
 "fuente": "https://carreras.monserrat.unc.edu.ar/tecnicatura-superior-en-bromatologia/",
-"fuente_correlatividades_detalle": "Colegio Nacional de Monserrat",
 "notas": "Plan de 3 años por año, según el folleto oficial de muestra.unc.edu.ar sin horas ni correlatividades; se ingresa con un examen de química orgánica e inorgánica, el cursado es de 18 a 22 hs y el plan incluye prácticas de laboratorio y en establecimientos alimentarios. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -131752,12 +131730,11 @@
 "universidad": "UNC",
 "carrera": "Tecnicatura Superior Universitaria en Comercialización",
 "id": "UNC_tec_comercializacion",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Escuela Superior de Comercio Manuel Belgrano",
 "plan": "Tecnicatura Superior Universitaria en Comercialización (Escuela Superior de Comercio Manuel Belgrano, UNC; resolución no indicada)",
 "duracion_cuatrimestres": 6,
 "modalidad": "presencial",
 "fuente": "http://www.mb.unc.edu.ar/?page_id=458",
-"fuente_correlatividades_detalle": "Escuela Superior de Comercio Manuel Belgrano",
 "notas": "Plan de 3 años con materias anuales (A) y cuatrimestrales (C), según el folleto oficial de muestra.unc.edu.ar sin horas, correlatividades ni resolución; el título es Técnico/a Superior Universitario/a en Comercialización y el plan cierra con un Trabajo final anual. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -132036,12 +132013,11 @@
 "universidad": "UNC",
 "carrera": "Tecnicatura Superior Universitaria en Administración de Cooperativas y Mutuales",
 "id": "UNC_tec_cooperativas_mutuales",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Escuela Superior de Comercio Manuel Belgrano",
 "plan": "Técnico Superior en Administración Cooperativa y Mutual - Plan de Estudio 1999 (Res. HCS UNC 256/99; Res. MCyE 1659/99)",
 "duracion_cuatrimestres": 4,
 "modalidad": "presencial",
 "fuente": "http://www.mb.unc.edu.ar/?page_id=452",
-"fuente_correlatividades_detalle": "Escuela Superior de Comercio Manuel Belgrano",
 "notas": "Plan 1999 tomado del PDF oficial unc.edu.ar \"carreras terciario Belgrano\" (fechado oct. 2003) porque mb.unc.edu.ar devolvió Access Denied; puede no ser el plan vigente, no indica correlatividades ni horas totales (solo carga semanal: 24 hs/sem en 1er año y 23 hs/sem en 2do año), y exige 4 materias optativas de 3 hs/sem cada una de una oferta común (Estado, Trabajo y Sociedad en la Argentina Contemporánea; Desafíos Económicos en la Argentina Contemporánea; Problemática Política Contemporánea; Los Recursos Humanos y la Empresa; Psicología Organizacional). Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -132190,12 +132166,11 @@
 "universidad": "UNC",
 "carrera": "Tecnicatura Superior Universitaria en Gestión Financiera",
 "id": "UNC_tec_gestion_financiera",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Escuela Superior de Comercio Manuel Belgrano",
 "plan": "Técnico Superior en Gestión Financiera - Plan de Estudio 1999 (Res. HCS UNC 256/99; Res. MCyE 1659/99)",
 "duracion_cuatrimestres": 4,
 "modalidad": "presencial",
 "fuente": "http://www.mb.unc.edu.ar/?page_id=454",
-"fuente_correlatividades_detalle": "Escuela Superior de Comercio Manuel Belgrano",
 "notas": "Plan 1999 tomado del PDF oficial unc.edu.ar \"carreras terciario Belgrano\" (fechado oct. 2003) porque mb.unc.edu.ar devolvió Access Denied; puede no ser el plan vigente, no indica correlatividades ni horas totales (carga 23 hs/sem), y exige 3 materias optativas de 3 hs/sem cada una (2 en 1er año y 1 en 2do año) de la oferta común de la Escuela. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -132354,12 +132329,11 @@
 "universidad": "UNC",
 "carrera": "Tecnicatura Superior Universitaria en Recursos Humanos",
 "id": "UNC_tec_recursos_humanos",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Escuela Superior de Comercio Manuel Belgrano",
 "plan": "Técnico Superior en Recursos Humanos - Plan de Estudio 1999 (Res. HCS UNC 256/99; Res. MCyE 1659/99)",
 "duracion_cuatrimestres": 4,
 "modalidad": "presencial",
 "fuente": "http://www.mb.unc.edu.ar/?page_id=456",
-"fuente_correlatividades_detalle": "Escuela Superior de Comercio Manuel Belgrano",
 "notas": "Plan 1999 tomado del PDF oficial unc.edu.ar \"carreras terciario Belgrano\" (fechado oct. 2003) porque mb.unc.edu.ar devolvió Access Denied; puede no ser el plan vigente, no indica correlatividades ni horas totales (carga 23 hs/sem), y exige 4 materias optativas de 3 hs/sem cada una (2 por año) de la oferta común de la Escuela. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -136051,13 +136025,12 @@
 "universidad": "UNC",
 "carrera": "Bioquímica",
 "id": "UNC_bioquimica",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Ciencias Químicas",
 "plan": "Plan Bioquímica - Ord. HCD 5/2014 (texto ordenado), RM 158/2016",
 "duracion_cuatrimestres": 10,
 "carga_horaria_total": 4085,
 "modalidad": "presencial",
 "fuente": "https://www.fcq.unc.edu.ar/bioquimica/",
-"fuente_correlatividades_detalle": "Facultad de Ciencias Químicas",
 "notas": "Desde el 9º cuatrimestre se elige una orientación con 3 asignaturas obligatorias de 78 h (Microbiología, Inmunología, Bromatología y Toxicología, Endocrinología, Bioquímica Molecular, Biotecnología o Genética) y se cursan al menos 2 electivas; la Práctica Profesional (800 h, anual) exige tener aprobadas todas las materias hasta el 6º cuatrimestre más Patología Humana y Química Biológica Analítica, y la regularidad en Práctica Preparatoria, Química Clínica I, Inglés e Informática; las correlativas de los cuatrimestres 1-4 son aproximadas (texto OCR ilegible). Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -136582,13 +136555,12 @@
 "universidad": "UNC",
 "carrera": "Farmacia",
 "id": "UNC_farmacia",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Ciencias Químicas",
 "plan": "Plan de Estudios 2007 Farmacia (texto ordenado, Anexo II Ord. HCD 3/2014 [publicada en la web como ORD 05/2014], Res. HCS 688/2014)",
 "duracion_cuatrimestres": 10,
 "carga_horaria_total": 3992,
 "modalidad": "presencial",
 "fuente": "https://www.fcq.unc.edu.ar/farmacia/",
-"fuente_correlatividades_detalle": "Facultad de Ciencias Químicas",
 "notas": "Se cursa la Introducción al Estudio de las Ciencias Químicas (nivelación) antes del ciclo básico, que es común con Bioquímica; hay que aprobar 2 electivas de 54 h, Inglés e Informática; para el Practicanato Profesional (500 h, entre 4 y 12 meses) se exige tener aprobado hasta el 7º cuatrimestre y regularizado el 8º; hay modificaciones posteriores de correlativas (Biofísica Química 2026, Practicanato RHCD 2025-495) que no se leyeron, y no se pudieron leer las correlativas del ciclo básico. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -137158,14 +137130,13 @@
 "universidad": "UNC",
 "carrera": "Ingeniería en Agrimensura",
 "id": "UNC_ing_agrimensura",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Ciencias Exactas, Físicas y Naturales",
 "plan": "Plan de Estudios 2025 Ingeniería en Agrimensura (Res. HCD FCEFyN 08/09/2023, EX-2022-00983072--UNC-ME#FCEFYN, IF-2023-00691129-UNC-EA#FCEFYN)",
 "duracion_cuatrimestres": 10,
 "carga_horaria_total": 3730,
 "creditos_totales": 300,
 "modalidad": "presencial",
 "fuente": "https://fcefyn.unc.edu.ar/facultad/secretarias/academica/escuelas/escuela-agrimensura/carrera-ingenieria-en-agrimensura/",
-"fuente_correlatividades_detalle": "Facultad de Ciencias Exactas, Físicas y Naturales",
 "notas": "Para egresar se exige aprobar el 100% de las asignaturas obligatorias y acreditar al menos 300 RTF; la PPS es obligatoria (200 h, 9º semestre), el Trabajo Final tiene 300 h, el ingreso es por el CINEU, se deben acreditar 30 h del Programa de Compromiso Social Estudiantil (Ord. 04-HCS-2016) y las electivas (Emprendedorismo Tecnológico y módulos de portugués, francés, alemán e italiano) no son obligatorias; las correlatividades se fijan por acto separado y no se consultaron (PDF de correlatividades no descargado por límite de consultas). Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -137565,12 +137536,11 @@
 "universidad": "UNC",
 "carrera": "Ingeniería Biomédica",
 "id": "UNC_ing_biomedica",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Ciencias Exactas, Físicas y Naturales",
 "plan": "Plan de estudios 2025 (RHCD-2023-695-E-UNC-DEC#FCEFYN; aprobado por HCS el 11/06/2024)",
 "duracion_cuatrimestres": 10,
 "modalidad": "presencial",
 "fuente": "https://fcefyn.unc.edu.ar/facultad/secretarias/academica/escuelas/ingenieria-biomedica/carrera-ingenieria-biomedica/",
-"fuente_correlatividades_detalle": "Facultad de Ciencias Exactas, Físicas y Naturales",
 "notas": "Plan de 47 asignaturas que incluye 3 cursos de nivelación de ingreso, 2 Selectivas en 5° año, Práctica Profesional Supervisada y Proyecto Integrador, y exige además 30 horas en el Programa de Compromiso Estudiantil; las horas, los créditos y las correlatividades no se pudieron obtener (el PDF del plan trajo solo la resolución sin el Anexo I y no quedaron llamadas para el PDF de correlatividades). Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -138052,12 +138022,11 @@
 "universidad": "UNC",
 "carrera": "Ingeniería Civil",
 "id": "UNC_ing_civil",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Ciencias Exactas, Físicas y Naturales",
 "plan": "Plan de estudios 2025 (FCEFyN-UNC; resolución no obtenida)",
 "duracion_cuatrimestres": 10,
 "modalidad": "presencial",
 "fuente": "https://fcefyn.unc.edu.ar/facultad/secretarias/academica/escuelas/escuela-de-ingenieria-civil/carrera-ingenieria-civil/",
-"fuente_correlatividades_detalle": "Facultad de Ciencias Exactas, Físicas y Naturales",
 "notas": "Plan de 45 asignaturas que incluye 3 cursos de nivelación de ingreso y una Práctica Supervisada en 5° año, y exige además 30 horas en el Programa de Compromiso Estudiantil; las horas, los créditos y las correlatividades no se pudieron obtener porque el PDF del plan falló al descargarse y no quedaron llamadas para el PDF de correlatividades. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -138519,12 +138488,11 @@
 "universidad": "UNC",
 "carrera": "Ingeniería Electromecánica",
 "id": "UNC_ing_electromecanica",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Ciencias Exactas, Físicas y Naturales",
 "plan": "Plan de estudios 2025 (RHCD-2023-693-E-UNC-DEC#FCEFYN)",
 "duracion_cuatrimestres": 10,
 "modalidad": "presencial",
 "fuente": "https://fcefyn.unc.edu.ar/facultad/secretarias/academica/escuelas/escuela-de-ingenieria-mecanica-electricista/carrera-ingenieria-electromecanica/",
-"fuente_correlatividades_detalle": "Facultad de Ciencias Exactas, Físicas y Naturales",
 "notas": "Plan de 44 asignaturas que incluye 3 cursos de nivelación de ingreso y una Práctica Profesional Integradora en 5° año, y exige además 30 horas en el Programa de Compromiso Estudiantil; las horas, los créditos y las correlatividades no se pudieron obtener (el PDF del plan trajo solo la resolución sin el Anexo I y no quedaron llamadas para el PDF de correlatividades). Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -138976,12 +138944,11 @@
 "universidad": "UNC",
 "carrera": "Ingeniería Electrónica",
 "id": "UNC_ing_electronica",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Ciencias Exactas, Físicas y Naturales",
 "plan": "Plan de estudios 2025 (FCEFyN-UNC; resolución no obtenida)",
 "duracion_cuatrimestres": 10,
 "modalidad": "presencial",
 "fuente": "https://fcefyn.unc.edu.ar/facultad/secretarias/academica/escuelas/escuela-de-ingenieria-electronica/carrera-ingenieria-electronica/",
-"fuente_correlatividades_detalle": "Facultad de Ciencias Exactas, Físicas y Naturales",
 "notas": "Plan de 41 asignaturas que incluye 3 cursos de nivelación de ingreso, 2 Selectivas en 5° año, Práctica Profesional Supervisada y Proyecto Integrador, y exige además 30 horas en el Programa de Compromiso Estudiantil; las horas, los créditos y las correlatividades no se pudieron obtener porque el PDF del plan falló al descargarse y no quedaron llamadas para el PDF de correlatividades. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -139403,12 +139370,11 @@
 "universidad": "UNC",
 "carrera": "Ingeniería Industrial",
 "id": "UNC_ing_industrial",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Ciencias Exactas, Físicas y Naturales",
 "plan": "Plan de Estudios 2025 Ingeniería Industrial (FCEFyN-UNC)",
 "titulo_intermedio": "10",
 "modalidad": "presencial",
 "fuente": "https://fcefyn.unc.edu.ar/facultad/secretarias/academica/escuelas/ingenieria-industrial/carrera-ingenieria-industrial/",
-"fuente_correlatividades_detalle": "Facultad de Ciencias Exactas, Físicas y Naturales",
 "notas": "El plan 2025 incluye la nivelación CINEU, tres asignaturas Selectivas (4º y 5º año), el Módulo de Inglés y una Práctica Profesional Integradora final; no se pudieron obtener horas, créditos ni correlatividades porque falló la descarga del PDF oficial del plan (documents/5203) y no quedaron consultas para el PDF de correlatividades. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "duracion_cuatrimestres": 10,
 "materias": [
@@ -139858,12 +139824,11 @@
 "universidad": "UNC",
 "carrera": "Ingeniería Mecánica",
 "id": "UNC_ing_mecanica",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Ciencias Exactas, Físicas y Naturales",
 "plan": "Plan de Estudios 2025 Ingeniería Mecánica (FCEFyN-UNC)",
 "titulo_intermedio": "10",
 "modalidad": "presencial",
 "fuente": "https://fcefyn.unc.edu.ar/facultad/secretarias/academica/escuelas/escuela-de-ingenieria-mecanica-electricista/carrera-ingenieria-mecanica/",
-"fuente_correlatividades_detalle": "Facultad de Ciencias Exactas, Físicas y Naturales",
 "notas": "El plan 2025 incluye la nivelación CINEU, el Módulo de Inglés en 2º año y una Práctica Profesional Integradora final; no se pudieron obtener horas, créditos ni correlatividades porque falló la descarga del PDF oficial del plan (documents/5206) y no quedaron consultas para el PDF de correlatividades. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "duracion_cuatrimestres": 10,
 "materias": [
@@ -140303,12 +140268,11 @@
 "universidad": "UNC",
 "carrera": "Ingeniería Química",
 "id": "UNC_ing_quimica",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Ciencias Exactas, Físicas y Naturales",
 "plan": "Plan de Estudios 2025 Ingeniería Química (Res. HCD FCEFyN 08/09/2023, EX-2022-01041898--UNC-ME#FCEFYN)",
 "titulo_intermedio": "10",
 "modalidad": "presencial",
 "fuente": "https://fcefyn.unc.edu.ar/facultad/secretarias/academica/escuelas/escuela-de-ingenieria-quimica/carrera-ingenieria-quimica/",
-"fuente_correlatividades_detalle": "Facultad de Ciencias Exactas, Físicas y Naturales",
 "notas": "El plan 2025 incluye la nivelación CINEU, el Módulo de Inglés en 3º año, una Práctica Profesional Supervisada y un Proyecto Integrador final; no se pudieron obtener horas, créditos ni correlatividades porque el PDF del plan solo trae la resolución sin el Anexo I y no quedaron consultas para el PDF de correlatividades. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "duracion_cuatrimestres": 10,
 "materias": [
@@ -140758,12 +140722,11 @@
 "universidad": "UNC",
 "carrera": "Licenciatura en Antropología",
 "id": "UNC_lic_antropologia",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Filosofía y Humanidades",
 "plan": "Licenciatura en Antropología – plan vigente según folleto oficial Muestra UNC 2025 (resolución no indicada)",
 "duracion_cuatrimestres": 9,
 "modalidad": "presencial",
 "fuente": "https://sitio.ffyh.unc.edu.ar/antropologia/",
-"fuente_correlatividades_detalle": "Facultad de Filosofía y Humanidades",
 "notas": "Hay un Curso de Nivelación al inicio (se pueden cursar materias de 1° año mientras está pendiente), suficiencia de idioma extranjero en 3° año, 2 materias electivas (de la Facultad o de fuera, con aprobación académica) y 2 seminarios electivos; el Trabajo Final puede ser Tesis o Práctica Profesional Supervisada, con proyecto o plan aprobado y defensa oral pública; la fuente no da horas ni correlatividades. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -141104,14 +141067,13 @@
 "universidad": "UNC",
 "carrera": "Licenciatura en Artes Visuales",
 "id": "UNC_lic_artes_visuales",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Artes",
 "plan": "Licenciatura en Artes Visuales - Res. HCD 429/2011 (aprob. Res. HCS 16/2012; correlatividades modificadas por Res. HCS 11/2015)",
 "duracion_cuatrimestres": 10,
 "carga_horaria_total": 3564,
 "creditos_totales": 346,
 "modalidad": "presencial",
 "fuente": "https://artes.unc.edu.ar/departamentos/departamento-de-artes-visuales/carreras/",
-"fuente_correlatividades_detalle": "Facultad de Artes",
 "notas": "Plan de 5 años con orientaciones (Pintura, Grabado, Escultura, Medios Múltiples) certificadas aparte; 480 h electivas (96 h área Técnica, 96 h Histórico-cultural, 96 h Prácticas transversales y 192 h libres) en 5 seminarios/materias electivas con Ciclo Básico completo como correlativa; los seminarios no pueden rendirse libres; para el título se exigen todas las asignaturas, Prueba de Suficiencia en Idioma Extranjero y Trabajo Final (120 h); las correlativas se reconstruyeron corrigiendo el desfase de numeración en +1 que indica la Res. HCS 11/2015, porque la tabla escaneada de esa resolución no se lee (créditos totales sin contar el Trabajo Final). Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -141639,13 +141601,12 @@
 "universidad": "UNC",
 "carrera": "Licenciatura en Biotecnología",
 "id": "UNC_lic_biotecnologia",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Ciencias Químicas",
 "plan": "Plan de Estudios Lic. en Biotecnología (texto ordenado, Ordenanza HCD 6/2018 FCQ)",
 "duracion_cuatrimestres": 10,
 "carga_horaria_total": 3685,
 "modalidad": "presencial",
 "fuente": "https://www.fcq.unc.edu.ar/biotecnologia/",
-"fuente_correlatividades_detalle": "Facultad de Ciencias Químicas",
 "notas": "Se cursa la Introducción al Estudio de las Ciencias Químicas (nivelación) antes del ciclo básico; las electivas se cursan en el 9º y 10º cuatrimestre y suman unas 140 h, cifra deducida por diferencia y no escrita en el plan; Inglés (72 h) no tiene correlativas; para el Practicanato Profesional (500 h) se exige el 7º cuatrimestre aprobado y el Preparatorio regular; hay modificaciones de correlativas (Métodos Estadísticos Ord. 1/2020, Biofísica Química 2026, Practicanato OHCD 2025-9) que no se leyeron. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -142231,13 +142192,12 @@
 "universidad": "UNC",
 "carrera": "Licenciatura en Ciencia Política",
 "id": "UNC_lic_ciencia_politica",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Ciencias Sociales",
 "plan": "Plan de estudios Lic. en Ciencia Política (Fac. Cs. Sociales; documento oficial en PDF presentado como anteproyecto, sin número de resolución)",
 "duracion_cuatrimestres": 10,
 "carga_horaria_total": 3492,
 "modalidad": "presencial",
 "fuente": "https://sociales.unc.edu.ar/licenciaturacienciapolitica",
-"fuente_correlatividades_detalle": "Facultad de Ciencias Sociales",
 "notas": "Hay un ciclo de nivelación de 120 h; en el 4º cuatrimestre se elige una optativa entre Procesos Políticos Internacionales, Filosofía Social y Política y Antropología Sociocultural; se exige una prueba de suficiencia de idioma extranjero antes del ciclo profesional; para cursar el 9º cuatrimestre hay que tener aprobado el 7º y cursado el 8º, y para el 10º, cursados el 8º y el 9º; la carrera termina con un Trabajo Final de Licenciatura o un informe final de Práctica Supervisada. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -142711,12 +142671,11 @@
 "universidad": "UNC",
 "carrera": "Licenciatura en Comunicación Social",
 "id": "UNC_lic_comunicacion_social",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Ciencias de la Comunicación",
 "plan": "Plan de Estudios 1993 Licenciatura en Comunicación Social FCC-UNC (no se indica la resolución)",
 "titulo_intermedio": "10",
 "modalidad": "presencial",
 "fuente": "https://fcc.unc.edu.ar/oferta-academica/carreras/licenciatura-en-comunicacion-social/",
-"fuente_correlatividades_detalle": "Facultad de Ciencias de la Comunicación",
 "notas": "El plan dura cinco años y tiene un ciclo introductorio no eliminatorio en febrero, un ciclo básico de tres años con examen de suficiencia de inglés y un seminario optativo, y un ciclo superior en una sola orientación a elegir entre Gráfica, Radiofónica, Audiovisual, Institucional o Investigación y Planeamiento, con seminarios optativos, examen de francés, italiano o alemán y Seminario de Trabajo Final; el título intermedio se obtiene al aprobar 4º año, y como no se pudo leer el PDF oficial (acceso denegado) faltan horas y correlatividades, y los cuatrimestres de las materias de 2º y 3º año sin etiqueta son estimados. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "duracion_cuatrimestres": 10,
 "materias": [
@@ -143051,13 +143010,12 @@
 "universidad": "UNC",
 "carrera": "Licenciatura en Fonoaudiología",
 "id": "UNC_lic_fonoaudiologia",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Ciencias Médicas",
 "plan": "Plan 2021 (RHCD 1460/2019, RHCS 362/2020, RM 2021-2553-APN-ME; rige desde el ingreso 2022)",
 "duracion_cuatrimestres": 10,
 "carga_horaria_total": 3730,
 "modalidad": "presencial",
 "fuente": "https://fono.fcm.unc.edu.ar/",
-"fuente_correlatividades_detalle": "Facultad de Ciencias Médicas",
 "notas": "Se exigen 2 optativas, que pueden cursarse en otras escuelas o unidades académicas de la FCM; además se exigen 750 h de prácticas profesionalizantes y un Trabajo Final (individual o de hasta 3 estudiantes, con defensa oral); para ingresar hay que aprobar el Ciclo de Valoración de habilidades (audición, voz, habla y deglución), y el documento no detalla correlatividades. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -143446,12 +143404,11 @@
 "universidad": "UNC",
 "carrera": "Licenciatura en Nutrición",
 "id": "UNC_lic_nutricion",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Ciencias Médicas",
 "plan": "Plan de Estudios 2024 (régimen de correlatividades RHCS-2025-580-E-UNC-REC)",
 "duracion_cuatrimestres": 10,
 "modalidad": "presencial",
 "fuente": "https://nutricion.fcm.unc.edu.ar/carrera/",
-"fuente_correlatividades_detalle": "Facultad de Ciencias Médicas",
 "notas": "El plan tiene 51 materias teórico-prácticas obligatorias en 5 años, más optativas (Optativas I en 3° año, a elegir entre las ofrecidas), un ciclo de ingreso (Ciclo de Iniciación a los Estudios Universitarios de Nutrición) y en 5° año Práctica Profesional Integrada y Tesis con defensa oral; las horas y las correlatividades (anexo RHCD-2025-232-E-UNC-DEC#FCM) no estaban disponibles. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -143962,12 +143919,11 @@
 "universidad": "UNC",
 "carrera": "Licenciatura en Producción de Bioimágenes",
 "id": "UNC_lic_produccion_de_bioimagenes",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Ciencias Médicas",
 "plan": "Plan de Estudio Licenciatura en Producción de Bioimágenes (Escuela de Tecnología Médica, FCM)",
 "duracion_cuatrimestres": 8,
 "modalidad": "presencial",
 "fuente": "https://tecnologia.fcm.unc.edu.ar/produccion-de-bio-imagenes/",
-"fuente_correlatividades_detalle": "Facultad de Ciencias Médicas",
 "notas": "La carrera dura 4 años con asignaturas listadas por año (sin división cuatrimestral, horas ni correlatividades en la fuente), e incluye Ciclo Introductorio, Práctica Hospitalaria Obligatoria en 3° año y Presentación Oficial de Trabajo Final en 4° año. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -144216,13 +144172,12 @@
 "universidad": "UNC",
 "carrera": "Licenciatura en Química",
 "id": "UNC_lic_quimica",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Ciencias Químicas",
 "plan": "Plan 2024 Lic. en Química (texto ordenado, OHCD-2023-3-E-UNC-DEC#FCQ; la web lo llama \"Plan 2025\")",
 "duracion_cuatrimestres": 10,
 "carga_horaria_total": 3361,
 "modalidad": "presencial",
 "fuente": "https://www.fcq.unc.edu.ar/quimica/",
-"fuente_correlatividades_detalle": "Facultad de Ciencias Químicas",
 "notas": "Se cursa la Introducción al Estudio de las Ciencias Químicas (bimestral) antes del 1er cuatrimestre; en el 6º cuatrimestre hay que aprobar Química Bio-Orgánica o Química Bio-Inorgánica; hay que aprobar 4 electivas de 60 a 90 h autorizadas por el HCD; Inglés e Informática no tienen un cuatrimestre fijo; el Practicanato Profesional es anual (410 h) y exige las obligatorias del 7º cuatrimestre aprobadas y las del 8º regulares. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -144746,13 +144701,12 @@
 "universidad": "UNC",
 "carrera": "Licenciatura en Sociología",
 "id": "UNC_lic_sociologia",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Ciencias Sociales",
 "plan": "Plan de Estudios Licenciatura en Sociología FCS-UNC (no se indica el número de resolución en el documento oficial)",
 "duracion_cuatrimestres": 10,
 "carga_horaria_total": 3524,
 "modalidad": "presencial",
 "fuente": "https://sociales.unc.edu.ar/licenciaturasociologia",
-"fuente_correlatividades_detalle": "Facultad de Ciencias Sociales",
 "notas": "La carrera comienza con un Ciclo de Nivelación de 120 h, al que siguen el Ciclo Inicial Común con Ciencia Política (1408 h), el de Formación Específica (992 h) y el de Formación Profesional (1004 h); la prueba de suficiencia de idioma extranjero debe aprobarse antes del Ciclo Profesional, para cursar el 9º cuatrimestre hay que tener aprobado el 7º y cursado el 8º, para el 10º hay que haber cursado el 9º, y se requiere un trabajo final de licenciatura o un informe de práctica supervisada con defensa oral. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -145262,12 +145216,11 @@
 "universidad": "UNC",
 "carrera": "Licenciatura en Trabajo Social",
 "id": "UNC_lic_trabajo_social",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Ciencias Sociales",
 "plan": "Plan de Estudio Licenciatura en Trabajo Social FCS-UNC (no se indica la resolución; el PDF oficial no tiene texto legible)",
 "titulo_intermedio": "10",
 "modalidad": "presencial",
 "fuente": "https://sociales.unc.edu.ar/licenciaturatrabajosocial",
-"fuente_correlatividades_detalle": "Facultad de Ciencias Sociales",
 "notas": "La página oficial lista las materias por año, pero no da horas ni correlatividades porque el PDF del plan no tiene texto legible; Computación, Idioma, Cursos Libres I y II y Seminarios Optativos I y II pueden cursarse en cualquier momento de la carrera, las prácticas avanzan de indagación (1º-2º) a inserción (2º-4º) y a intervención preprofesional (5º), y la carrera cierra con una tesina. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "duracion_cuatrimestres": 10,
 "materias": [
@@ -145683,14 +145636,13 @@
 "universidad": "UNC",
 "carrera": "Notariado",
 "id": "UNC_notariado",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Derecho",
 "plan": "Ciclo Notarial – Res. HCD 343/99 (aprob. Res. HCS 618/99, Res. ME 434/2000; rectif. Res. HCD 832/2000)",
 "duracion_cuatrimestres": 3,
 "carga_horaria_total": 510,
 "creditos_totales": 51,
 "modalidad": "presencial",
 "fuente": "https://derecho.unc.edu.ar/departamento-notariado/",
-"fuente_correlatividades_detalle": "Facultad de Derecho",
 "notas": "Para ingresar hay que tener aprobadas todas las asignaturas codificadas de Abogacía o el título de Abogado; además hay que aprobar al menos 3 seminarios de la lista (Estudio de títulos, Nuevas formas de propiedad, Sociedades comerciales, Actas notariales, Derecho tributario, Distracto/ratificación/escrituras complementarias), y 1 crédito equivale a 10 horas de clase. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -145790,12 +145742,11 @@
 "universidad": "UNC",
 "carrera": "Profesorado en Ciencias Jurídicas",
 "id": "UNC_prof_ciencias_juridicas",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Derecho",
 "plan": "Profesorado en Ciencias Jurídicas – plan según Guía de Carreras UNC 2024 (resolución no indicada)",
 "titulo_intermedio": "8",
 "modalidad": "presencial",
 "fuente": "https://derecho.unc.edu.ar/profesorado-en-ciencias-juridicas/",
-"fuente_correlatividades_detalle": "Facultad de Derecho",
 "notas": "La duración es de 4 años, con ciclo de nivelación común con Abogacía y un espacio Opcional en 4° año; la fuente oficial (Guía de Carreras UNC 2024) no da horas, créditos ni correlatividades, y los PDF de la Facultad de Derecho (página de la carrera y Correlatividades-Prof.-Cs.-Juridicas.pdf) quedaron bloqueados por protección anti-bots. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "duracion_cuatrimestres": 8,
 "materias": [
@@ -146265,13 +146216,12 @@
 "universidad": "UNC",
 "carrera": "Profesorado en Comunicación Social",
 "id": "UNC_prof_comunicacion_social",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Ciencias de la Comunicación",
 "plan": "Profesorado Universitario en Comunicación Social (Res. ME N° 1774/2010)",
 "duracion_cuatrimestres": 4,
 "carga_horaria_total": 1240,
 "modalidad": "presencial",
 "fuente": "https://fcc.unc.edu.ar/oferta-academica/carreras/profesorado-en-comunicacion-social/",
-"fuente_correlatividades_detalle": "Facultad de Ciencias de la Comunicación",
 "notas": "Para ingresar hay que haber terminado la Tecnicatura en Comunicación Social (planes 78 y 93 de la FCC) o haber aprobado el 4º año de la licenciatura con el trámite de técnico iniciado, y para recibir el título el trámite de Técnico Universitario debe estar finalizado; los egresados del plan 78 deben además cursar tres asignaturas o seminarios de actualización (mínimo 200 h). Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -146485,14 +146435,13 @@
 "universidad": "UNC",
 "carrera": "Profesorado en Educación Plástica y Visual",
 "id": "UNC_prof_educacion_plastica_y_visual",
-"unidad_academica": "Universidad Nacional de Córdoba",
+"unidad_academica": "Facultad de Artes",
 "plan": "Profesorado en Educación Plástica y Visual - Res. HCD Facultad de Artes del 12/05/2014 (EXP-UNC 0010116/2014; n° de resolución ilegible)",
 "duracion_cuatrimestres": 8,
 "carga_horaria_total": 3092,
 "creditos_totales": 310,
 "modalidad": "presencial",
 "fuente": "https://artes.unc.edu.ar/departamentos/departamento-de-artes-visuales/carreras/",
-"fuente_correlatividades_detalle": "Facultad de Artes",
 "notas": "Plan de 4 años con 33 espacios obligatorios y 3 seminarios electivos (144 h de libre asignación, cursables dentro o fuera de la Facultad con aval de la autoridad académica y solo como promocionales); Práctica Docente II, III y IV son solo promocionales; para el título se exigen todos los espacios y una Prueba de Idioma Extranjero; el seminario electivo de 3° año figura con 10 créditos en la fuente, pero se usa 5 para que cierre el total del año. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
 "materias": [
 {
@@ -146941,6 +146890,2752 @@
 "correlativas": [],
 "tipo": "obligatoria",
 "requisito": "Requisito para el título (alemán, inglés, francés, italiano o portugués)"
+}
+]
+},
+"UNC|Licenciatura en Lengua y Literatura Alemanas": {
+"universidad": "UNC",
+"carrera": "Licenciatura en Lengua y Literatura Alemanas",
+"id": "UNC_lic_alemanas",
+"unidad_academica": "Facultad de Lenguas",
+"plan": "Licenciatura en Lengua y Literatura Alemanas (presencial; validez RM 1399/18)",
+"duracion_cuatrimestres": 10,
+"modalidad": "presencial",
+"fuente": "https://lenguas.unc.edu.ar/carreras-de-grado/lic-lenguayliteratura-alemanas",
+"notas": "La página oficial de la carrera solo da las materias por año (5 años, con Ciclo de Nivelación previo de Lengua Extranjera-Alemán y Lengua Castellana); no da horas, créditos ni correlatividades, que no se pudieron obtener porque se agotó el cupo de WebFetch; Lengua y Cultura Latina I y II figuran como optativas. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "CNALE",
+"nombre": "Ciclo de Nivelación: Lengua Extranjera (Alemán)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Ciclo de nivelación"
+},
+{
+"codigo": "CNCAS",
+"nombre": "Ciclo de Nivelación: Lengua Castellana",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Ciclo de nivelación"
+},
+{
+"codigo": "LA1",
+"nombre": "Lengua Alemana I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PGA",
+"nombre": "Práctica Gramatical del Alemán",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PPA",
+"nombre": "Práctica de la Pronunciación del Alemán",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LC1",
+"nombre": "Lengua Castellana I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IPF",
+"nombre": "Introducción al Pensamiento Filosófico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LCL1",
+"nombre": "Lengua y Cultura Latina I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "LA2",
+"nombre": "Lengua Alemana II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GA1",
+"nombre": "Gramática Alemana I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FF1",
+"nombre": "Fonética y Fonología I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LC2",
+"nombre": "Lengua Castellana II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TPI",
+"nombre": "Teoría y Práctica de la Investigación",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IEL",
+"nombre": "Introducción a los Estudios Literarios",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LCL2",
+"nombre": "Lengua y Cultura Latina II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "LA3",
+"nombre": "Lengua Alemana III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GA2",
+"nombre": "Gramática Alemana II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FF2",
+"nombre": "Fonética y Fonología II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TADL",
+"nombre": "Teoría y Análisis del Discurso Literario",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ANT",
+"nombre": "Antropología Cultural",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LA4",
+"nombre": "Lengua Alemana IV",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LING1",
+"nombre": "Lingüística I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HL",
+"nombre": "Historia de la Lengua",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CCA1",
+"nombre": "Cultura y Civilización de los Pueblos de Habla Alemana I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LHA1",
+"nombre": "Literatura de Habla Alemana I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MIL",
+"nombre": "Metodología de Investigación Literaria",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LA5",
+"nombre": "Lengua Alemana V",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LING2",
+"nombre": "Lingüística II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CCA2",
+"nombre": "Cultura y Civilización de los Pueblos de Habla Alemana II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LHA2",
+"nombre": "Literatura de Habla Alemana II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LOC",
+"nombre": "Literatura Occidental Contemporánea",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SLHAP",
+"nombre": "Seminario de Literatura de Habla Alemana desde la Posguerra",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MILING",
+"nombre": "Metodología de Investigación Lingüística",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+}
+]
+},
+"UNC|Licenciatura en Español Lengua Materna y Lengua Extranjera": {
+"universidad": "UNC",
+"carrera": "Licenciatura en Español Lengua Materna y Lengua Extranjera",
+"id": "UNC_lic_espanol_lm_le",
+"unidad_academica": "Facultad de Lenguas",
+"plan": "Plan vigente (validez RM 1106/02)",
+"duracion_cuatrimestres": 10,
+"modalidad": "presencial",
+"fuente": "https://lenguas.unc.edu.ar/carreras-de-grado/lic-espanol-maternaextranjera",
+"fuente_correlatividades_detalle": "Facultad de Lenguas (página oficial de la carrera)",
+"notas": "La página oficial lista las materias por año (5 años, con Ciclo de Nivelación de Gramática del Español y Taller de Lectura y Escritura); no da horas, correlatividades ni cuatrimestres, por eso cada año figura en su primer cuatrimestre. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "E001",
+"nombre": "Ciclo de Nivelación: Gramática del Español",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Ciclo de nivelación"
+},
+{
+"codigo": "E002",
+"nombre": "Ciclo de Nivelación: Taller de Lectura y Escritura",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Ciclo de nivelación"
+},
+{
+"codigo": "E101",
+"nombre": "Fonética, Fonología y Morfología Españolas y Principios de Contrastividad",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E102",
+"nombre": "Bases Biológicas del Lenguaje",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E103",
+"nombre": "Adquisición de la Lengua Materna y de una Lengua Extranjera",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E104",
+"nombre": "Prácticas Etimológicas del Latín a las Lenguas Modernas",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E105",
+"nombre": "Dinámica Sociocultural Latinoamericana del Siglo XX",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E106",
+"nombre": "Taller: Prácticas de la Comprensión y de la Producción Lingüísticas I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E107",
+"nombre": "Pedagogía",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E108",
+"nombre": "Lectocomprensión en Lengua Extranjera I: Portugués",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E201",
+"nombre": "Lexicología, Lexicografía Españolas y Principios de Contrastividad",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E202",
+"nombre": "Seminario: Lectura Crítica de Textos Clásicos y su Proyección a la Actualidad",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E203",
+"nombre": "Prácticas Etimológicas del Griego a las Lenguas Modernas",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E204",
+"nombre": "Taller: Prácticas de la Comprensión y de la Producción Lingüísticas II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E205",
+"nombre": "Psicología Educacional",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E206",
+"nombre": "Lectocomprensión en Lengua Extranjera II: Italiano",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E301",
+"nombre": "Sintaxis del Español y Principios de Contrastividad",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E302",
+"nombre": "La Lectura y la Escritura en Lengua Materna y en Lengua Extranjera",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E303",
+"nombre": "Análisis del Lenguaje en Uso en Argentina",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E304",
+"nombre": "Estudios Textuales del Español Contemporáneo y Preparación de Corpus I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E305",
+"nombre": "Taller: Prácticas de la Comprensión y de la Producción Lingüísticas III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E306",
+"nombre": "Lectocomprensión en Lengua Extranjera III: Francés",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E401",
+"nombre": "Gramática del Texto Español y Principios de Contrastividad",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E402",
+"nombre": "Lingüística Contrastiva y Teoría de la Traducción",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E403",
+"nombre": "Análisis de las Variaciones del Español Contemporáneo",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E404",
+"nombre": "Estudios Textuales del Español Contemporáneo y Preparación de Corpus II",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E405",
+"nombre": "Seminario: Problemáticas Filosóficas",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E406",
+"nombre": "Metodología de la Investigación Científica",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E407",
+"nombre": "Lectocomprensión en Lengua Extranjera IV: Inglés",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E501",
+"nombre": "Pragmática Lingüística Intercultural",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E502",
+"nombre": "Teoría y Crítica del Discurso Latinoamericano",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E503",
+"nombre": "Estudios Interdisciplinarios del Lenguaje",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E504",
+"nombre": "Metodología de la Investigación Lingüística",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E505",
+"nombre": "Seminario: Elaboración de Tesis",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis"
+},
+{
+"codigo": "E506",
+"nombre": "Lectocomprensión en Lengua Extranjera V: Alemán",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+}
+]
+},
+"UNC|Licenciatura en Lengua y Literatura Francesas": {
+"universidad": "UNC",
+"carrera": "Licenciatura en Lengua y Literatura Francesas",
+"id": "UNC_lic_francesas",
+"unidad_academica": "Facultad de Lenguas",
+"plan": "Licenciatura en Lengua y Literatura Francesas (presencial; validez RM 1403/18)",
+"duracion_cuatrimestres": 10,
+"modalidad": "presencial",
+"fuente": "https://lenguas.unc.edu.ar/carreras-de-grado/lic-lenguayliteratura-francesas",
+"notas": "La página oficial de la carrera solo da las materias por año (5 años, con Ciclo de Nivelación previo de Lengua Extranjera-Francés y Lengua Castellana); no da horas, créditos ni correlatividades, que no se pudieron obtener porque se agotó el cupo de WebFetch; Lengua y Cultura Latina I y II figuran como optativas. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "CNALE",
+"nombre": "Ciclo de Nivelación: Lengua Extranjera (Francés)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Ciclo de nivelación"
+},
+{
+"codigo": "CNCAS",
+"nombre": "Ciclo de Nivelación: Lengua Castellana",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Ciclo de nivelación"
+},
+{
+"codigo": "LA1",
+"nombre": "Lengua Francesa I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PGA",
+"nombre": "Práctica Gramatical del Francés",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PPA",
+"nombre": "Práctica de la Pronunciación del Francés",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LC1",
+"nombre": "Lengua Castellana I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IPF",
+"nombre": "Introducción al Pensamiento Filosófico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LCL1",
+"nombre": "Lengua y Cultura Latina I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "LA2",
+"nombre": "Lengua Francesa II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GA1",
+"nombre": "Gramática Francesa I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FF1",
+"nombre": "Fonética y Fonología I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LC2",
+"nombre": "Lengua Castellana II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TPI",
+"nombre": "Teoría y Práctica de la Investigación",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IEL",
+"nombre": "Introducción a los Estudios Literarios",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LCL2",
+"nombre": "Lengua y Cultura Latina II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "LA3",
+"nombre": "Lengua Francesa III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GA2",
+"nombre": "Gramática Francesa II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FF2",
+"nombre": "Fonética y Fonología II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TADL",
+"nombre": "Teoría y Análisis del Discurso Literario",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ANT",
+"nombre": "Antropología Cultural",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LA4",
+"nombre": "Lengua Francesa IV",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LING1",
+"nombre": "Lingüística I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HL",
+"nombre": "Historia de la Lengua",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CCA1",
+"nombre": "Cultura y Civilización de los Pueblos de Habla Francesa I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LHA1",
+"nombre": "Literatura de Habla Francesa I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MIL",
+"nombre": "Metodología de Investigación Literaria",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LA5",
+"nombre": "Lengua Francesa V",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LING2",
+"nombre": "Lingüística II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CCA2",
+"nombre": "Cultura y Civilización de los Pueblos de Habla Francesa II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LHA2",
+"nombre": "Literatura de Habla Francesa II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LOC",
+"nombre": "Literatura Occidental Contemporánea",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SLHAP",
+"nombre": "Seminario de Literatura de Habla Francesa desde la Posguerra",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MILING",
+"nombre": "Metodología de Investigación Lingüística",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+}
+]
+},
+"UNC|Licenciatura en Lengua y Literatura Inglesas": {
+"universidad": "UNC",
+"carrera": "Licenciatura en Lengua y Literatura Inglesas",
+"id": "UNC_lic_inglesas",
+"unidad_academica": "Facultad de Lenguas",
+"plan": "Licenciatura en Lengua y Literatura Inglesas (presencial; validez RM 475/19)",
+"duracion_cuatrimestres": 10,
+"modalidad": "presencial",
+"fuente": "https://lenguas.unc.edu.ar/carreras-de-grado/lic-lenguayliteratura-inglesas",
+"notas": "La página oficial de la carrera solo da las materias por año (5 años, con Ciclo de Nivelación previo de Lengua Extranjera-Inglés y Lengua Castellana); no da horas, créditos ni correlatividades, que no se pudieron obtener porque se agotó el cupo de WebFetch; Lengua y Cultura Latina I y II figuran como optativas. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "CNALE",
+"nombre": "Ciclo de Nivelación: Lengua Extranjera (Inglés)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Ciclo de nivelación"
+},
+{
+"codigo": "CNCAS",
+"nombre": "Ciclo de Nivelación: Lengua Castellana",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Ciclo de nivelación"
+},
+{
+"codigo": "LA1",
+"nombre": "Lengua Inglesa I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PGA",
+"nombre": "Práctica Gramatical del Inglés",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PPA",
+"nombre": "Práctica de la Pronunciación del Inglés",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LC1",
+"nombre": "Lengua Castellana I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IPF",
+"nombre": "Introducción al Pensamiento Filosófico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LCL1",
+"nombre": "Lengua y Cultura Latina I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "LA2",
+"nombre": "Lengua Inglesa II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GA1",
+"nombre": "Gramática Inglesa I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FF1",
+"nombre": "Fonética y Fonología I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LC2",
+"nombre": "Lengua Castellana II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TPI",
+"nombre": "Teoría y Práctica de la Investigación",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IEL",
+"nombre": "Introducción a los Estudios Literarios",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LCL2",
+"nombre": "Lengua y Cultura Latina II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "LA3",
+"nombre": "Lengua Inglesa III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GA2",
+"nombre": "Gramática Inglesa II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FF2",
+"nombre": "Fonética y Fonología II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TADL",
+"nombre": "Teoría y Análisis del Discurso Literario",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ANT",
+"nombre": "Antropología Cultural",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LA4",
+"nombre": "Lengua Inglesa IV",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LING1",
+"nombre": "Lingüística I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HL",
+"nombre": "Historia de la Lengua",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CCA1",
+"nombre": "Cultura y Civilización de los Pueblos de Habla Inglesa I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LHA1",
+"nombre": "Literatura de Habla Inglesa I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MIL",
+"nombre": "Metodología de Investigación Literaria",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LA5",
+"nombre": "Lengua Inglesa V",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LING2",
+"nombre": "Lingüística II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CCA2",
+"nombre": "Cultura y Civilización de los Pueblos de Habla Inglesa II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LHA2",
+"nombre": "Literatura de Habla Inglesa II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LNA",
+"nombre": "Literatura Norteamericana",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LOC",
+"nombre": "Literatura Occidental Contemporánea",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SLHAP",
+"nombre": "Seminario de Literatura de Habla Inglesa desde la Posguerra",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MILING",
+"nombre": "Metodología de Investigación Lingüística",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+}
+]
+},
+"UNC|Licenciatura en Lengua y Literatura Italianas": {
+"universidad": "UNC",
+"carrera": "Licenciatura en Lengua y Literatura Italianas",
+"id": "UNC_lic_italianas",
+"unidad_academica": "Facultad de Lenguas",
+"plan": "Licenciatura en Lengua y Literatura Italianas (presencial; validez RM 409/19)",
+"duracion_cuatrimestres": 10,
+"modalidad": "presencial",
+"fuente": "https://lenguas.unc.edu.ar/carreras-de-grado/lic-lenguayliteratura-italianas",
+"notas": "La página oficial de la carrera solo da las materias por año (5 años, con Ciclo de Nivelación previo de Lengua Extranjera-Italiano y Lengua Castellana); no da horas, créditos ni correlatividades, que no se pudieron obtener porque se agotó el cupo de WebFetch; Lengua y Cultura Latina I y II figuran como optativas. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "CNALE",
+"nombre": "Ciclo de Nivelación: Lengua Extranjera (Italiano)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Ciclo de nivelación"
+},
+{
+"codigo": "CNCAS",
+"nombre": "Ciclo de Nivelación: Lengua Castellana",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Ciclo de nivelación"
+},
+{
+"codigo": "LA1",
+"nombre": "Lengua Italiana I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PGA",
+"nombre": "Práctica Gramatical del Italiano",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PPA",
+"nombre": "Práctica de la Pronunciación del Italiano",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LC1",
+"nombre": "Lengua Castellana I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IPF",
+"nombre": "Introducción al Pensamiento Filosófico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LCL1",
+"nombre": "Lengua y Cultura Latina I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "LA2",
+"nombre": "Lengua Italiana II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GA1",
+"nombre": "Gramática Italiana I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FF1",
+"nombre": "Fonética y Fonología I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LC2",
+"nombre": "Lengua Castellana II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TPI",
+"nombre": "Teoría y Práctica de la Investigación",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IEL",
+"nombre": "Introducción a los Estudios Literarios",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LCL2",
+"nombre": "Lengua y Cultura Latina II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "LA3",
+"nombre": "Lengua Italiana III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GA2",
+"nombre": "Gramática Italiana II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FF2",
+"nombre": "Fonética y Fonología II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TADL",
+"nombre": "Teoría y Análisis del Discurso Literario",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ANT",
+"nombre": "Antropología Cultural",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LA4",
+"nombre": "Lengua Italiana IV",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LING1",
+"nombre": "Lingüística I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HL",
+"nombre": "Historia de la Lengua",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CCA1",
+"nombre": "Cultura y Civilización de los Pueblos de Habla Italiana I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LHA1",
+"nombre": "Literatura de Habla Italiana I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MIL",
+"nombre": "Metodología de Investigación Literaria",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LA5",
+"nombre": "Lengua Italiana V",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LING2",
+"nombre": "Lingüística II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CCA2",
+"nombre": "Cultura y Civilización de los Pueblos de Habla Italiana II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LHA2",
+"nombre": "Literatura de Habla Italiana II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LOC",
+"nombre": "Literatura Occidental Contemporánea",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SLHAP",
+"nombre": "Seminario de Literatura de Habla Italiana desde la Posguerra",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MILING",
+"nombre": "Metodología de Investigación Lingüística",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+}
+]
+},
+"UNC|Profesorado en Filosofía": {
+"universidad": "UNC",
+"carrera": "Profesorado en Filosofía",
+"id": "UNC_prof_filosofia",
+"unidad_academica": "Facultad de Filosofía y Humanidades",
+"plan": "Plan de Estudios Profesorado en Filosofía 2005 (Res. HCD FFyH 85/04, mapa curricular Res. 317/04)",
+"duracion_cuatrimestres": 8,
+"carga_horaria_total": 3000,
+"modalidad": "presencial",
+"fuente": "https://sitio.ffyh.unc.edu.ar/escueladefilosofia/profesorado/",
+"notas": "El plan no asigna las materias a años ni cuatrimestres: solo fija que se cursan hasta 3 materias de los ejes histórico y problemático y 1 del eje pedagógico por cuatrimestre, y que en el 1er cuatrimestre van Lógica Informal, Filosofía Antigua y Antropología Filosófica I. Por eso la ubicación en cuatrimestres es aproximada. Las materias son de 110 h salvo el Seminario Interdisciplinario (60 h) y el Taller de Práctica (200 h). Se exigen el curso de nivelación y dos Seminarios Electivos, de temas anuales o materias de la UNC reconocidas por la Escuela. No se pudieron leer los créditos del mapa curricular. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "NIV",
+"nombre": "Curso de Nivelación",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Requisito para el título"
+},
+{
+"codigo": "LOGI",
+"nombre": "Lógica Informal",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 110,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FANT",
+"nombre": "Filosofía Antigua",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 110,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ANT1",
+"nombre": "Antropología Filosófica I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 110,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MOD1",
+"nombre": "Módulo I: Sistema Educativo e Instituciones Escolares",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 110,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FMED",
+"nombre": "Filosofía Medieval",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 110,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LOGF",
+"nombre": "Lógica Formal",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 110,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SOC",
+"nombre": "Sociología",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 110,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MOD2",
+"nombre": "Módulo II: Currículum y Enseñanza",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 110,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FMOD",
+"nombre": "Filosofía Moderna",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 110,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ETI1",
+"nombre": "Ética I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 110,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FCIE",
+"nombre": "Filosofía de las Ciencias",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 110,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MOD3",
+"nombre": "Módulo III: Sujeto de Aprendizaje",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 110,
+"creditos": null,
+"correlativas": [
+"MOD1",
+"MOD2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FCON",
+"nombre": "Filosofía Contemporánea",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 110,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TCON",
+"nombre": "Teoría del Conocimiento I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 110,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MET1",
+"nombre": "Metafísica I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 110,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SINT",
+"nombre": "Seminario Interdisciplinario (eje en el currículum)",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 60,
+"creditos": null,
+"correlativas": [
+"MOD3"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FARG",
+"nombre": "Filosofía Argentina y Latinoamericana",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 110,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FLEN",
+"nombre": "Filosofía del Lenguaje I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 110,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FPOL",
+"nombre": "Filosofía Política I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 110,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ENSF",
+"nombre": "Enseñanza de la Filosofía",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 110,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EST",
+"nombre": "Estética",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 110,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EPCS",
+"nombre": "Epistemología de las Ciencias Sociales",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 110,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SMET",
+"nombre": "Seminario Metodológico",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 110,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Tener al menos dos materias regularizadas"
+},
+{
+"codigo": "FEDU",
+"nombre": "Filosofía de la Educación",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 110,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SEL1",
+"nombre": "Seminario Electivo I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 110,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "SEL2",
+"nombre": "Seminario Electivo II",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 110,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "TPDR",
+"nombre": "Taller de Práctica Docente y Residencia",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 200,
+"creditos": null,
+"correlativas": [
+"ENSF",
+"FEDU",
+"SINT",
+"LOGF",
+"ETI1",
+"FCIE",
+"SOC",
+"LOGI",
+"ANT1",
+"MET1",
+"MOD1",
+"MOD2",
+"MOD3"
+],
+"tipo": "pps",
+"requisito": "Correlativas regularizadas"
+}
+]
+},
+"UNC|Profesorado en Geografía": {
+"universidad": "UNC",
+"carrera": "Profesorado en Geografía",
+"id": "UNC_prof_geografia",
+"unidad_academica": "Facultad de Filosofía y Humanidades",
+"plan": "Plan de Estudios Profesorado Universitario en Geografía 2019 (Anexo I, EXP-UNC 0033511/2018, texto ordenado)",
+"duracion_cuatrimestres": 8,
+"carga_horaria_total": 2916,
+"modalidad": "presencial",
+"fuente": "https://sitio.ffyh.unc.edu.ar/deptodegeografia/profesorado-en-geografia/",
+"notas": "Todas las asignaturas son anuales. Antes de cursar 1er año hay que regularizar o aprobar el Curso de Nivelación (100 h). Solo los espacios de Práctica Docente tienen correlatividades. Se exigen 240 h de optativas del campo específico, tomadas del plan de la Licenciatura en Geografía, y 64 h de optativa pedagógica, tomada de los profesorados de la FFyH. Seminarios y talleres se cursan solo como promocionales. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "NIV",
+"nombre": "Curso de Nivelación",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 100,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Regularizado o aprobado antes de cursar 1er año"
+},
+{
+"codigo": "PEDU",
+"nombre": "Problemáticas Educativas",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ANTS",
+"nombre": "Antropología Sociocultural",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SOC",
+"nombre": "Sociología",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IPG",
+"nombre": "Introducción al Pensamiento Geográfico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CART",
+"nombre": "Fundamentos básicos de Cartografía e Introducción a SIG",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GFIS",
+"nombre": "Geografía Física o Ambiente Físico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GHUM",
+"nombre": "Geografía Humana",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PD1",
+"nombre": "Práctica Docente I (Taller)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "DIDG",
+"nombre": "Didáctica General",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SAP",
+"nombre": "Sujetos del Aprendizaje",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GECO",
+"nombre": "Geografía Económica y Social",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HSOC",
+"nombre": "Historia Social Contemporánea Mundial y Latinoamericana",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TMIG",
+"nombre": "Teoría y Metodología de la Investigación en Geografía",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GURB",
+"nombre": "Geografía Urbana",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 112,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GPOL",
+"nombre": "Geografía Política",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 112,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PD2",
+"nombre": "Práctica Docente II (Taller)",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "GAMB",
+"nombre": "Geografía Ambiental",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GRUR",
+"nombre": "Geografía Rural",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 112,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PSAL",
+"nombre": "Procesos Socio-territoriales en América Latina",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 112,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PSAR",
+"nombre": "Procesos Socio-territoriales en Argentina",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 112,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EPIG",
+"nombre": "Epistemología de la Geografía",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DIDGEO",
+"nombre": "Didáctica de la Geografía",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PD3",
+"nombre": "Práctica Docente III (Taller)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "OPTP",
+"nombre": "Espacio optativo (formación pedagógica)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "TCAM",
+"nombre": "Trabajo de Campo en Geografía (Taller)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPTE",
+"nombre": "Espacios optativos (formación específica, 240 h)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 240,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "PD4",
+"nombre": "Práctica Docente IV y Residencia (Taller)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 208,
+"creditos": null,
+"correlativas": [
+"PD1",
+"PD2",
+"PD3"
+],
+"tipo": "pps",
+"requisito": "Para cursar: PD1 y PD2 aprobadas y PD3 regularizada; para aprobar: PD1, PD2 y PD3 aprobadas"
+}
+]
+},
+"UNC|Profesorado en Letras Clásicas": {
+"universidad": "UNC",
+"carrera": "Profesorado en Letras Clásicas",
+"id": "UNC_prof_letras_clasicas",
+"unidad_academica": "Facultad de Filosofía y Humanidades",
+"plan": "Nuevo Plan de Estudios Profesorado Universitario en Letras Clásicas (FFyH, reemplaza al plan 1986; documento sin número de resolución)",
+"duracion_cuatrimestres": 10,
+"carga_horaria_total": 3134,
+"modalidad": "presencial",
+"fuente": "https://ffyh.unc.edu.ar/grado/escuela-de-letras/",
+"notas": "Este plan sale del documento \"CLASICAS-PLAN-NUEVO-PROF\" que la FFyH publicó en 2024, redactado como propuesta y sin número de resolución, así que no está confirmado que sea el plan vigente frente al de 1986. Las materias anuales (A) suman las horas de los dos cuatrimestres. Para cursar se exige la correlativa regularizada y para rendir, aprobada. Se cursan dos optativas de una oferta de Letras y otras escuelas, más seminarios de ESI y seminarios electivos. El Seminario de lectocomprensión equivale a una suficiencia en inglés, italiano, alemán o francés. En 5º año se elige entre Literatura Argentina y Latinoamericana I y II. Las sumas por año no coinciden con el total declarado, y en las correlatividades aparecen Historia de la Literatura Latina II y Griega II, que no figuran en la grilla. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "IEU",
+"nombre": "Introducción a los Estudios Universitarios",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 150,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LCL1",
+"nombre": "Lengua y Cultura Latinas I (anual)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LCG1",
+"nombre": "Lengua y Cultura Griegas I (anual)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LING1",
+"nombre": "Lingüística I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"IEU"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ILIT",
+"nombre": "Introducción a la Literatura",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"IEU"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PD1",
+"nombre": "Práctica Docente I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "GRA1",
+"nombre": "Gramática I",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PEDU",
+"nombre": "Problemáticas Educativas",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LCL2",
+"nombre": "Lengua y Cultura Latinas II (anual)",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"LCL1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LCG2",
+"nombre": "Lengua y Cultura Griegas II (anual)",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"LCG1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LCGL",
+"nombre": "Literaturas Clásicas Griega y Latina",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"IEU"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GRA2",
+"nombre": "Gramática II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"GRA1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PD2",
+"nombre": "Práctica Docente II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "DIDG",
+"nombre": "Didáctica General",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IDIO",
+"nombre": "Seminario de lectocomprensión de Idioma Moderno",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Equivale a suficiencia en inglés, italiano, alemán o francés"
+},
+{
+"codigo": "LCL3",
+"nombre": "Lengua y Cultura Latinas III (anual)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"LCL2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LCG3",
+"nombre": "Lengua y Cultura Griegas III (anual)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"LCG2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HLE",
+"nombre": "Historia de la Lengua Española",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"LCL1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SAP",
+"nombre": "Sujetos y Aprendizaje",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPT1",
+"nombre": "Optativa I",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "OPT2",
+"nombre": "Optativa II",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "FLAT1",
+"nombre": "Filología Latina I (anual)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"LCL3"
+],
+"tipo": "obligatoria",
+"requisito": "Para rendir: LCL1, LCL2 y LCL3 aprobadas"
+},
+{
+"codigo": "FGRI1",
+"nombre": "Filología Griega I (anual)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"LCG3"
+],
+"tipo": "obligatoria",
+"requisito": "Para rendir: LCG1, LCG2 y LCG3 aprobadas"
+},
+{
+"codigo": "HLL1",
+"nombre": "Historia de la Literatura Latina I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"LCL3"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DLLC",
+"nombre": "Didáctica de las Lenguas y las Literaturas Clásicas",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"LCL3",
+"LCG3"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HLG1",
+"nombre": "Historia de la Literatura Griega I",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"LCG3"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PD3",
+"nombre": "Práctica Docente III",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"PD1",
+"PD2"
+],
+"tipo": "pps"
+},
+{
+"codigo": "LCLA",
+"nombre": "Lingüística Clásica (anual)",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"LCL1",
+"LCL2",
+"LCL3",
+"LCG1",
+"LCG2",
+"LCG3"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PD4",
+"nombre": "Práctica Docente IV (anual, residencia)",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 200,
+"creditos": null,
+"correlativas": [
+"PD1",
+"PD2",
+"PD3",
+"DLLC"
+],
+"tipo": "pps",
+"requisito": "Residencia de al menos 200 h, con un mínimo de 20 h frente a alumnos"
+},
+{
+"codigo": "LAL1",
+"nombre": "Literatura Argentina I / Literatura Latinoamericana I",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "A elección"
+},
+{
+"codigo": "LAL2",
+"nombre": "Literatura Argentina II / Literatura Latinoamericana II",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "A elección"
 }
 ]
 }
