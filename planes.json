@@ -53190,5 +53190,6643 @@
 "tipo": "optativa"
 }
 ]
+},
+"UBA|Odontología": {
+"universidad": "UBA",
+"carrera": "Odontología",
+"id": "UBA_odontologia",
+"unidad_academica": "Facultad de Odontología (FOUBA)",
+"plan": "Plan 2021 (Código UBA, Libro XIII, Título 4)",
+"duracion_cuatrimestres": 12,
+"carga_horaria_total": 5572,
+"modalidad": "presencial",
+"fuente": "https://codigo.rec.uba.ar/libros_xiii__odonto/libro-xiii-facultad-de-odontologia/titulo-4-carrera-de-odontologia/capitulo-a-plan-2021/",
+"notas": "Plan 2021 con códigos y correlativas oficiales (para cursar, aprobadas). El 1.er año es el CBC. Las materias del semestre A van en el primer cuatrimestre del año y las del B en el segundo; las anuales se ubican en el primer cuatrimestre del año. Además hay que aprobar un Módulo Electivo Asistencial Orientado (68 h, a elegir entre N601 a N610) y una asignatura optativa (20 h).",
+"materias": [
+{
+"codigo": "QUI",
+"nombre": "Química",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "MAT",
+"nombre": "Matemática",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "FIS",
+"nombre": "Física e Introducción a la Biofísica",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "BIO",
+"nombre": "Biología e Introducción a la Biología Celular",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "IPC",
+"nombre": "Introducción al Pensamiento Científico",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "ICSE",
+"nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "N100",
+"nombre": "Inglés Técnico",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 40,
+"creditos": null,
+"correlativas": [
+"QUI",
+"MAT",
+"FIS",
+"BIO",
+"IPC",
+"ICSE"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N101",
+"nombre": "Anatomía General y Estomatológica",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 204,
+"creditos": null,
+"correlativas": [
+"QUI",
+"MAT",
+"FIS",
+"BIO",
+"IPC",
+"ICSE"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N102",
+"nombre": "Bioquímica General",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 68,
+"creditos": null,
+"correlativas": [
+"QUI",
+"MAT",
+"FIS",
+"BIO",
+"IPC",
+"ICSE"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N103",
+"nombre": "Histología y Embriología",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 136,
+"creditos": null,
+"correlativas": [
+"QUI",
+"MAT",
+"FIS",
+"BIO",
+"IPC",
+"ICSE"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N110",
+"nombre": "Inserción Temprana en la Clínica",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"QUI",
+"MAT",
+"FIS",
+"BIO",
+"IPC",
+"ICSE"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N105",
+"nombre": "Inmunología y Microbiología I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 68,
+"creditos": null,
+"correlativas": [
+"N102",
+"N103"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N106",
+"nombre": "Biología Bucal",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 86,
+"creditos": null,
+"correlativas": [
+"N102",
+"N103"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N108",
+"nombre": "Biofísica Aplicada a la Práctica Odontológica",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 68,
+"creditos": null,
+"correlativas": [
+"N102"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N111",
+"nombre": "Diagnóstico por Imágenes con Radiofísica Sanitaria",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 68,
+"creditos": null,
+"correlativas": [
+"N103"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N201",
+"nombre": "Fisiología",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 204,
+"creditos": null,
+"correlativas": [
+"N106",
+"N108"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N202",
+"nombre": "Patología General",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 68,
+"creditos": null,
+"correlativas": [
+"N105",
+"N106"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N203",
+"nombre": "Materiales Dentales I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"N108"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N204",
+"nombre": "Preclínica de Odontología Restauradora I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"N101",
+"N110",
+"N106"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N206",
+"nombre": "Odontología Preventiva y Mínimamente Invasiva I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 136,
+"creditos": null,
+"correlativas": [
+"N101",
+"N105",
+"N106",
+"N110",
+"N111"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N211",
+"nombre": "Preclínica Quirúrgica y Anestesia",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 28,
+"creditos": null,
+"correlativas": [
+"N101",
+"N110",
+"N105"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N205",
+"nombre": "Microbiología II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"N105"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N207",
+"nombre": "Odontología Preventiva y Mínimamente Invasiva II",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 68,
+"creditos": null,
+"correlativas": [
+"N204",
+"N206",
+"N211"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N208",
+"nombre": "Preclínica de Odontología Restauradora II",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 136,
+"creditos": null,
+"correlativas": [
+"N203",
+"N204",
+"N206"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N209",
+"nombre": "Endodoncia I",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 68,
+"creditos": null,
+"correlativas": [
+"N204",
+"N206",
+"N211"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N210",
+"nombre": "Patología Bucal",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 68,
+"creditos": null,
+"correlativas": [
+"N202"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N212",
+"nombre": "Materiales Dentales II",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 68,
+"creditos": null,
+"correlativas": [
+"N203"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N213",
+"nombre": "Bioética y Ejercicio Profesional",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"N110"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N214",
+"nombre": "Introducción a la Periodoncia",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"N206"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N302",
+"nombre": "Preclínica de Rehabilitación Protética",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 272,
+"creditos": null,
+"correlativas": [
+"N208",
+"N212"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N303",
+"nombre": "Farmacología",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 136,
+"creditos": null,
+"correlativas": [
+"N201",
+"N202"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N304",
+"nombre": "Medicina Interna en la Práctica Odontológica",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"N201",
+"N210",
+"N110"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N308",
+"nombre": "Endodoncia II",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 148,
+"creditos": null,
+"correlativas": [
+"N210",
+"N208",
+"N209"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N309",
+"nombre": "Periodoncia",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 148,
+"creditos": null,
+"correlativas": [
+"N205",
+"N210",
+"N207",
+"N214"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N310",
+"nombre": "Odontología Restauradora",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 148,
+"creditos": null,
+"correlativas": [
+"N207",
+"N208",
+"N212"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N306",
+"nombre": "Bioestadística y Metodología de la Investigación",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"N100"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N305",
+"nombre": "Historia de la Odontología",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 20,
+"creditos": null,
+"correlativas": [
+"QUI",
+"MAT",
+"FIS",
+"BIO",
+"IPC",
+"ICSE"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N311",
+"nombre": "Cirugía y Traumatología Bucomaxilofacial I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 120,
+"creditos": null,
+"correlativas": [
+"N111",
+"N210",
+"N211",
+"N201"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N401",
+"nombre": "Odontología Rehabilitadora Integral",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 360,
+"creditos": null,
+"correlativas": [
+"N302",
+"N308",
+"N309",
+"N310"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N402",
+"nombre": "Cirugía y Traumatología Bucomaxilofacial II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 148,
+"creditos": null,
+"correlativas": [
+"N303",
+"N304",
+"N311"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N403",
+"nombre": "Odontología Integral de Niños y Adolescentes",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 280,
+"creditos": null,
+"correlativas": [
+"N303",
+"N304",
+"N308",
+"N309",
+"N310",
+"N311"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N405",
+"nombre": "Materiales Dentales III",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"N302",
+"N310"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N407",
+"nombre": "Diagnóstico por Imágenes II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 68,
+"creditos": null,
+"correlativas": [
+"N311"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N404",
+"nombre": "Medicina Bucal I",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 68,
+"creditos": null,
+"correlativas": [
+"N304",
+"N303"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N409",
+"nombre": "Epidemiología y Salud de las Poblaciones",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 52,
+"creditos": null,
+"correlativas": [
+"N207",
+"N306"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N501",
+"nombre": "Odontología Integral Adultos (PPS)",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": 296,
+"creditos": null,
+"correlativas": [
+"N401",
+"N402",
+"N404",
+"N405"
+],
+"tipo": "pps"
+},
+{
+"codigo": "N502",
+"nombre": "Cirugía y Traumatología Bucomaxilofacial III",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": 148,
+"creditos": null,
+"correlativas": [
+"N402",
+"N404"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N503",
+"nombre": "Articulación Docencia-Servicio-Investigación (Práctica Social Educativa)",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"N403",
+"N409"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N509",
+"nombre": "Odontología Integral para el Adulto Mayor",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": 182,
+"creditos": null,
+"correlativas": [
+"N401",
+"N404"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N506",
+"nombre": "Ortodoncia I",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": 68,
+"creditos": null,
+"correlativas": [
+"N403",
+"N407"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N504",
+"nombre": "Medicina Bucal II",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": 68,
+"creditos": null,
+"correlativas": [
+"N404"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N507",
+"nombre": "Odontología Forense",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"N213",
+"N401"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "N508",
+"nombre": "Sistema de Salud y Gestión Clínica",
+"cuatrimestre": 12,
+"anio": 6,
+"horas": 52,
+"creditos": null,
+"correlativas": [
+"N409",
+"N507"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MEAO",
+"nombre": "Módulo Electivo Asistencial Orientado (N601 a N610)",
+"cuatrimestre": 12,
+"anio": 6,
+"horas": 68,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "OPT",
+"nombre": "Asignatura optativa",
+"cuatrimestre": 12,
+"anio": 6,
+"horas": 20,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+}
+]
+},
+"UBA|Tecnicatura Universitaria en Medicina Nuclear": {
+"universidad": "UBA",
+"carrera": "Tecnicatura Universitaria en Medicina Nuclear",
+"id": "UBA_tec_medicina_nuclear",
+"unidad_academica": "Facultad de Farmacia y Bioquímica (FFyB)",
+"plan": "Plan 2023 (Código UBA, Libro IX, Título 7)",
+"duracion_cuatrimestres": 6,
+"modalidad": "presencial",
+"fuente": "https://codigo.rec.uba.ar/libro_ix__farmacia/libro-ix-facultad-de-farmacia-y-bioquimica/titulo-7-tecnicatura-universitaria-en-medicina-nuclear/capitulo-a-plan-2014-y-su-modificatoria/",
+"notas": "Cuatrimestres, códigos y correlativas oficiales (TP = regular, F = aprobada). Las tres primeras materias son del CBC. Inglés (25) es cuatrimestral y se pide para Procedimientos en Medicina Nuclear I.",
+"materias": [
+{
+"codigo": "1",
+"nombre": "Trabajo y Sociedad (CBC)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "2",
+"nombre": "Biología e Introducción a la Biología Celular (CBC)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "3",
+"nombre": "Química (CBC)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "4",
+"nombre": "Matemática",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 42,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5",
+"nombre": "Física Aplicada",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 49,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "6",
+"nombre": "Radiofísica",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 42,
+"creditos": null,
+"correlativas": [
+"5"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "7",
+"nombre": "Anatomía",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 70,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "8",
+"nombre": "Comunicación",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 28,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "25",
+"nombre": "Inglés",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 56,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "9",
+"nombre": "Instrumentación en Medicina Nuclear",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 42,
+"creditos": null,
+"correlativas": [
+"4",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10",
+"nombre": "Dosimetría y Protección Radiológica I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 42,
+"creditos": null,
+"correlativas": [
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "11",
+"nombre": "Laboratorio de Fuentes Abiertas",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 35,
+"creditos": null,
+"correlativas": [
+"9",
+"10"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "12",
+"nombre": "Dosimetría y Protección Radiológica II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 42,
+"creditos": null,
+"correlativas": [
+"9",
+"10"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "13",
+"nombre": "Fisiología",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 56,
+"creditos": null,
+"correlativas": [
+"7"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "14",
+"nombre": "Bioestadística",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 42,
+"creditos": null,
+"correlativas": [
+"4"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "15",
+"nombre": "Radiofarmacia y Radiofarmacología",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 84,
+"creditos": null,
+"correlativas": [
+"9",
+"11",
+"12",
+"13"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "16",
+"nombre": "Instrumentación y Procedimientos Tecnológicos",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 70,
+"creditos": null,
+"correlativas": [
+"14",
+"5",
+"9"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"14"
+],
+"correlativas_aprobada": [
+"5",
+"9"
+]
+},
+{
+"codigo": "17",
+"nombre": "Fisiopatología",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 70,
+"creditos": null,
+"correlativas": [
+"13",
+"7"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"13"
+],
+"correlativas_aprobada": [
+"7"
+]
+},
+{
+"codigo": "18",
+"nombre": "Primeros Auxilios",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 28,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "19",
+"nombre": "Organización y Gestión en el Ámbito Laboral",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 42,
+"creditos": null,
+"correlativas": [
+"8",
+"12"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"8",
+"12"
+]
+},
+{
+"codigo": "20",
+"nombre": "Procedimientos en Medicina Nuclear I (SPECT)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 112,
+"creditos": null,
+"correlativas": [
+"25",
+"15",
+"16",
+"17",
+"11",
+"12"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"25",
+"15",
+"16",
+"17"
+],
+"correlativas_aprobada": [
+"11",
+"12"
+]
+},
+{
+"codigo": "21",
+"nombre": "Práctica Social Educativa",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 42,
+"creditos": null,
+"correlativas": [
+"8",
+"12"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"8",
+"12"
+]
+},
+{
+"codigo": "22",
+"nombre": "Elementos de Salud Pública",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 42,
+"creditos": null,
+"correlativas": [
+"19"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "23",
+"nombre": "Procedimientos en Medicina Nuclear II (PET y Terapia)",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 84,
+"creditos": null,
+"correlativas": [
+"20",
+"15",
+"16",
+"17"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"20"
+],
+"correlativas_aprobada": [
+"15",
+"16",
+"17"
+]
+},
+{
+"codigo": "24",
+"nombre": "Práctica Profesional",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 430,
+"creditos": null,
+"correlativas": [
+"18",
+"19",
+"20",
+"21",
+"22"
+],
+"tipo": "pps",
+"requisito": "Todos los TP del 5.º cuatrimestre"
+}
+]
+},
+"UBA|Tecnicatura Universitaria en Óptica y Contactología": {
+"universidad": "UBA",
+"carrera": "Tecnicatura Universitaria en Óptica y Contactología",
+"id": "UBA_tec_optica_contactologia",
+"unidad_academica": "Facultad de Farmacia y Bioquímica (FFyB)",
+"plan": "Plan 2022 (Código UBA, Libro IX, Título 6)",
+"duracion_cuatrimestres": 6,
+"modalidad": "presencial",
+"fuente": "https://codigo.rec.uba.ar/libro_ix__farmacia/libro-ix-facultad-de-farmacia-y-bioquimica/titulo-6-tecnicatura-universitaria-en-optica-y-contactologia/capitulo-a-plan-2014-y-su-modificatoria/",
+"notas": "Códigos y correlativas oficiales (para cursar: TP aprobados = regular, Final = aprobada). Las tres primeras materias son del CBC. El orden por cuatrimestre es sugerido a partir de las correlativas. La Práctica Profesional pide todos los TP del 5.º cuatrimestre.",
+"materias": [
+{
+"codigo": "01",
+"nombre": "Trabajo y Sociedad (CBC)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "02",
+"nombre": "Matemática (CBC)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "03",
+"nombre": "Biología e Introducción a la Biología Celular (CBC)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "04",
+"nombre": "Matemática Aplicada",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 56,
+"creditos": null,
+"correlativas": [
+"01",
+"02",
+"03"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "05",
+"nombre": "Óptica Geométrica",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 56,
+"creditos": null,
+"correlativas": [
+"01",
+"02",
+"03"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "06",
+"nombre": "Laboratorio de Calibrado I",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 56,
+"creditos": null,
+"correlativas": [
+"01",
+"02",
+"03"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "07",
+"nombre": "Química General e Inorgánica Aplicada",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 56,
+"creditos": null,
+"correlativas": [
+"01",
+"02",
+"03"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "08",
+"nombre": "Anatomía y Fisiología del Sistema Visual",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 56,
+"creditos": null,
+"correlativas": [
+"01",
+"02",
+"03"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "09",
+"nombre": "Óptica Física",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 56,
+"creditos": null,
+"correlativas": [
+"04",
+"05",
+"06"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10",
+"nombre": "Óptica Oftálmica I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 56,
+"creditos": null,
+"correlativas": [
+"08",
+"09"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "11",
+"nombre": "Laboratorio de Calibrado II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 56,
+"creditos": null,
+"correlativas": [
+"05",
+"06"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"05"
+],
+"correlativas_aprobada": [
+"06"
+]
+},
+{
+"codigo": "12",
+"nombre": "Legislación y Derechos Humanos",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 70,
+"creditos": null,
+"correlativas": [
+"01",
+"02",
+"03"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "13",
+"nombre": "Inglés",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 42,
+"creditos": null,
+"correlativas": [
+"01",
+"02",
+"03"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "14",
+"nombre": "Óptica Oftálmica II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 56,
+"creditos": null,
+"correlativas": [
+"10",
+"05",
+"11"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"10"
+],
+"correlativas_aprobada": [
+"05",
+"11"
+]
+},
+{
+"codigo": "15",
+"nombre": "Laboratorio de Calibrado III",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 56,
+"creditos": null,
+"correlativas": [
+"09",
+"10",
+"11"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"09",
+"10"
+],
+"correlativas_aprobada": [
+"11"
+]
+},
+{
+"codigo": "16",
+"nombre": "Microbiología",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 63,
+"creditos": null,
+"correlativas": [
+"09",
+"10",
+"07",
+"08"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"09",
+"10"
+],
+"correlativas_aprobada": [
+"07",
+"08"
+]
+},
+{
+"codigo": "17",
+"nombre": "Patología Ocular",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 56,
+"creditos": null,
+"correlativas": [
+"09",
+"10",
+"08"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"09",
+"10"
+],
+"correlativas_aprobada": [
+"08"
+]
+},
+{
+"codigo": "18",
+"nombre": "Contactología I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 84,
+"creditos": null,
+"correlativas": [
+"14",
+"16",
+"17",
+"10",
+"15"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"14",
+"16",
+"17"
+],
+"correlativas_aprobada": [
+"10",
+"15"
+]
+},
+{
+"codigo": "19",
+"nombre": "Laboratorio de Calibrado IV",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 56,
+"creditos": null,
+"correlativas": [
+"14",
+"10",
+"15"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"14"
+],
+"correlativas_aprobada": [
+"10",
+"15"
+]
+},
+{
+"codigo": "20",
+"nombre": "Farmacología Aplicada",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 42,
+"creditos": null,
+"correlativas": [
+"14",
+"16",
+"17",
+"07",
+"10",
+"13"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"14",
+"16",
+"17"
+],
+"correlativas_aprobada": [
+"07",
+"10",
+"13"
+]
+},
+{
+"codigo": "21",
+"nombre": "Prótesis Oculares",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 56,
+"creditos": null,
+"correlativas": [
+"14",
+"16",
+"17",
+"10",
+"12",
+"13",
+"15"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"14",
+"16",
+"17"
+],
+"correlativas_aprobada": [
+"10",
+"12",
+"13",
+"15"
+]
+},
+{
+"codigo": "22",
+"nombre": "Práctica Social Educativa",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 50,
+"creditos": null,
+"correlativas": [
+"14",
+"16",
+"17",
+"09",
+"10",
+"12",
+"15"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"14",
+"16",
+"17"
+],
+"correlativas_aprobada": [
+"09",
+"10",
+"12",
+"15"
+]
+},
+{
+"codigo": "23",
+"nombre": "Contactología II",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 84,
+"creditos": null,
+"correlativas": [
+"18",
+"20",
+"21",
+"14",
+"19"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"18",
+"20",
+"21"
+],
+"correlativas_aprobada": [
+"14",
+"19"
+]
+},
+{
+"codigo": "24",
+"nombre": "Práctica Profesional",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 300,
+"creditos": null,
+"correlativas": [
+"18",
+"19",
+"20",
+"21",
+"22"
+],
+"tipo": "pps",
+"requisito": "Todos los TP del 5.º cuatrimestre"
+}
+]
+},
+"UBA|Licenciatura en Ciencias de la Atmósfera": {
+"universidad": "UBA",
+"carrera": "Licenciatura en Ciencias de la Atmósfera",
+"id": "UBA_lic_atmosfera",
+"unidad_academica": "Facultad de Ciencias Exactas y Naturales (FCEN)",
+"plan": "Plan 2018 (Código UBA)",
+"duracion_cuatrimestres": 7,
+"modalidad": "presencial",
+"fuente": "https://codigo.rec.uba.ar/libro_v__exactas/libro-v-facultad-de-cs-exactas-y-naturales/titulo-15-licenciatura-en-ciencias-de-la-atmosfera/capitulo-a-plan-2018/",
+"notas": "Materias, cargas horarias y correlativas tomadas del Código de la UBA. Cuando el plan no fija el cuatrimestre, el orden es sugerido a partir de las correlativas. Las materias electivas u orientaciones del ciclo superior no se detallan una por una.",
+"materias": [
+{
+"codigo": "1",
+"nombre": "Análisis Matemático A",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 144,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "2",
+"nombre": "Álgebra",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 144,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "3",
+"nombre": "Física",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "4",
+"nombre": "Química",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "5",
+"nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "6",
+"nombre": "Introducción al Pensamiento Científico",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "7",
+"nombre": "Matemática 1",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 144,
+"creditos": null,
+"correlativas": [
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "8",
+"nombre": "Matemática 3",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 144,
+"creditos": null,
+"correlativas": [
+"7"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "9",
+"nombre": "Física 1",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 144,
+"creditos": null,
+"correlativas": [
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10",
+"nombre": "Química General e Inorgánica para Ciencias de la Atmósfera",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "11",
+"nombre": "Física 2",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 144,
+"creditos": null,
+"correlativas": [
+"9"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "12",
+"nombre": "Meteorología General",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "13",
+"nombre": "Estadística para el Sistema Climático 1",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"12"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "14",
+"nombre": "Procesos Termodinámicos en la Atmósfera",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"21",
+"12"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "15",
+"nombre": "Introducción a la Dinámica de la Atmósfera",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"8",
+"12"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "16",
+"nombre": "Radiación",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"9",
+"12"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "21",
+"nombre": "Ondas en la Atmósfera 2",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"8"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "22",
+"nombre": "Meteorología Sinóptica",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"15"
+],
+"tipo": "obligatoria"
+}
+]
+},
+"UBA|Licenciatura en Ciencias de Datos": {
+"universidad": "UBA",
+"carrera": "Licenciatura en Ciencias de Datos",
+"id": "UBA_lic_ciencia_datos",
+"unidad_academica": "Facultad de Ciencias Exactas y Naturales (FCEN)",
+"plan": "Plan 2020 (Código UBA)",
+"duracion_cuatrimestres": 8,
+"modalidad": "presencial",
+"fuente": "https://codigo.rec.uba.ar/libro_v__exactas/libro-v-facultad-de-cs-exactas-y-naturales/titulo-20-licenciatura-en-ciencias-de-datos/capitulo-a-plan-2020/",
+"notas": "Materias, cargas horarias y correlativas tomadas del Código de la UBA. Cuando el plan no fija el cuatrimestre, el orden es sugerido a partir de las correlativas. Las materias electivas u orientaciones del ciclo superior no se detallan una por una.",
+"materias": [
+{
+"codigo": "1",
+"nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "2",
+"nombre": "Introducción al Pensamiento Científico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "3",
+"nombre": "Análisis Matemático A",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 144,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "4",
+"nombre": "Álgebra",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 144,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "5",
+"nombre": "Química",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "6",
+"nombre": "Física",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "7",
+"nombre": "Análisis I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "8",
+"nombre": "Álgebra I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "9",
+"nombre": "Algoritmos y Estructuras de Datos I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 240,
+"creditos": null,
+"correlativas": [
+"8"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10",
+"nombre": "Electiva de Introducción a las Ciencias Naturales",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 176,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "optativa"
+},
+{
+"codigo": "11",
+"nombre": "Análisis II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"7"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "12",
+"nombre": "Algoritmos y Estructuras de Datos II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 240,
+"creditos": null,
+"correlativas": [
+"9"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "13",
+"nombre": "Laboratorio de Datos",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"9"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "14",
+"nombre": "Análisis Avanzado",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"11",
+"8"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "15",
+"nombre": "Álgebra Lineal Computacional",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"8"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "16",
+"nombre": "Probabilidad",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"14"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "17",
+"nombre": "Algoritmos y Estructura de Datos III",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 240,
+"creditos": null,
+"correlativas": [
+"12"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "18",
+"nombre": "Intr. a la Estadística y Ciencia de Datos",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"12",
+"16",
+"15"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "19",
+"nombre": "Intr. a la Investigación Operativa y Optimización",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"17",
+"11",
+"15"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "20",
+"nombre": "Intr. al Modelado Continuo.",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"14",
+"15",
+"12"
+],
+"tipo": "obligatoria"
+}
+]
+},
+"UBA|Licenciatura en Ciencias de la Computación": {
+"universidad": "UBA",
+"carrera": "Licenciatura en Ciencias de la Computación",
+"id": "UBA_lic_computacion",
+"unidad_academica": "Facultad de Ciencias Exactas y Naturales (FCEN)",
+"plan": "Plan 1993 y sus modificatorias (Código UBA)",
+"duracion_cuatrimestres": 9,
+"modalidad": "presencial",
+"fuente": "https://codigo.rec.uba.ar/libro_v__exactas/libro-v-facultad-de-cs-exactas-y-naturales/titulo-12-licenciatura-en-ciencias-de-la-computacion/capitulo-a-plan-1993-y-sus-modificatorias/",
+"notas": "Materias, cargas horarias y correlativas tomadas del Código de la UBA. Cuando el plan no fija el cuatrimestre, el orden es sugerido a partir de las correlativas. Las materias electivas u orientaciones del ciclo superior no se detallan una por una.",
+"materias": [
+{
+"codigo": "1",
+"nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "2",
+"nombre": "Introducción al Pensamiento Científico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "3",
+"nombre": "Análisis Matemático A",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 144,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "4",
+"nombre": "Álgebra",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 144,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "5",
+"nombre": "Asignatura electiva (*)",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "6",
+"nombre": "Asignatura electiva (*)",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "7",
+"nombre": "Introducción a la Programación",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "8",
+"nombre": "Álgebra I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "9",
+"nombre": "Algoritmos y Estructuras de Datos",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 240,
+"creditos": null,
+"correlativas": [
+"7",
+"8"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10",
+"nombre": "Análisis I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "11",
+"nombre": "Técnicas de Diseño de Algoritmos",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"9"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "12",
+"nombre": "Paradigmas de Programación",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"9"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "13",
+"nombre": "Sistemas Digitales",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"7"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "14",
+"nombre": "Ingeniería de Software",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"12"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "15",
+"nombre": "Lenguajes Formales, Autómatas y Computabilidad",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"9"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "16",
+"nombre": "Arquitectura y Organización de Computadores",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"13"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "17",
+"nombre": "Algebra Lineal Computacional",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"8",
+"7"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "18",
+"nombre": "Complejidad Computacional",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"11"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "19",
+"nombre": "Sistemas Operativos",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"16"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "20",
+"nombre": "Estadística Computacional",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"17",
+"10"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "21",
+"nombre": "Redes de Comunicaciones y Cómputo Distribuido",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"19",
+"11",
+"20"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "22",
+"nombre": "Programación Concurrente y Paralela",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"19",
+"12"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "23",
+"nombre": "Almacenamiento y Recuperación de la Información",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"14"
+],
+"tipo": "obligatoria"
+}
+]
+},
+"UBA|Licenciatura en Ciencias Físicas": {
+"universidad": "UBA",
+"carrera": "Licenciatura en Ciencias Físicas",
+"id": "UBA_lic_fisica",
+"unidad_academica": "Facultad de Ciencias Exactas y Naturales (FCEN)",
+"plan": "Plan 1987 y sus modificatorias (Código UBA)",
+"duracion_cuatrimestres": 6,
+"modalidad": "presencial",
+"fuente": "https://codigo.rec.uba.ar/libro_v__exactas/libro-v-facultad-de-cs-exactas-y-naturales/titulo-14-licenciatura-en-ciencias-fisicas/capitulo-a-plan-1987-y-sus-modificatorias/",
+"notas": "Materias, cargas horarias y correlativas tomadas del Código de la UBA. Cuando el plan no fija el cuatrimestre, el orden es sugerido a partir de las correlativas. Las materias electivas u orientaciones del ciclo superior no se detallan una por una.",
+"materias": [
+{
+"codigo": "1",
+"nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "2",
+"nombre": "Introducción al Pensamiento Científico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "3",
+"nombre": "Análisis Matemático A",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 144,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "4",
+"nombre": "Álgebra",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 144,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "5",
+"nombre": "Química",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "6",
+"nombre": "Física",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "7",
+"nombre": "Física 1",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "8",
+"nombre": "Análisis 1",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "9",
+"nombre": "Laboratorio 1",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10",
+"nombre": "Matemática Aplicada 1",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"8"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "11",
+"nombre": "Física 2",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"7"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "12",
+"nombre": "Análisis 2",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"8"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "13",
+"nombre": "Laboratorio 2",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"7",
+"9"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "14",
+"nombre": "Física 3",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"9",
+"12",
+"7"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "15",
+"nombre": "Laboratorio 3",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"13",
+"11",
+"14"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "16",
+"nombre": "Física 4",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"14",
+"7",
+"11"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "17",
+"nombre": "Análisis 3",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"8",
+"12"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "18",
+"nombre": "Mecánica Clásica",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"14",
+"12"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "19",
+"nombre": "Matemática Aplicada 2",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"10",
+"8"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "20",
+"nombre": "Electrodinámica",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"10",
+"8"
+],
+"tipo": "obligatoria"
+}
+]
+},
+"UBA|Licenciatura en Ciencias Químicas": {
+"universidad": "UBA",
+"carrera": "Licenciatura en Ciencias Químicas",
+"id": "UBA_lic_quimica",
+"unidad_academica": "Facultad de Ciencias Exactas y Naturales (FCEN)",
+"plan": "Plan 1987 y sus modificatorias (Código UBA)",
+"duracion_cuatrimestres": 10,
+"modalidad": "presencial",
+"fuente": "https://codigo.rec.uba.ar/libro_v__exactas/libro-v-facultad-de-cs-exactas-y-naturales/titulo-13-licenciatura-en-ciencias-quimicas/capitulo-a-plan-1987-y-sus-modificatorias/",
+"notas": "Materias, cargas horarias y correlativas tomadas del Código de la UBA. Cuando el plan no fija el cuatrimestre, el orden es sugerido a partir de las correlativas. Las materias electivas u orientaciones del ciclo superior no se detallan una por una.",
+"materias": [
+{
+"codigo": "1",
+"nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "2",
+"nombre": "Introducción al Pensamiento Científico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "3",
+"nombre": "Química",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "4",
+"nombre": "Física",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "5",
+"nombre": "Análisis Matemático A",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 144,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "6",
+"nombre": "Álgebra",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 144,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "7",
+"nombre": "Química General",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 176,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "8",
+"nombre": "Análisis Matemático 1",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "9",
+"nombre": "Química Inorgánica 1",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"7"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10",
+"nombre": "Análisis Matemático 2",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"8"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "11",
+"nombre": "Física 1",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 130,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "12",
+"nombre": "Química Orgánica 1",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "13",
+"nombre": "Laboratorio 1 de Química Orgánica",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "14",
+"nombre": "Estadística 1",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 39,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "15",
+"nombre": "Física 2",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"11"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "16",
+"nombre": "Laboratorio de Física",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "17",
+"nombre": "Química Inorgánica 2",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"9",
+"12"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "18",
+"nombre": "Química Orgánica 2",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"12"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "19",
+"nombre": "Laboratorio 2 de Química Orgánica",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 78,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "20",
+"nombre": "Estadística 2",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 39,
+"creditos": null,
+"correlativas": [
+"14"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "21",
+"nombre": "Química Analítica 1",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"9",
+"20"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "22",
+"nombre": "Introducción a Química Biológica y Microbiología",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 192,
+"creditos": null,
+"correlativas": [
+"12"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "23",
+"nombre": "Química Analítica 2",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"21",
+"17"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "24",
+"nombre": "Química Física 1",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"15",
+"16",
+"21",
+"10"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "25",
+"nombre": "Métodos Espectroscópicos en Química Orgánica",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"19"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "26",
+"nombre": "Química Biológica del Metabolismo",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 144,
+"creditos": null,
+"correlativas": [
+"18",
+"22"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "27",
+"nombre": "Química Física 2",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"24"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "28",
+"nombre": "Química de Materiales",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"25",
+"23",
+"24"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "29",
+"nombre": "Química Orgánica Analítica",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 112,
+"creditos": null,
+"correlativas": [
+"25"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "30",
+"nombre": "Química Física 3",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"24"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "31",
+"nombre": "Laboratorio 1 de Química Física",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"30"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "32",
+"nombre": "Laboratorio 2 de Química Física",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"27"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "33",
+"nombre": "Química Industrial",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 144,
+"creditos": null,
+"correlativas": [
+"19",
+"21",
+"10",
+"11"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "34",
+"nombre": "Nociones de Toxicología y Química Legal",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"26",
+"23"
+],
+"tipo": "obligatoria"
+}
+]
+},
+"UBA|Profesorado Universitario en Biología": {
+"universidad": "UBA",
+"carrera": "Profesorado Universitario en Biología",
+"id": "UBA_prof_biologia",
+"unidad_academica": "Facultad de Ciencias Exactas y Naturales (FCEN)",
+"plan": "Plan 1996 y su modificatoria (Código UBA)",
+"duracion_cuatrimestres": 8,
+"modalidad": "presencial",
+"fuente": "https://codigo.rec.uba.ar/libro_v__exactas/libro-v-facultad-de-cs-exactas-y-naturales/titulo-10-profesorado-de-ensenanza-media-y-superior-en-la-especialidad-biologia/capitulo-a-plan-1996-y-su-modificatoria/",
+"notas": "Materias, cargas horarias y correlativas tomadas del Código de la UBA. Cuando el plan no fija el cuatrimestre, el orden es sugerido a partir de las correlativas. Las materias electivas u orientaciones del ciclo superior no se detallan una por una.",
+"materias": [
+{
+"codigo": "1",
+"nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "2",
+"nombre": "Introducción al Pensamiento Científico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "3",
+"nombre": "Química",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "4",
+"nombre": "Biología",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "5",
+"nombre": "Física",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "6",
+"nombre": "Matemática",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 144,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "7",
+"nombre": "Sistema Educativo, Sociedad y Política",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "8",
+"nombre": "Psicología y Aprendizaje",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "9",
+"nombre": "Didáctica General",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"7",
+"8"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10",
+"nombre": "Prácticas Sociales Educativas",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "11",
+"nombre": "Epistemología e Historia de la Ciencia",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "12",
+"nombre": "Estadística para las Ciencias Naturales",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "13",
+"nombre": "Integración Disciplinar para la Enseñanza de las Ciencias",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"9"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "14",
+"nombre": "Ambiente y Salud",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "15",
+"nombre": "Introducción a la Biología Molecular y Celular",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 192,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "16",
+"nombre": "Ecología y Evolución",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 60,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "17",
+"nombre": "Tópicos contemporáneos de la Biología",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "18",
+"nombre": "Genética",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"12",
+"15"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "19",
+"nombre": "Fisiología y Bioquímica Humana",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "20",
+"nombre": "Didáctica de la Biología",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "21",
+"nombre": "Prácticas de Enseñanza de la Biología en el Nivel Secundario",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "22",
+"nombre": "Química Biológica",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 176,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "23",
+"nombre": "Introducción a la Botánica",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 192,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "24",
+"nombre": "Introducción a la Zoología",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 192,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "25",
+"nombre": "Astronomía y Ciencias de la Tierra",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "26",
+"nombre": "Tópicos de Física para la Enseñanza de la Biología",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "27",
+"nombre": "Didáctica Avanzada de la Biología",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "28",
+"nombre": "Prácticas de Enseñanza en el Nivel Superior",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+}
+]
+},
+"UBA|Profesorado Universitario en Computación": {
+"universidad": "UBA",
+"carrera": "Profesorado Universitario en Computación",
+"id": "UBA_prof_computacion",
+"unidad_academica": "Facultad de Ciencias Exactas y Naturales (FCEN)",
+"plan": "Plan 1993 y sus modificatorias (Código UBA)",
+"duracion_cuatrimestres": 8,
+"modalidad": "presencial",
+"fuente": "https://codigo.rec.uba.ar/libro_v__exactas/libro-v-facultad-de-cs-exactas-y-naturales/titulo-5-profesorado-de-ensenanza-media-y-superior-en-ciencias-de-la-computacion/capitulo-a-plan-1993-y-sus-modificatorias/",
+"notas": "Materias, cargas horarias y correlativas tomadas del Código de la UBA. Cuando el plan no fija el cuatrimestre, el orden es sugerido a partir de las correlativas. Las materias electivas u orientaciones del ciclo superior no se detallan una por una.",
+"materias": [
+{
+"codigo": "1",
+"nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "2",
+"nombre": "Introducción al Pensamiento Científico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "3",
+"nombre": "Álgebra",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 144,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "4",
+"nombre": "Análisis Matemático A",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 144,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "5",
+"nombre": "Pensamiento Computacional",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "6",
+"nombre": "Asignatura Electiva del CBC (*)",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "7",
+"nombre": "Sistema Educativo, Sociedad y Política",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "8",
+"nombre": "Psicología y Aprendizaje",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "9",
+"nombre": "Didáctica General",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"7",
+"8"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10",
+"nombre": "Prácticas Sociales Educativas",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "11",
+"nombre": "Epistemología e Historia de la Ciencia",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "12",
+"nombre": "Integración Disciplinar para la Enseñanza de las Ciencias",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "13",
+"nombre": "Análisis I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "14",
+"nombre": "Álgebra I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "15",
+"nombre": "Elementos de Álgebra Lineal",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "16",
+"nombre": "Introducción a la Programación",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "17",
+"nombre": "Algoritmos y Estructuras de Datos",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 240,
+"creditos": null,
+"correlativas": [
+"14",
+"16"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "18",
+"nombre": "Paradigmas de Programación",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 160,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "19",
+"nombre": "Lenguajes Formales, Autómatas y Computabilidad",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "20",
+"nombre": "Didáctica de la Computación",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "21",
+"nombre": "Prácticas de Enseñanza de la Computación en el Nivel Secundario",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "22",
+"nombre": "Técnicas de Diseño de Algoritmos",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 160,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "23",
+"nombre": "Sistemas Digitales",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "24",
+"nombre": "Arquitectura y Organización de Computadores",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 160,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "25",
+"nombre": "Estadística Computacional",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"13",
+"15"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "26",
+"nombre": "Didáctica Avanzada de la Computación",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "27",
+"nombre": "Prácticas de Enseñanza en el Nivel Superior",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+}
+]
+},
+"UBA|Profesorado Universitario en Física": {
+"universidad": "UBA",
+"carrera": "Profesorado Universitario en Física",
+"id": "UBA_prof_fisica",
+"unidad_academica": "Facultad de Ciencias Exactas y Naturales (FCEN)",
+"plan": "Plan 1993 y sus modificatorias (Código UBA)",
+"duracion_cuatrimestres": 8,
+"modalidad": "presencial",
+"fuente": "https://codigo.rec.uba.ar/libro_v__exactas/libro-v-facultad-de-cs-exactas-y-naturales/titulo-7-profesorado-de-ensenanza-media-y-superior-en-fisica/capitulo-a-plan-1993-y-sus-modificatorias/",
+"notas": "Materias, cargas horarias y correlativas tomadas del Código de la UBA. Cuando el plan no fija el cuatrimestre, el orden es sugerido a partir de las correlativas. Las materias electivas u orientaciones del ciclo superior no se detallan una por una.",
+"materias": [
+{
+"codigo": "1",
+"nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "2",
+"nombre": "Introducción al Pensamiento Científico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "3",
+"nombre": "Álgebra",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 144,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "4",
+"nombre": "Análisis Matemático A",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 144,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "5",
+"nombre": "Física",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "6",
+"nombre": "Pensamiento Computacional",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "7",
+"nombre": "Sistema Educativo, Sociedad y Política",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "8",
+"nombre": "Psicología y Aprendizaje",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "9",
+"nombre": "Didáctica General",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"7",
+"8"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10",
+"nombre": "Prácticas Sociales Educativas",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "11",
+"nombre": "Epistemología e Historia de la Ciencia",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "12",
+"nombre": "Integración Disciplinar para la Enseñanza de las Ciencias",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "13",
+"nombre": "Análisis I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "14",
+"nombre": "Análisis II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 160,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "15",
+"nombre": "Estadística para las Ciencias Naturales",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "16",
+"nombre": "Elementos de Álgebra Lineal",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "17",
+"nombre": "Física 1",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "18",
+"nombre": "Física 2",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "19",
+"nombre": "Laboratorio de Física",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"17",
+"18"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "20",
+"nombre": "Fluidos y Termodinámica",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"14",
+"16",
+"18"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "21",
+"nombre": "Física Cuántica",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"14",
+"16",
+"18"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "22",
+"nombre": "Física Contemporánea",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"20",
+"21"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "23",
+"nombre": "Didáctica de la Física",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "24",
+"nombre": "Prácticas de Enseñanza de la Física en el Nivel Secundario",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "25",
+"nombre": "Laboratorio de Física Avanzada",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "26",
+"nombre": "Física de la Sociedad Actual",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "27",
+"nombre": "Didáctica Avanzada de la Física",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "28",
+"nombre": "Prácticas de Enseñanza en el Nivel Superior",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+}
+]
+},
+"UBA|Profesorado Universitario en Matemática": {
+"universidad": "UBA",
+"carrera": "Profesorado Universitario en Matemática",
+"id": "UBA_prof_matematica",
+"unidad_academica": "Facultad de Ciencias Exactas y Naturales (FCEN)",
+"plan": "Plan 1993 y sus modificatorias (Código UBA)",
+"duracion_cuatrimestres": 7,
+"modalidad": "presencial",
+"fuente": "https://codigo.rec.uba.ar/libro_v__exactas/libro-v-facultad-de-cs-exactas-y-naturales/titulo-4-profesorado-de-ensenanza-media-y-superior-en-matematica/capitulo-a-plan-1993-y-sus-modificatorias/",
+"notas": "Materias, cargas horarias y correlativas tomadas del Código de la UBA. Cuando el plan no fija el cuatrimestre, el orden es sugerido a partir de las correlativas. Las materias electivas u orientaciones del ciclo superior no se detallan una por una.",
+"materias": [
+{
+"codigo": "1",
+"nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "2",
+"nombre": "Introducción al Pensamiento Científico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "3",
+"nombre": "Álgebra",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 144,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "4",
+"nombre": "Análisis Matemático A",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 144,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "5",
+"nombre": "Asignatura Electiva del CBC (*)",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "6",
+"nombre": "Asignatura Electiva del CBC (*)",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "7",
+"nombre": "Sistema Educativo, Sociedad y Política",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "8",
+"nombre": "Psicología y Aprendizaje",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "9",
+"nombre": "Didáctica General",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"7",
+"8"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10",
+"nombre": "Prácticas Sociales Educativas",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "11",
+"nombre": "Epistemología e Historia de la Ciencia",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "12",
+"nombre": "Probabilidad y Estadística",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "13",
+"nombre": "Integración Disciplinar para la Enseñanza de las Ciencias",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"9"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "14",
+"nombre": "Análisis I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "15",
+"nombre": "Álgebra I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "16",
+"nombre": "Análisis II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 160,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "17",
+"nombre": "Elementos de Cálculo Avanzado",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "18",
+"nombre": "Geometría",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "19",
+"nombre": "Didáctica de la matemática",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "20",
+"nombre": "Prácticas de Enseñanza de la Matemática en el Nivel Secundario",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "21",
+"nombre": "Álgebra Lineal",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 160,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "22",
+"nombre": "Análisis III",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"16",
+"17",
+"21"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "23",
+"nombre": "Introducción a la Programación",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "24",
+"nombre": "Asignatura Electiva de Física*",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 160,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "25",
+"nombre": "Didáctica Avanzada de la Matemática",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "26",
+"nombre": "Prácticas de Enseñanza en el Nivel Superior",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+}
+]
+},
+"UBA|Profesorado Universitario en Química": {
+"universidad": "UBA",
+"carrera": "Profesorado Universitario en Química",
+"id": "UBA_prof_quimica",
+"unidad_academica": "Facultad de Ciencias Exactas y Naturales (FCEN)",
+"plan": "Plan 1993 y sus modificatorias (Código UBA)",
+"duracion_cuatrimestres": 8,
+"modalidad": "presencial",
+"fuente": "https://codigo.rec.uba.ar/libro_v__exactas/libro-v-facultad-de-cs-exactas-y-naturales/titulo-6-profesorado-de-ensenanza-media-y-superior-en-quimica/capitulo-a-plan-1993-y-sus-modificatorias/",
+"notas": "Materias, cargas horarias y correlativas tomadas del Código de la UBA. Cuando el plan no fija el cuatrimestre, el orden es sugerido a partir de las correlativas. Las materias electivas u orientaciones del ciclo superior no se detallan una por una.",
+"materias": [
+{
+"codigo": "1",
+"nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "2",
+"nombre": "Introducción al Pensamiento Científico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "3",
+"nombre": "Álgebra",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 144,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "4",
+"nombre": "Análisis Matemático A",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 144,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "5",
+"nombre": "Química",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "6",
+"nombre": "Física",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "7",
+"nombre": "Sistema Educativo, Sociedad y Política",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "8",
+"nombre": "Psicología y Aprendizaje",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "9",
+"nombre": "Didáctica General",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"7",
+"8"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10",
+"nombre": "Prácticas Sociales Educativas",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "11",
+"nombre": "Epistemología e Historia de la Ciencia",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "12",
+"nombre": "Estadística para las Ciencias Naturales",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "13",
+"nombre": "Integración Disciplinar para la Enseñanza de las Ciencias",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"9"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "14",
+"nombre": "Ambiente y Salud",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "15",
+"nombre": "Química General",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 176,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "16",
+"nombre": "Química Inorgánica 1",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "17",
+"nombre": "Química Orgánica 1",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "18",
+"nombre": "Laboratorio 1 de Química Orgánica",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "19",
+"nombre": "Química Analítica",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"12",
+"15"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "20",
+"nombre": "Fundamentos Químicos de los Procesos Vitales",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "21",
+"nombre": "Tópicos Contemporáneos de la Química",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 40,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "22",
+"nombre": "Didáctica de la Química",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "23",
+"nombre": "Prácticas de Enseñanza de la Química en el Nivel Secundario",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "24",
+"nombre": "Introducción a Química Biológica y Microbiología",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 192,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "25",
+"nombre": "Electromagnetismo y Óptica",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 160,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "26",
+"nombre": "Astronomía y Ciencias de la Tierra",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "27",
+"nombre": "Didáctica Avanzada de la Química",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "28",
+"nombre": "Prácticas de Enseñanza en el Nivel Superior",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+}
+]
+},
+"UBA|Tecnicatura Universitaria en Gestión y Análisis de Datos en Organizaciones": {
+"universidad": "UBA",
+"carrera": "Tecnicatura Universitaria en Gestión y Análisis de Datos en Organizaciones",
+"id": "UBA_tec_gestion_datos",
+"unidad_academica": "Facultad de Ciencias Económicas (FCE)",
+"plan": "Plan 2024 (Código UBA)",
+"duracion_cuatrimestres": 5,
+"modalidad": "presencial",
+"fuente": "https://codigo.rec.uba.ar/libro_iv__economicas/libro-iv-facultad-de-cs-economicas/titulo-15-tecnicatura-universitaria-en-gestion-y-analisis-de-datos-en-organizaciones/capitulo-a-plan-2024/",
+"notas": "Materias, cargas horarias y correlativas tomadas del Código de la UBA. Cuando el plan no fija el cuatrimestre, el orden es sugerido a partir de las correlativas. Las materias electivas u orientaciones del ciclo superior no se detallan una por una.",
+"materias": [
+{
+"codigo": "1",
+"nombre": "Análisis Matemático",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "2",
+"nombre": "Álgebra",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "3",
+"nombre": "Trabajo y Sociedad",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "4",
+"nombre": "Estadística",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5",
+"nombre": "Fundamentos de sistemas de información digitales",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "6",
+"nombre": "Laboratorio de métodos cuantitativos aplicados a la gestión",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "7",
+"nombre": "Métodos Predictivos para la Gestión",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "8",
+"nombre": "Diseño y gestión de bases de datos",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "9",
+"nombre": "Taller de Programación para el análisis de datos",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10",
+"nombre": "Soluciones de inteligencia de negocios y analítica de datos",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "11",
+"nombre": "Técnicas de gestión y análisis de datos no estructurados",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "12",
+"nombre": "Técnicas de Inteligencia Artificial en organizaciones",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "13",
+"nombre": "Prácticas Profesionalizantes",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+}
+]
+},
+"UBA|Actuario": {
+"universidad": "UBA",
+"carrera": "Actuario",
+"id": "UBA_actuario",
+"unidad_academica": "Facultad de Ciencias Económicas (FCE)",
+"plan": "Plan 2024 (Código UBA)",
+"duracion_cuatrimestres": 10,
+"modalidad": "presencial",
+"fuente": "https://codigo.rec.uba.ar/libro_iv__economicas/libro-iv-facultad-de-cs-economicas/titulo-6-actuario-en-administracion-y-economia/capitulo-a-plan-2024/",
+"notas": "El Ciclo General (primer año) reemplaza al CBC. Materias, cargas horarias y requisitos del Código de la UBA (Libro IV). El orden por cuatrimestre es sugerido a partir de los requisitos.",
+"materias": [
+{
+"codigo": "AM",
+"nombre": "Análisis Matemático",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 108,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "E",
+"nombre": "Economía",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 72,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "HESG",
+"nombre": "Historia Económica y Social General",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 72,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "Á",
+"nombre": "Álgebra",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 72,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "AC",
+"nombre": "Análisis Contable",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 72,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "IGEP",
+"nombre": "Instituciones de Gobierno y Economía Política",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 72,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "M",
+"nombre": "Macroeconomía I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 108,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AC",
+"IGEP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AE",
+"nombre": "Análisis Estadístico",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 108,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AC",
+"IGEP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MA",
+"nombre": "Matemática Aplicada I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 108,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AC",
+"IGEP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DE",
+"nombre": "Derecho Empresarial",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AC",
+"IGEP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SA",
+"nombre": "Sistemas Administrativos",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AC",
+"IGEP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MPE",
+"nombre": "Microeconomía para Economistas",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 108,
+"creditos": null,
+"correlativas": [
+"MA"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MFA",
+"nombre": "Matemática Financiera y Actuarial",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 108,
+"creditos": null,
+"correlativas": [
+"MA",
+"AE"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MA2",
+"nombre": "Matemática Aplicada II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 108,
+"creditos": null,
+"correlativas": [
+"MA"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AE2",
+"nombre": "Análisis Estadístico II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 108,
+"creditos": null,
+"correlativas": [
+"MA",
+"AE"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AF",
+"nombre": "Administración Financiera",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 108,
+"creditos": null,
+"correlativas": [
+"MFA"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CCA",
+"nombre": "Computación Científica Actuarial",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"MA",
+"AE"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DFSSS",
+"nombre": "Derecho Financiero, Seguros y Seguridad Social",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"DE"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DB",
+"nombre": "Dinero y Bancos",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"AF",
+"AE2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EA",
+"nombre": "Estadística Actuarial",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"AE2",
+"MA2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AN",
+"nombre": "Análisis Numérico",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"MA2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "BA",
+"nombre": "Biometría Actuarial",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 108,
+"creditos": null,
+"correlativas": [
+"MFA",
+"EA",
+"AN"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TALSP",
+"nombre": "Teoría Actuarial de los Seguros Personales",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"BA"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TALSP2",
+"nombre": "Teoría Actuarial de los Seguros Patrimoniales",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"MFA",
+"EA",
+"AN"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TALFPJ",
+"nombre": "Teoría Actuarial de los Fondos y Planes de Jubilaciones, Pensiones y Salud",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 108,
+"creditos": null,
+"correlativas": [
+"TALSP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TDEA",
+"nombre": "Teoría del Equilibrio Actuarial",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"TALSP2",
+"TALSP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "BALIF",
+"nombre": "Bases Actuariales de las Inversiones y Financiaciones",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"MFA",
+"EA"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MPA",
+"nombre": "Modelos y Proyecciones Actuariales",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"BALIF",
+"CCA",
+"TDEA"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PPDA",
+"nombre": "Práctica Profesional del Actuario",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"TALFPJ",
+"TALSP2",
+"TALSP"
+],
+"tipo": "pps"
+},
+{
+"codigo": "E2",
+"nombre": "Electiva (*)",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AC",
+"IGEP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E3",
+"nombre": "Electiva (*)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AC",
+"IGEP"
+],
+"tipo": "obligatoria"
+}
+]
+},
+"UBA|Licenciatura en Administración": {
+"universidad": "UBA",
+"carrera": "Licenciatura en Administración",
+"id": "UBA_lic_administracion",
+"unidad_academica": "Facultad de Ciencias Económicas (FCE)",
+"plan": "Plan 2024 (Código UBA)",
+"duracion_cuatrimestres": 8,
+"modalidad": "presencial",
+"fuente": "https://codigo.rec.uba.ar/libro_iv__economicas/libro-iv-facultad-de-cs-economicas/titulo-4-licenciatura-en-administracion/capitulo-a-plan-2024/",
+"notas": "El Ciclo General (primer año) reemplaza al CBC. Materias, cargas horarias y requisitos del Código de la UBA (Libro IV). El orden por cuatrimestre es sugerido a partir de los requisitos.",
+"materias": [
+{
+"codigo": "AM",
+"nombre": "Análisis Matemático",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 108,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "E",
+"nombre": "Economía",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 72,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "HESG",
+"nombre": "Historia Económica y Social General",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 72,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "Á",
+"nombre": "Álgebra",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 72,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "AG",
+"nombre": "Administración General",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 72,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "SLO",
+"nombre": "Sociología de las Organizaciones",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 72,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "TC",
+"nombre": "Teoría Contable",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 108,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AG",
+"SLO"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E2",
+"nombre": "Estadística I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 108,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AG",
+"SLO"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "M",
+"nombre": "Microeconomía I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AG",
+"SLO"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DE",
+"nombre": "Derecho Empresarial",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AG",
+"SLO"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SA",
+"nombre": "Sistemas Administrativos",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AG",
+"SLO"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GTD",
+"nombre": "Gestión de Tecnologías Digitales",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AG",
+"SLO"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CF",
+"nombre": "Cálculo Financiero",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AG",
+"SLO"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GC",
+"nombre": "Gestión de Costos",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"TC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MPE",
+"nombre": "Macroeconomía y Política Económica",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 108,
+"creditos": null,
+"correlativas": [
+"M"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AF",
+"nombre": "Administración Financiera",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 108,
+"creditos": null,
+"correlativas": [
+"CF"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MPPG",
+"nombre": "Métodos Predictivos para la Gestión",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"E2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AO",
+"nombre": "Administración de Operaciones",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 108,
+"creditos": null,
+"correlativas": [
+"SA"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GDT",
+"nombre": "Gestión del Talento",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 108,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AG",
+"SLO"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AT",
+"nombre": "Administración Tributaria",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"MPE"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "M2",
+"nombre": "Marketing",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 108,
+"creditos": null,
+"correlativas": [
+"AO"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CD",
+"nombre": "Ciencias de la Decisión",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 108,
+"creditos": null,
+"correlativas": [
+"MPPG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PE",
+"nombre": "Planeamiento Estratégico",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 108,
+"creditos": null,
+"correlativas": [
+"AF"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "D",
+"nombre": "Dirección",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 108,
+"creditos": null,
+"correlativas": [
+"CD",
+"GDT"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ELEC24",
+"nombre": "Electiva (*)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AG",
+"SLO"
+],
+"tipo": "optativa"
+},
+{
+"codigo": "ELEC25",
+"nombre": "Electiva (*)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AG",
+"SLO"
+],
+"tipo": "optativa"
+},
+{
+"codigo": "ELEC26",
+"nombre": "Electiva (*)",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AG",
+"SLO"
+],
+"tipo": "optativa"
+},
+{
+"codigo": "PP",
+"nombre": "Práctica Profesional",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 260,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AG",
+"SLO"
+],
+"tipo": "pps",
+"requisito": "23 asignaturas regularizadas"
+}
+]
+},
+"UBA|Licenciatura en Economía": {
+"universidad": "UBA",
+"carrera": "Licenciatura en Economía",
+"id": "UBA_lic_economia",
+"unidad_academica": "Facultad de Ciencias Económicas (FCE)",
+"plan": "Plan 2024 (Código UBA)",
+"duracion_cuatrimestres": 7,
+"modalidad": "presencial",
+"fuente": "https://codigo.rec.uba.ar/libro_iv__economicas/libro-iv-facultad-de-cs-economicas/titulo-2-licenciatura-en-economia/capitulo-a-plan-2024/",
+"notas": "El Ciclo General (primer año) reemplaza al CBC. El Código de la UBA (Libro IV) solo publica la lista de asignaturas del nuevo plan (tabla de equivalencias), sin cargas horarias ni correlativas; el orden es el de esa lista, repartido en cuatrimestres como sugerencia, y conviene verificarlo con la facultad.",
+"materias": [
+{
+"codigo": "AM",
+"nombre": "Análisis Matemático",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "E",
+"nombre": "Economía",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "HESG",
+"nombre": "Historia Económica y Social General",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "Á",
+"nombre": "Álgebra",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "AC",
+"nombre": "Análisis Contable",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "IGEP",
+"nombre": "Instituciones de Gobierno y Economía Política",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "AE",
+"nombre": "Análisis Estadístico",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AC",
+"IGEP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HELPEA",
+"nombre": "Historia de la Economía y las Políticas Económicas en Argentina",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AC",
+"IGEP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "M",
+"nombre": "Macroeconomía I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AC",
+"IGEP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MA",
+"nombre": "Matemática Aplicada I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AC",
+"IGEP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "M2",
+"nombre": "Macroeconomía II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AC",
+"IGEP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E2",
+"nombre": "Econometría II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AC",
+"IGEP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "M3",
+"nombre": "Microeconomía II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AC",
+"IGEP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MA2",
+"nombre": "Matemática Aplicada II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AC",
+"IGEP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MPE",
+"nombre": "Microeconomía para Economistas",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AC",
+"IGEP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E3",
+"nombre": "Econometría I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AC",
+"IGEP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DB",
+"nombre": "Dinero y Bancos",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AC",
+"IGEP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EHDPE",
+"nombre": "Epistemología e Historia del Pensamiento Económico",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AC",
+"IGEP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CE",
+"nombre": "Crecimiento Económico",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AC",
+"IGEP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OI",
+"nombre": "Organización Industrial",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AC",
+"IGEP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FP",
+"nombre": "Finanzas Públicas",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AC",
+"IGEP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EPESA",
+"nombre": "Estructura y políticas económicas y sociales en Argentina",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AC",
+"IGEP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EI",
+"nombre": "Economía Internacional",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AC",
+"IGEP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DE",
+"nombre": "Desarrollo Económico",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AC",
+"IGEP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EF",
+"nombre": "Economía Financiera",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AC",
+"IGEP"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SI",
+"nombre": "Seminario de Integración",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"AC",
+"IGEP"
+],
+"tipo": "obligatoria"
+}
+]
+},
+"UBA|Licenciatura en Sistemas de Información de las Organizaciones": {
+"universidad": "UBA",
+"carrera": "Licenciatura en Sistemas de Información de las Organizaciones",
+"id": "UBA_lic_sistemas_organizaciones",
+"unidad_academica": "Facultad de Ciencias Económicas (FCE)",
+"plan": "Plan 2024 (Código UBA)",
+"duracion_cuatrimestres": 8,
+"modalidad": "presencial",
+"fuente": "https://codigo.rec.uba.ar/libro_iv__economicas/libro-iv-facultad-de-cs-economicas/titulo-5-licenciatura-en-sistemas-de-la-informacion-de-las-organizaciones/capitulo-a-plan-2024/",
+"notas": "El Ciclo General (primer año) reemplaza al CBC. El Código de la UBA (Libro IV) solo publica la lista de asignaturas del nuevo plan (tabla de equivalencias), sin cargas horarias ni correlativas; el orden es el de esa lista, repartido en cuatrimestres como sugerencia, y conviene verificarlo con la facultad.",
+"materias": [
+{
+"codigo": "AM",
+"nombre": "Análisis Matemático",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "E",
+"nombre": "Economía",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "HESG",
+"nombre": "Historia Económica y Social General",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "Á",
+"nombre": "Álgebra",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "SLO",
+"nombre": "Sociología de las Organizaciones",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "AG",
+"nombre": "Administración General",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "TC",
+"nombre": "Teoría Contable",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"SLO",
+"AG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "E2",
+"nombre": "Estadística I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"SLO",
+"AG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HESA",
+"nombre": "Historia Económica y Social Argentina",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"SLO",
+"AG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "M",
+"nombre": "Microeconomía I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"SLO",
+"AG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ITILC",
+"nombre": "Introducción a la Tecnología de la Información y las Comunicaciones",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"SLO",
+"AG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SA",
+"nombre": "Sistemas Administrativos",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"SLO",
+"AG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GC",
+"nombre": "Gestión de Costos",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"SLO",
+"AG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MPE",
+"nombre": "Macroeconomía y Política Económica",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"SLO",
+"AG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CF",
+"nombre": "Cálculo Financiero",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"SLO",
+"AG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AF",
+"nombre": "Administración Financiera",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"SLO",
+"AG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LSFD",
+"nombre": "Lógica Simbólica y Fundamentos de la Decisión",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"SLO",
+"AG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TLLA",
+"nombre": "Teoría de los Lenguajes y Algoritmos",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"SLO",
+"AG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TLCSO",
+"nombre": "Tecnología de los Computadores y Sistemas Operativos",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"SLO",
+"AG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CAI",
+"nombre": "Construcción de Aplicaciones Informáticas",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"SLO",
+"AG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IS",
+"nombre": "Ingeniería de Software",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"SLO",
+"AG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TC2",
+"nombre": "Tecnología de Comunicaciones",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"SLO",
+"AG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SD",
+"nombre": "Sistemas de Datos",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"SLO",
+"AG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MLSI",
+"nombre": "Metodología de los Sistemas de Información",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"SLO",
+"AG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SIPA",
+"nombre": "Seguridad Informática y Principios de Auditoria",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"SLO",
+"AG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "RI",
+"nombre": "Redes Informáticas",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"SLO",
+"AG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GRI",
+"nombre": "Gestión de Recursos Informáticos",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"SLO",
+"AG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DI",
+"nombre": "Derecho Informático I",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"SLO",
+"AG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DI2",
+"nombre": "Derecho Informático II",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"SLO",
+"AG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "APDLSI",
+"nombre": "Actuación Profesional del Licenciado en Sistemas de Información de las Organizaciones",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM",
+"E",
+"HESG",
+"Á",
+"SLO",
+"AG"
+],
+"tipo": "obligatoria"
+}
+]
 }
 }
