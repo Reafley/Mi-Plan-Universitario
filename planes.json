@@ -132493,5 +132493,3558 @@
 "tipo": "optativa"
 }
 ]
+},
+"UNC|Ingeniería Zootecnista": {
+"universidad": "UNC",
+"carrera": "Ingeniería Zootecnista",
+"id": "UNC_ing_zootecnista",
+"unidad_academica": "Facultad de Ciencias Agropecuarias",
+"plan": "Plan de Estudios 2018 (Res. Ministerial 3857/17)",
+"modalidad": "presencial",
+"fuente": "https://agro.unc.edu.ar/estudios/carreras-de-grado/",
+"fuente_correlatividades_detalle": "https://agro.unc.edu.ar/wp-content/uploads/2023/09/Correlatividades-Ing-Zoot.pdf",
+"notas": "Plan 2018 vigente para quienes ingresaron hasta 2025; desde 2026 rige un plan nuevo para ingresantes. Correlativas para cursar: regularizadas;acreditadas según el régimen de correlatividades de la FCA. Introducción a las Ciencias Agropecuarias es el curso de ingreso. Idioma e Informática se cursan en 2.º cuatrimestre sin año fijo; Compromiso Social Estudiantil es requisito de egreso. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"duracion_cuatrimestres": 10,
+"materias": [
+{
+"codigo": "DT010",
+"nombre": "Introducción a las Ciencias Agropecuarias",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "0017",
+"nombre": "Matemática I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"DT010"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"DT010"
+]
+},
+{
+"codigo": "0025",
+"nombre": "Física I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"DT010"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"DT010"
+]
+},
+{
+"codigo": "0051",
+"nombre": "Química General e Inorgánica",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"DT010"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"DT010"
+]
+},
+{
+"codigo": "0001",
+"nombre": "Biología Celular",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"DT010"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"DT010"
+]
+},
+{
+"codigo": "0018",
+"nombre": "Matemática II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0017"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "0026",
+"nombre": "Física II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0017",
+"0025"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "0124",
+"nombre": "Química Orgánica",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0051"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "0003",
+"nombre": "Observación y Análisis de los Sistemas Agropecuarios",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"DT010"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "0159",
+"nombre": "Química Biológica",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0124",
+"0051"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"0124"
+],
+"correlativas_aprobada": [
+"0051"
+]
+},
+{
+"codigo": "0213",
+"nombre": "Maquinaria Agrícola",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0018",
+"0026",
+"0003",
+"0017",
+"0025"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"0018",
+"0026",
+"0003"
+],
+"correlativas_aprobada": [
+"0017",
+"0025"
+]
+},
+{
+"codigo": "0132",
+"nombre": "Estadística y Biometría",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0018",
+"0017"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"0018"
+],
+"correlativas_aprobada": [
+"0017"
+]
+},
+{
+"codigo": "0045",
+"nombre": "Botánica Morfológica",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0001"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"0001"
+]
+},
+{
+"codigo": "0046",
+"nombre": "Botánica Taxonómica",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0003",
+"0045"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "0345",
+"nombre": "Microbiología Agrícola",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0159",
+"0124"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"0159"
+],
+"correlativas_aprobada": [
+"0124"
+]
+},
+{
+"codigo": "0256",
+"nombre": "Genética",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0159",
+"0132"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "0108",
+"nombre": "Anatomía y Fisiología Animal",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0159",
+"0124"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"0159"
+],
+"correlativas_aprobada": [
+"0124"
+]
+},
+{
+"codigo": "0009",
+"nombre": "Prácticas Preprofesionales I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0045",
+"0003"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"0045"
+],
+"correlativas_aprobada": [
+"0003"
+]
+},
+{
+"codigo": "0005",
+"nombre": "Agrometeorología",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0045",
+"0026",
+"0132"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"0045"
+],
+"correlativas_aprobada": [
+"0026",
+"0132"
+]
+},
+{
+"codigo": "0264",
+"nombre": "Edafología",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0345",
+"0026",
+"0003"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"0345"
+],
+"correlativas_aprobada": [
+"0026",
+"0003"
+]
+},
+{
+"codigo": "0221",
+"nombre": "Fisiología Vegetal",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0159",
+"0045"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"0159",
+"0045"
+]
+},
+{
+"codigo": "0140",
+"nombre": "Zoología Agrícola",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0046",
+"0003"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"0046"
+],
+"correlativas_aprobada": [
+"0003"
+]
+},
+{
+"codigo": "0353",
+"nombre": "Fitopatología",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0345",
+"0005",
+"0221"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "0515",
+"nombre": "Ecología Agrícola",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0005",
+"0046",
+"0345"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"0005"
+],
+"correlativas_aprobada": [
+"0046",
+"0345"
+]
+},
+{
+"codigo": "0639",
+"nombre": "Mejoramiento Genético Vegetal",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0046",
+"0256"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"0046"
+],
+"correlativas_aprobada": [
+"0256"
+]
+},
+{
+"codigo": "0361",
+"nombre": "Mejoramiento Animal",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0108",
+"0256"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"0108"
+],
+"correlativas_aprobada": [
+"0256"
+]
+},
+{
+"codigo": "0272",
+"nombre": "Nutrición Animal",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0108"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"0108"
+]
+},
+{
+"codigo": "0006",
+"nombre": "Prácticas Preprofesionales II",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0108"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"0108"
+]
+},
+{
+"codigo": "0621",
+"nombre": "Economía General y Agraria",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0132",
+"0006"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"0132",
+"0006"
+]
+},
+{
+"codigo": "0008",
+"nombre": "Manejo de Suelo y Agua",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0515",
+"0213",
+"0005",
+"0264"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"0515"
+],
+"correlativas_aprobada": [
+"0213",
+"0005",
+"0264"
+]
+},
+{
+"codigo": "0736",
+"nombre": "Reproducción Animal",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0361",
+"0006",
+"0108"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"0361",
+"0006"
+],
+"correlativas_aprobada": [
+"0108"
+]
+},
+{
+"codigo": "0737",
+"nombre": "Sanidad Animal",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0361",
+"0006",
+"0108"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"0361",
+"0006"
+],
+"correlativas_aprobada": [
+"0108"
+]
+},
+{
+"codigo": "33MIP",
+"nombre": "Manejo Integrado de Plagas",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0221",
+"0353",
+"0140"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"0221",
+"0353"
+],
+"correlativas_aprobada": [
+"0140"
+]
+},
+{
+"codigo": "0360",
+"nombre": "Mejoramiento Animal II",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0361",
+"0006"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"0361"
+],
+"correlativas_aprobada": [
+"0006"
+]
+},
+{
+"codigo": "35GAP",
+"nombre": "Sistema de Producción Animal I: Producción Apícola",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0736",
+"0737",
+"0361",
+"0272"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"0736",
+"0737"
+],
+"correlativas_aprobada": [
+"0361",
+"0272"
+]
+},
+{
+"codigo": "35GAV",
+"nombre": "Sistema de Producción Animal I: Producción Avícola",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0736",
+"0737",
+"0361",
+"0272"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"0736",
+"0737"
+],
+"correlativas_aprobada": [
+"0361",
+"0272"
+]
+},
+{
+"codigo": "35GNT",
+"nombre": "Sistema de Producción Animal I: Producciones No Tradicionales",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0736",
+"0737",
+"0361",
+"0272"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"0736",
+"0737"
+],
+"correlativas_aprobada": [
+"0361",
+"0272"
+]
+},
+{
+"codigo": "0623",
+"nombre": "Alimentación Animal",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0621",
+"0272"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"0621"
+],
+"correlativas_aprobada": [
+"0272"
+]
+},
+{
+"codigo": "0330",
+"nombre": "Producción Forrajera",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0272",
+"0008",
+"0515",
+"0006"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"0272",
+"0008"
+],
+"correlativas_aprobada": [
+"0515",
+"0006"
+]
+},
+{
+"codigo": "0650",
+"nombre": "Prácticas Profesionales Pecuarias I",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0736",
+"0737",
+"0006"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"0736",
+"0737"
+],
+"correlativas_aprobada": [
+"0006"
+]
+},
+{
+"codigo": "0680",
+"nombre": "Extensión Rural",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0650",
+"0621",
+"0008"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"0650"
+],
+"correlativas_aprobada": [
+"0621",
+"0008"
+]
+},
+{
+"codigo": "0014",
+"nombre": "Administración de la Empresa Agropecuaria",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"35GAP",
+"35GAV",
+"35GNT",
+"0330",
+"0621"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"35GAP",
+"35GAV",
+"35GNT",
+"0330"
+],
+"correlativas_aprobada": [
+"0621"
+]
+},
+{
+"codigo": "41PBC",
+"nombre": "Sistema de Producción Animal II: Bovinos para Carne",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0360",
+"0650",
+"0361",
+"0621"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"0360",
+"0650"
+],
+"correlativas_aprobada": [
+"0361",
+"0621"
+]
+},
+{
+"codigo": "41PBL",
+"nombre": "Sistema de Producción Animal II: Bovinos para Leche",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0360",
+"0650",
+"0361",
+"0621"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"0360",
+"0650"
+],
+"correlativas_aprobada": [
+"0361",
+"0621"
+]
+},
+{
+"codigo": "0600",
+"nombre": "Ética y Desarrollo Personal",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0272",
+"0140"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"0272"
+],
+"correlativas_aprobada": [
+"0140"
+]
+},
+{
+"codigo": "0651",
+"nombre": "Prácticas Profesionales Pecuarias II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"33MIP",
+"0650",
+"0737"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"33MIP",
+"0650"
+],
+"correlativas_aprobada": [
+"0737"
+]
+},
+{
+"codigo": "44SPE",
+"nombre": "Sistema de Producción Animal III: Producción Equina",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"35GAP",
+"35GAV",
+"35GNT",
+"33MIP",
+"0360"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"35GAP",
+"35GAV",
+"35GNT"
+],
+"correlativas_aprobada": [
+"33MIP",
+"0360"
+]
+},
+{
+"codigo": "44SPP",
+"nombre": "Sistema de Producción Animal III: Producción Porcina",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"35GAP",
+"35GAV",
+"35GNT",
+"33MIP",
+"0360"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"35GAP",
+"35GAV",
+"35GNT"
+],
+"correlativas_aprobada": [
+"33MIP",
+"0360"
+]
+},
+{
+"codigo": "44SRM",
+"nombre": "Sistema de Producción Animal III: Rumiantes Menores",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"35GAP",
+"35GAV",
+"35GNT",
+"33MIP",
+"0360"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"35GAP",
+"35GAV",
+"35GNT"
+],
+"correlativas_aprobada": [
+"33MIP",
+"0360"
+]
+},
+{
+"codigo": "4511",
+"nombre": "Sustentabilidad y Buenas Prácticas Pecuarias: Mercados y Comercialización",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0014",
+"0600",
+"35GAP",
+"35GAV",
+"35GNT"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"0014",
+"0600"
+],
+"correlativas_aprobada": [
+"35GAP",
+"35GAV",
+"35GNT"
+]
+},
+{
+"codigo": "4512",
+"nombre": "Sustentabilidad y Buenas Prácticas Pecuarias: Tecnologías de la Producción",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"41PBC",
+"41PBL",
+"0330"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"41PBC",
+"41PBL"
+],
+"correlativas_aprobada": [
+"0330"
+]
+},
+{
+"codigo": "4513",
+"nombre": "Sustentabilidad y Buenas Prácticas Pecuarias: Cadenas de Valor de Ganados y Carnes",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"41PBC",
+"41PBL",
+"0623",
+"0330"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"41PBC",
+"41PBL"
+],
+"correlativas_aprobada": [
+"0623",
+"0330"
+]
+},
+{
+"codigo": "4514",
+"nombre": "Sustentabilidad y Buenas Prácticas Pecuarias: Gestión de Calidad y Bienestar Animal",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"41PBC",
+"41PBL",
+"0650"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"41PBC",
+"41PBL"
+],
+"correlativas_aprobada": [
+"0650"
+]
+},
+{
+"codigo": "0119",
+"nombre": "Prácticas Profesionales Optativas",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "0395",
+"nombre": "Idioma",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"0345",
+"0256",
+"0108",
+"0045"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"0345",
+"0256",
+"0108"
+],
+"correlativas_aprobada": [
+"0045"
+]
+},
+{
+"codigo": "0002",
+"nombre": "Informática",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "0030",
+"nombre": "Formación Integral",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CSE",
+"nombre": "Compromiso Social Estudiantil",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "requisito de egreso"
+}
+]
+},
+"UNC|Licenciatura en Agroalimentos": {
+"universidad": "UNC",
+"carrera": "Licenciatura en Agroalimentos",
+"id": "UNC_lic_agroalimentos",
+"unidad_academica": "Facultad de Ciencias Agropecuarias",
+"plan": "Plan de Estudios Licenciatura en Agroalimentos (FCA-UNC)",
+"modalidad": "presencial",
+"fuente": "https://agro.unc.edu.ar/estudios/carreras-de-grado/",
+"fuente_correlatividades_detalle": "https://agro.unc.edu.ar/wp-content/uploads/2023/09/Correlatividades-de-Carreras-Agroalimentos.pdf",
+"notas": "Correlativas para cursar: regularizadas;acreditadas según el régimen de correlatividades de la FCA (42 asignaturas). Introducción a las Ciencias Agropecuarias es el curso de ingreso. El Trabajo Final / Práctica Final es anual de 4.º año. Idioma, Informática y Formación Integral no tienen año fijo. Compromiso Social Estudiantil es requisito de egreso. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"duracion_cuatrimestres": 8,
+"materias": [
+{
+"codigo": "DT010",
+"nombre": "Introducción a las Ciencias Agropecuarias",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "00800",
+"nombre": "Introducción a la Ciencia y Tecnología de los Alimentos",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"DT010"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"DT010"
+]
+},
+{
+"codigo": "00017",
+"nombre": "Matemática I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"DT010"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"DT010"
+]
+},
+{
+"codigo": "00051",
+"nombre": "Química General e Inorgánica",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"DT010"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"DT010"
+]
+},
+{
+"codigo": "00001",
+"nombre": "Biología Celular",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"DT010"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"DT010"
+]
+},
+{
+"codigo": "00025",
+"nombre": "Física I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"DT010"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"DT010"
+]
+},
+{
+"codigo": "00124",
+"nombre": "Química Orgánica",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00051"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "00018",
+"nombre": "Matemática II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00017"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "00026",
+"nombre": "Física II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00017",
+"00025"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "00801",
+"nombre": "Práctica Alimentaria I",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00800"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "00132",
+"nombre": "Estadística y Biometría",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00018",
+"00017"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"00018"
+],
+"correlativas_aprobada": [
+"00017"
+]
+},
+{
+"codigo": "00802",
+"nombre": "Fisicoquímica",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00124",
+"00026",
+"00051",
+"00025"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"00124",
+"00026"
+],
+"correlativas_aprobada": [
+"00051",
+"00025"
+]
+},
+{
+"codigo": "00159",
+"nombre": "Química Biológica",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00124",
+"00051"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"00124"
+],
+"correlativas_aprobada": [
+"00051"
+]
+},
+{
+"codigo": "00803",
+"nombre": "Métodos de Análisis de los Alimentos I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00124",
+"00018",
+"00026",
+"00051",
+"00025"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"00124",
+"00018",
+"00026"
+],
+"correlativas_aprobada": [
+"00051",
+"00025"
+]
+},
+{
+"codigo": "00804",
+"nombre": "Práctica Alimentaria II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00801",
+"00800"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"00801"
+],
+"correlativas_aprobada": [
+"00800"
+]
+},
+{
+"codigo": "00805",
+"nombre": "Fundamentos de los Agroalimentos I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00802",
+"00159",
+"00803",
+"00124"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"00802",
+"00159",
+"00803"
+],
+"correlativas_aprobada": [
+"00124"
+]
+},
+{
+"codigo": "00806",
+"nombre": "Operaciones Básicas",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00802",
+"00159",
+"00803",
+"00124"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"00802",
+"00159",
+"00803"
+],
+"correlativas_aprobada": [
+"00124"
+]
+},
+{
+"codigo": "00807",
+"nombre": "Microbiología General",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00159",
+"00001",
+"00124"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"00159"
+],
+"correlativas_aprobada": [
+"00001",
+"00124"
+]
+},
+{
+"codigo": "00808",
+"nombre": "Métodos de Análisis de los Alimentos II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00803",
+"00124",
+"00026"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"00803"
+],
+"correlativas_aprobada": [
+"00124",
+"00026"
+]
+},
+{
+"codigo": "00809",
+"nombre": "Metodología de la Investigación",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00132",
+"00804",
+"00801"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"00132",
+"00804"
+],
+"correlativas_aprobada": [
+"00801"
+]
+},
+{
+"codigo": "00810",
+"nombre": "Tecnología Agroalimentaria de Oleaginosos: Grasas y Aceites",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00804",
+"00805",
+"00806",
+"00807",
+"00802",
+"00159",
+"00803"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"00804",
+"00805",
+"00806",
+"00807"
+],
+"correlativas_aprobada": [
+"00802",
+"00159",
+"00803"
+]
+},
+{
+"codigo": "00811",
+"nombre": "Microbiología de los Alimentos",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00807",
+"00159"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"00807"
+],
+"correlativas_aprobada": [
+"00159"
+]
+},
+{
+"codigo": "00812",
+"nombre": "Fundamentos de los Agroalimentos II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00805",
+"00808",
+"00802",
+"00159",
+"00803"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"00805",
+"00808"
+],
+"correlativas_aprobada": [
+"00802",
+"00159",
+"00803"
+]
+},
+{
+"codigo": "00813",
+"nombre": "Seguridad Alimentaria y Legislación",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00805",
+"00807",
+"00802",
+"00159",
+"00803"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"00805",
+"00807"
+],
+"correlativas_aprobada": [
+"00802",
+"00159",
+"00803"
+]
+},
+{
+"codigo": "00814",
+"nombre": "Economía Agroalimentaria y Formulación de Proyecto",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00809",
+"00132",
+"00804"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"00809"
+],
+"correlativas_aprobada": [
+"00132",
+"00804"
+]
+},
+{
+"codigo": "00815",
+"nombre": "Tecnología Agroalimentaria II",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00810",
+"00804",
+"00805",
+"00806",
+"00807"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"00810"
+],
+"correlativas_aprobada": [
+"00804",
+"00805",
+"00806",
+"00807"
+]
+},
+{
+"codigo": "00816",
+"nombre": "Análisis Sensorial de los Alimentos",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00812",
+"00805",
+"00808"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"00812"
+],
+"correlativas_aprobada": [
+"00805",
+"00808"
+]
+},
+{
+"codigo": "00817",
+"nombre": "Biotecnología de Alimentos",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00811",
+"00812",
+"00805",
+"00807",
+"00808"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"00811",
+"00812"
+],
+"correlativas_aprobada": [
+"00805",
+"00807",
+"00808"
+]
+},
+{
+"codigo": "00818",
+"nombre": "Higiene y Seguridad Industrial",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00810",
+"00806",
+"00807"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"00810"
+],
+"correlativas_aprobada": [
+"00806",
+"00807"
+]
+},
+{
+"codigo": "00819",
+"nombre": "Nutrición y Toxicología",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00812",
+"00813",
+"00805",
+"00807"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"00812",
+"00813"
+],
+"correlativas_aprobada": [
+"00805",
+"00807"
+]
+},
+{
+"codigo": "00820",
+"nombre": "Tecnología Agroalimentaria III",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00810",
+"00804",
+"00805",
+"00806",
+"00807"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"00810"
+],
+"correlativas_aprobada": [
+"00804",
+"00805",
+"00806",
+"00807"
+]
+},
+{
+"codigo": "00821",
+"nombre": "Optativa I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00808",
+"00132",
+"00804"
+],
+"tipo": "optativa",
+"correlativas_regular": [
+"00808"
+],
+"correlativas_aprobada": [
+"00132",
+"00804"
+]
+},
+{
+"codigo": "00822",
+"nombre": "Ética y Desarrollo Sustentable",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00818",
+"00814"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"00818"
+],
+"correlativas_aprobada": [
+"00814"
+]
+},
+{
+"codigo": "00823",
+"nombre": "Desarrollo de Nuevos Productos, Comercialización y Logística",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00814",
+"00816",
+"00817",
+"00810",
+"00811"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"00814",
+"00816",
+"00817"
+],
+"correlativas_aprobada": [
+"00810",
+"00811"
+]
+},
+{
+"codigo": "00825",
+"nombre": "Envasado y Control de Calidad en Alimentos",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00820",
+"00823",
+"00816",
+"00818"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"00820",
+"00823"
+],
+"correlativas_aprobada": [
+"00816",
+"00818"
+]
+},
+{
+"codigo": "00826",
+"nombre": "Tecnología Agroalimentaria IV",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00810",
+"00804",
+"00805",
+"00806",
+"00807"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"00810"
+],
+"correlativas_aprobada": [
+"00804",
+"00805",
+"00806",
+"00807"
+]
+},
+{
+"codigo": "00827",
+"nombre": "Gestión Ambiental Sustentable",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00822",
+"00818"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"00822"
+],
+"correlativas_aprobada": [
+"00818"
+]
+},
+{
+"codigo": "00828",
+"nombre": "Optativa II",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00808",
+"00132",
+"00804"
+],
+"tipo": "optativa",
+"correlativas_regular": [
+"00808"
+],
+"correlativas_aprobada": [
+"00132",
+"00804"
+]
+},
+{
+"codigo": "00824",
+"nombre": "Trabajo Final de Grado / Práctica Final",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"00815",
+"00816",
+"00817",
+"00818",
+"00819",
+"00811",
+"00812",
+"00813",
+"00814"
+],
+"tipo": "tesis",
+"correlativas_regular": [
+"00815",
+"00816",
+"00817",
+"00818",
+"00819"
+],
+"correlativas_aprobada": [
+"00811",
+"00812",
+"00813",
+"00814"
+]
+},
+{
+"codigo": "00395",
+"nombre": "Idioma",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"DT010"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"DT010"
+]
+},
+{
+"codigo": "00829",
+"nombre": "Formación Integral y Social Universitaria",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"DT010"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"DT010"
+]
+},
+{
+"codigo": "00002",
+"nombre": "Informática",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"DT010"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"DT010"
+]
+},
+{
+"codigo": "CSE",
+"nombre": "Compromiso Social Estudiantil",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "requisito de egreso"
+}
+]
+},
+"UNC|Licenciatura en Cine y Artes Audiovisuales": {
+"universidad": "UNC",
+"carrera": "Licenciatura en Cine y Artes Audiovisuales",
+"id": "UNC_lic_cine_y_artes_audiovisuales",
+"unidad_academica": "Facultad de Artes",
+"plan": "Plan de Estudios 2018 (RHCD 129/2016, Res. ME 4750/17)",
+"titulo_intermedio": "Técnico/a Productor/a en Medios Audiovisuales (3.er año)",
+"duracion_cuatrimestres": 10,
+"carga_horaria_total": 2714,
+"creditos_totales": 295,
+"modalidad": "presencial",
+"fuente": "https://artes.unc.edu.ar/departamentos/departamento-de-cine-y-television/carreras/",
+"fuente_correlatividades_detalle": "https://artes.unc.edu.ar/files/Plan-de-estudios-2018-Licenciatura-en-Cine-y-Medios-Audiovisuales.pdf",
+"notas": "Para cursar una materia hay que tener regularizadas sus correlativas y para rendirla, aprobadas. Para cursar 2.º año hay que tener aprobada Introducción a los Estudios Audiovisuales. Las materias anuales figuran en el 1.er cuatrimestre de su año. El título intermedio de Técnico Productor en Medios Audiovisuales se obtiene al aprobar los tres primeros años (1684 h, 185 créditos). Para el Trabajo Final de Grado hay que tener todas las materias aprobadas. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "C10",
+"nombre": "Introducción a los Estudios Audiovisuales",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 100,
+"creditos": 10,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "C11",
+"nombre": "Realización Audiovisual I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 128,
+"creditos": 15,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "anual"
+},
+{
+"codigo": "C12",
+"nombre": "Fotografía I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "anual"
+},
+{
+"codigo": "C13",
+"nombre": "Sonido I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": 10,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "anual"
+},
+{
+"codigo": "C14",
+"nombre": "Arte y Modernidad",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C15",
+"nombre": "Historia del Cine y las Artes Audiovisuales",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C16",
+"nombre": "Narrativa Audiovisual",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C17",
+"nombre": "Técnica de Registro y Postproducción",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C21",
+"nombre": "Realización Audiovisual II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 128,
+"creditos": 15,
+"correlativas": [
+"C11",
+"C12",
+"C13",
+"C10"
+],
+"tipo": "obligatoria",
+"requisito": "anual",
+"correlativas_regular": [
+"C11",
+"C12",
+"C13"
+],
+"correlativas_aprobada": [
+"C10"
+]
+},
+{
+"codigo": "C22",
+"nombre": "Fotografía II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"C11",
+"C12",
+"C10"
+],
+"tipo": "obligatoria",
+"requisito": "anual",
+"correlativas_regular": [
+"C11",
+"C12"
+],
+"correlativas_aprobada": [
+"C10"
+]
+},
+{
+"codigo": "C23",
+"nombre": "Sonido II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": 10,
+"correlativas": [
+"C11",
+"C13",
+"C10"
+],
+"tipo": "obligatoria",
+"requisito": "anual",
+"correlativas_regular": [
+"C11",
+"C13"
+],
+"correlativas_aprobada": [
+"C10"
+]
+},
+{
+"codigo": "C24",
+"nombre": "Guion I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"C11",
+"C16",
+"C10"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"C11",
+"C16"
+],
+"correlativas_aprobada": [
+"C10"
+]
+},
+{
+"codigo": "C25",
+"nombre": "Montaje I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"C11",
+"C13",
+"C17",
+"C10"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"C11",
+"C13",
+"C17"
+],
+"correlativas_aprobada": [
+"C10"
+]
+},
+{
+"codigo": "C26",
+"nombre": "Dirección de Actores",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"C11",
+"C10"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"C11"
+],
+"correlativas_aprobada": [
+"C10"
+]
+},
+{
+"codigo": "C27",
+"nombre": "Producción I: Ficción",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"C11",
+"C12",
+"C13",
+"C10"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"C11",
+"C12",
+"C13"
+],
+"correlativas_aprobada": [
+"C10"
+]
+},
+{
+"codigo": "C28",
+"nombre": "Dirección de Arte",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"C15",
+"C10"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"C15"
+],
+"correlativas_aprobada": [
+"C10"
+]
+},
+{
+"codigo": "C31",
+"nombre": "Realización Audiovisual III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 128,
+"creditos": 15,
+"correlativas": [
+"C21",
+"C22",
+"C23",
+"C24",
+"C25",
+"C26"
+],
+"tipo": "obligatoria",
+"requisito": "anual"
+},
+{
+"codigo": "C32",
+"nombre": "Producción II: Televisiva",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"C21",
+"C28"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C33",
+"nombre": "Elementos de Gráfica y Animación",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"C12",
+"C13"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C34",
+"nombre": "Diseño y Desarrollo de Proyectos Audiovisuales",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"C24",
+"C28"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C35",
+"nombre": "Procesos de Comunicación Audiovisual",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"C16",
+"C21"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C36",
+"nombre": "Optativa I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "C37",
+"nombre": "Montaje II",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"C21",
+"C25"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C38",
+"nombre": "Guion II",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"C21",
+"C24"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C39",
+"nombre": "Optativa II",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "C41",
+"nombre": "Realización Audiovisual IV",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 128,
+"creditos": 15,
+"correlativas": [
+"C31",
+"C37",
+"C38"
+],
+"tipo": "obligatoria",
+"requisito": "anual"
+},
+{
+"codigo": "C42",
+"nombre": "Metodología de la Investigación en Artes",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"C14",
+"C15"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C43",
+"nombre": "Medios Argentinos y Latinoamericanos",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"C35"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C44",
+"nombre": "Animación",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"C33"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C45",
+"nombre": "Optativa III",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "C46",
+"nombre": "Optativa IV",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "C47",
+"nombre": "Teoría Audiovisual",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"C14",
+"C35"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C48",
+"nombre": "Optativa V",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "C49",
+"nombre": "Electiva I",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "C51",
+"nombre": "Taller de Realización Audiovisual",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 128,
+"creditos": 15,
+"correlativas": [
+"C41",
+"C43"
+],
+"tipo": "obligatoria",
+"requisito": "anual"
+},
+{
+"codigo": "C52",
+"nombre": "Historia del Cine Argentino y Latinoamericano",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"C14",
+"C33"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C53",
+"nombre": "Semiótica Audiovisual",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"C47"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C54",
+"nombre": "Optativa VI",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "C55",
+"nombre": "Electiva II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 48,
+"creditos": 5,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "C56",
+"nombre": "Taller de Elaboración de Trabajo Final de Grado",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 48,
+"creditos": 5,
+"correlativas": [
+"C41",
+"C42"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "C57",
+"nombre": "Trabajo Final de Grado",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 150,
+"creditos": 15,
+"correlativas": [],
+"tipo": "tesis",
+"requisito": "anual"
+},
+{
+"codigo": "C58",
+"nombre": "Prueba de Suficiencia de Idioma",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"C10"
+],
+"tipo": "obligatoria",
+"requisito": "requisito de egreso"
+}
+]
+},
+"UNC|Tecnicatura Universitaria en Jardinería y Floricultura": {
+"universidad": "UNC",
+"carrera": "Tecnicatura Universitaria en Jardinería y Floricultura",
+"id": "UNC_tec_jardineria_y_floricultura",
+"unidad_academica": "Facultad de Ciencias Agropecuarias",
+"plan": "Plan de Estudios 2004 (Res. HCD 717/2012, mod. RHCD 1617/20)",
+"modalidad": "presencial",
+"fuente": "https://agro.unc.edu.ar/estudios/carreras-de-pregrado/",
+"fuente_correlatividades_detalle": "https://agro.unc.edu.ar/wp-content/uploads/2023/09/Correlatividades-de-TUJyF.pdf",
+"notas": "Plan organizado en módulos; las correlativas del régimen oficial se expresan por módulo y acá se aplican a todas las asignaturas del módulo. Para cursar: regularizadas;acreditadas. Las asignaturas marcadas como anuales se ubican en el 1.er cuatrimestre del año. Introducción a las Ciencias Agropecuarias es el curso de ingreso. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"duracion_cuatrimestres": 6,
+"materias": [
+{
+"codigo": "T0001",
+"nombre": "Introducción a las Ciencias Agropecuarias",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "T0102",
+"nombre": "Ambiente y Jardinería: Estructura Base del Sistema",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0001"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "T0103",
+"nombre": "Ambiente y Jardinería: Ambiente y Jardinería",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0001"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "T0104",
+"nombre": "Ambiente y Jardinería: Taller de Prácticas Básicas de Jardinería I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0001"
+],
+"tipo": "obligatoria",
+"requisito": "anual"
+},
+{
+"codigo": "T0105",
+"nombre": "Vegetación: Botánica Paisajística I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0001"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "T0106",
+"nombre": "Vegetación: Botánica Paisajística II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0001"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "T0107",
+"nombre": "Vegetación: Taller Reproducción a Campo",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0001"
+],
+"tipo": "obligatoria",
+"requisito": "anual"
+},
+{
+"codigo": "T0108",
+"nombre": "Suelos: Topografía y Manejo de Suelos",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0001"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"T0001"
+]
+},
+{
+"codigo": "T0109",
+"nombre": "Suelos: Suelos y Sustratos",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0001"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"T0001"
+]
+},
+{
+"codigo": "T0110",
+"nombre": "Suelos: Taller de Representación Gráfica",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0001"
+],
+"tipo": "obligatoria",
+"requisito": "anual",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"T0001"
+]
+},
+{
+"codigo": "T0111",
+"nombre": "Proyecto I: Proyectos de Parques I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0001"
+],
+"tipo": "obligatoria",
+"requisito": "anual",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"T0001"
+]
+},
+{
+"codigo": "T0112",
+"nombre": "Proyecto I: Taller de Proyecto",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0001"
+],
+"tipo": "obligatoria",
+"requisito": "anual",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"T0001"
+]
+},
+{
+"codigo": "T0101",
+"nombre": "Practicanato I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0001"
+],
+"tipo": "obligatoria",
+"requisito": "anual",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"T0001"
+]
+},
+{
+"codigo": "T0114",
+"nombre": "Reproducción I: Botánica Paisajística III",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0102",
+"T0103",
+"T0104",
+"T0108",
+"T0109",
+"T0110",
+"T0105",
+"T0106",
+"T0107"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"T0102",
+"T0103",
+"T0104",
+"T0108",
+"T0109",
+"T0110"
+],
+"correlativas_aprobada": [
+"T0105",
+"T0106",
+"T0107"
+]
+},
+{
+"codigo": "T0115",
+"nombre": "Reproducción I: Conocimiento Científico Aplicado a Técnicas de Propagación",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0102",
+"T0103",
+"T0104",
+"T0108",
+"T0109",
+"T0110",
+"T0105",
+"T0106",
+"T0107"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"T0102",
+"T0103",
+"T0104",
+"T0108",
+"T0109",
+"T0110"
+],
+"correlativas_aprobada": [
+"T0105",
+"T0106",
+"T0107"
+]
+},
+{
+"codigo": "T0116",
+"nombre": "Reproducción I: Taller de Reproducción a Campo y Bajo Cobertura",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0102",
+"T0103",
+"T0104",
+"T0108",
+"T0109",
+"T0110",
+"T0105",
+"T0106",
+"T0107"
+],
+"tipo": "obligatoria",
+"requisito": "anual",
+"correlativas_regular": [
+"T0102",
+"T0103",
+"T0104",
+"T0108",
+"T0109",
+"T0110"
+],
+"correlativas_aprobada": [
+"T0105",
+"T0106",
+"T0107"
+]
+},
+{
+"codigo": "T0117",
+"nombre": "Césped I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0102",
+"T0103",
+"T0104",
+"T0108",
+"T0109",
+"T0110",
+"T0111",
+"T0112",
+"T0101",
+"T0105",
+"T0106",
+"T0107"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"T0102",
+"T0103",
+"T0104",
+"T0108",
+"T0109",
+"T0110",
+"T0111",
+"T0112",
+"T0101"
+],
+"correlativas_aprobada": [
+"T0105",
+"T0106",
+"T0107"
+]
+},
+{
+"codigo": "T0118",
+"nombre": "Riego y Drenaje",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0102",
+"T0103",
+"T0104",
+"T0105",
+"T0106",
+"T0107",
+"T0111",
+"T0112",
+"T0101",
+"T0108",
+"T0109",
+"T0110"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"T0102",
+"T0103",
+"T0104",
+"T0105",
+"T0106",
+"T0107",
+"T0111",
+"T0112",
+"T0101"
+],
+"correlativas_aprobada": [
+"T0108",
+"T0109",
+"T0110"
+]
+},
+{
+"codigo": "T0119",
+"nombre": "Infraestructura de Servicios y Equipamiento",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0118"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "T0120",
+"nombre": "Idiomas I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0102",
+"T0103",
+"T0104",
+"T0105",
+"T0106",
+"T0107",
+"T0001"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"T0102",
+"T0103",
+"T0104",
+"T0105",
+"T0106",
+"T0107"
+],
+"correlativas_aprobada": [
+"T0001"
+]
+},
+{
+"codigo": "T0121",
+"nombre": "Manejo I: Planificación de Manejo Técnico I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0105",
+"T0106",
+"T0107",
+"T0108",
+"T0109",
+"T0110",
+"T0101",
+"T0102",
+"T0103",
+"T0104"
+],
+"tipo": "obligatoria",
+"requisito": "anual",
+"correlativas_regular": [
+"T0105",
+"T0106",
+"T0107",
+"T0108",
+"T0109",
+"T0110",
+"T0101"
+],
+"correlativas_aprobada": [
+"T0102",
+"T0103",
+"T0104"
+]
+},
+{
+"codigo": "T0122",
+"nombre": "Manejo I: Taller de Técnicas de Manejo I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0105",
+"T0106",
+"T0107",
+"T0108",
+"T0109",
+"T0110",
+"T0101",
+"T0102",
+"T0103",
+"T0104"
+],
+"tipo": "obligatoria",
+"requisito": "anual",
+"correlativas_regular": [
+"T0105",
+"T0106",
+"T0107",
+"T0108",
+"T0109",
+"T0110",
+"T0101"
+],
+"correlativas_aprobada": [
+"T0102",
+"T0103",
+"T0104"
+]
+},
+{
+"codigo": "T0123",
+"nombre": "Proyecto II: Construcción de Jardines I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0108",
+"T0109",
+"T0110",
+"T0111",
+"T0112",
+"T0101"
+],
+"tipo": "obligatoria",
+"requisito": "anual"
+},
+{
+"codigo": "T0124",
+"nombre": "Proyecto II: Taller de Proyecto de Parques II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0108",
+"T0109",
+"T0110",
+"T0111",
+"T0112",
+"T0101"
+],
+"tipo": "obligatoria",
+"requisito": "anual"
+},
+{
+"codigo": "T0133",
+"nombre": "Practicanato II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0111",
+"T0112",
+"T0101",
+"T0102",
+"T0103",
+"T0104",
+"T0105",
+"T0106",
+"T0107"
+],
+"tipo": "obligatoria",
+"requisito": "anual",
+"correlativas_regular": [
+"T0111",
+"T0112",
+"T0101"
+],
+"correlativas_aprobada": [
+"T0102",
+"T0103",
+"T0104",
+"T0105",
+"T0106",
+"T0107"
+]
+},
+{
+"codigo": "T0125",
+"nombre": "Jardinería Especializada: Construcción de Jardines II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0114",
+"T0115",
+"T0116",
+"T0119",
+"T0121",
+"T0122",
+"T0123",
+"T0124",
+"T0102",
+"T0103",
+"T0104",
+"T0111",
+"T0112",
+"T0117",
+"T0118"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"T0114",
+"T0115",
+"T0116",
+"T0119",
+"T0121",
+"T0122",
+"T0123",
+"T0124"
+],
+"correlativas_aprobada": [
+"T0102",
+"T0103",
+"T0104",
+"T0111",
+"T0112",
+"T0117",
+"T0118"
+]
+},
+{
+"codigo": "T0126",
+"nombre": "Jardinería Especializada: Jardines Temáticos",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0114",
+"T0115",
+"T0116",
+"T0119",
+"T0121",
+"T0122",
+"T0123",
+"T0124",
+"T0102",
+"T0103",
+"T0104",
+"T0111",
+"T0112",
+"T0117",
+"T0118"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"T0114",
+"T0115",
+"T0116",
+"T0119",
+"T0121",
+"T0122",
+"T0123",
+"T0124"
+],
+"correlativas_aprobada": [
+"T0102",
+"T0103",
+"T0104",
+"T0111",
+"T0112",
+"T0117",
+"T0118"
+]
+},
+{
+"codigo": "T0127",
+"nombre": "Jardinería Especializada: Taller de Prácticas Especializadas de Jardinería",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0114",
+"T0115",
+"T0116",
+"T0119",
+"T0121",
+"T0122",
+"T0123",
+"T0124",
+"T0102",
+"T0103",
+"T0104",
+"T0111",
+"T0112",
+"T0117",
+"T0118"
+],
+"tipo": "obligatoria",
+"requisito": "anual",
+"correlativas_regular": [
+"T0114",
+"T0115",
+"T0116",
+"T0119",
+"T0121",
+"T0122",
+"T0123",
+"T0124"
+],
+"correlativas_aprobada": [
+"T0102",
+"T0103",
+"T0104",
+"T0111",
+"T0112",
+"T0117",
+"T0118"
+]
+},
+{
+"codigo": "T0128",
+"nombre": "Reproducción II: Césped II",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0114",
+"T0115",
+"T0116",
+"T0119",
+"T0117",
+"T0118"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"T0114",
+"T0115",
+"T0116",
+"T0119"
+],
+"correlativas_aprobada": [
+"T0117",
+"T0118"
+]
+},
+{
+"codigo": "T0129",
+"nombre": "Reproducción II: Tecnología de los Cultivos Florícolas",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0114",
+"T0115",
+"T0116",
+"T0119",
+"T0117",
+"T0118"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"T0114",
+"T0115",
+"T0116",
+"T0119"
+],
+"correlativas_aprobada": [
+"T0117",
+"T0118"
+]
+},
+{
+"codigo": "T0130",
+"nombre": "Reproducción II: Taller de Reproducción Bajo Cubierta",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0114",
+"T0115",
+"T0116",
+"T0119",
+"T0117",
+"T0118"
+],
+"tipo": "obligatoria",
+"requisito": "anual",
+"correlativas_regular": [
+"T0114",
+"T0115",
+"T0116",
+"T0119"
+],
+"correlativas_aprobada": [
+"T0117",
+"T0118"
+]
+},
+{
+"codigo": "T0131",
+"nombre": "Manejo II: Planificación de Manejo Técnico II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0119",
+"T0121",
+"T0122",
+"T0123",
+"T0124",
+"T0117",
+"T0118"
+],
+"tipo": "obligatoria",
+"requisito": "anual",
+"correlativas_regular": [
+"T0119",
+"T0121",
+"T0122",
+"T0123",
+"T0124"
+],
+"correlativas_aprobada": [
+"T0117",
+"T0118"
+]
+},
+{
+"codigo": "T0132",
+"nombre": "Manejo II: Taller de Técnicas de Manejo II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0119",
+"T0121",
+"T0122",
+"T0123",
+"T0124",
+"T0117",
+"T0118"
+],
+"tipo": "obligatoria",
+"requisito": "anual",
+"correlativas_regular": [
+"T0119",
+"T0121",
+"T0122",
+"T0123",
+"T0124"
+],
+"correlativas_aprobada": [
+"T0117",
+"T0118"
+]
+},
+{
+"codigo": "T0018",
+"nombre": "Empresa de Jardinería",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0114",
+"T0115",
+"T0116",
+"T0121",
+"T0122",
+"T0123",
+"T0124",
+"T0133",
+"T0101"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"T0114",
+"T0115",
+"T0116",
+"T0121",
+"T0122",
+"T0123",
+"T0124",
+"T0133"
+],
+"correlativas_aprobada": [
+"T0101"
+]
+},
+{
+"codigo": "T0135",
+"nombre": "Seminarios Optativos I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0121",
+"T0122",
+"T0123",
+"T0124",
+"T0133"
+],
+"tipo": "optativa"
+},
+{
+"codigo": "T0134",
+"nombre": "Idiomas II",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0120",
+"T0102",
+"T0103",
+"T0104",
+"T0105",
+"T0106",
+"T0107"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"T0120"
+],
+"correlativas_aprobada": [
+"T0102",
+"T0103",
+"T0104",
+"T0105",
+"T0106",
+"T0107"
+]
+},
+{
+"codigo": "T0136",
+"nombre": "Seminarios Optativos II",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0121",
+"T0122",
+"T0123",
+"T0124",
+"T0133"
+],
+"tipo": "optativa"
+},
+{
+"codigo": "T0137",
+"nombre": "Trabajo Final - Legajo Técnico de Proyecto",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"T0114",
+"T0115",
+"T0116",
+"T0117",
+"T0118",
+"T0119",
+"T0121",
+"T0122",
+"T0123",
+"T0124",
+"T0133",
+"T0102",
+"T0103",
+"T0104",
+"T0105",
+"T0106",
+"T0107",
+"T0108",
+"T0109",
+"T0110",
+"T0111",
+"T0112",
+"T0101"
+],
+"tipo": "tesis",
+"requisito": "anual",
+"correlativas_regular": [
+"T0114",
+"T0115",
+"T0116",
+"T0117",
+"T0118",
+"T0119",
+"T0121",
+"T0122",
+"T0123",
+"T0124",
+"T0133"
+],
+"correlativas_aprobada": [
+"T0102",
+"T0103",
+"T0104",
+"T0105",
+"T0106",
+"T0107",
+"T0108",
+"T0109",
+"T0110",
+"T0111",
+"T0112",
+"T0101"
+]
+}
+]
 }
 }
