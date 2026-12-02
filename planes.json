@@ -69742,5 +69742,9915 @@
 "requisito": "Promoción de la Donación de Sangre, Banco de Sangre del Cordón Umbilical, Banco de Tejidos o Biología Molecular en el Banco de Sangre"
 }
 ]
+},
+"UNA|Licenciatura en Artes Audiovisuales": {
+"universidad": "UNA",
+"carrera": "Licenciatura en Artes Audiovisuales",
+"id": "UNA_lic_artes_audiovisuales",
+"unidad_academica": "Departamento de Artes Audiovisuales",
+"plan": "Plan de estudios Licenciatura en Artes Audiovisuales, Resolución 0847/2002 (sin código rcs; PDF de la resolución no leído)",
+"titulo_intermedio": "Asistente de Sonido; Asistente de Producción; Asistente de Dirección; Asistente de Iluminación",
+"duracion_cuatrimestres": 8,
+"modalidad": "presencial",
+"fuente": "https://audiovisuales.una.edu.ar/carreras/licenciatura-en-artes-audiovisuales_16581",
+"fuente_correlatividades_detalle": "https://audiovisuales.una.edu.ar/contenidos/plan-de-estudios_13277",
+"notas": "El plan publicado solo lista materias por cuatrimestre, sin horas, créditos ni correlatividades (el PDF de la resolución 0847/2002 dio error del servidor al leerlo y no se encontró PDF de correlatividades); el ingreso exige aprobar el Curso Preuniversitario de dos asignaturas y no el CINO; hay 7 orientaciones que se eligen en el 3er cuatrimestre, las filas siguientes son el tronco común (se leyó solo el nombre de la primera, Animación, sin su plan), y los Talleres Elegidos A y B y las optativas son slots. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "CYS1",
+"nombre": "Comunicación y Semiótica I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FTPA",
+"nombre": "Fundamentos Teóricos de la Producción Artística",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GEA1",
+"nombre": "Géneros y Estilos Audiovisuales I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HSA1",
+"nombre": "Historia Sociocultural del Arte I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LA1",
+"nombre": "Lenguaje Audiovisual I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OTAAV",
+"nombre": "Oficio y Técnicas de las Artes Audiovisuales: Audiovisión",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OTAIC",
+"nombre": "Oficio y Técnicas de las Artes Audiovisuales: Iluminación y Cámara",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OTAMO",
+"nombre": "Oficio y Técnicas de las Artes Audiovisuales: Montaje",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FIL",
+"nombre": "Filosofía",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GEA2",
+"nombre": "Géneros y Estilos Audiovisuales II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HSA2",
+"nombre": "Historia Sociocultural del Arte II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LA2",
+"nombre": "Lenguaje Audiovisual II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PSIG",
+"nombre": "Psicología General",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OTAGU",
+"nombre": "Oficio y Técnicas de las Artes Audiovisuales: Guión",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OTAPR",
+"nombre": "Oficio y Técnicas de las Artes Audiovisuales: Producción",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OTAAN",
+"nombre": "Oficio y Técnicas de las Artes Audiovisuales: Animación",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CYS2",
+"nombre": "Comunicación y Semiótica II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DA1",
+"nombre": "Dirección de Actores I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ET1",
+"nombre": "Equipo de Trabajo I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EST1",
+"nombre": "Estética I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GEA3",
+"nombre": "Géneros y Estilos Audiovisuales III",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HSA3",
+"nombre": "Historia Sociocultural del Arte III",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LA3",
+"nombre": "Lenguaje Audiovisual III",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TP1",
+"nombre": "Taller Proyectual I (Dirección. Guión. Producción. Animación. Audiovisión. Iluminación y Cámara. Montaje)",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TEA",
+"nombre": "Taller Elegido A",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "TEB",
+"nombre": "Taller Elegido B",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "DA2",
+"nombre": "Dirección de Actores II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ET2",
+"nombre": "Equipo de Trabajo II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EST2",
+"nombre": "Estética II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GEA4",
+"nombre": "Géneros y Estilos Audiovisuales IV",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HCU1",
+"nombre": "Historia del Cine Universal I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LA4",
+"nombre": "Lenguaje Audiovisual IV",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TP2",
+"nombre": "Taller Proyectual II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TTG",
+"nombre": "Teoría y Técnicas de Grupo",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DAR1",
+"nombre": "Dirección de Arte I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ET3",
+"nombre": "Equipo de Trabajo III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HME",
+"nombre": "Historia de los Medios y el Espectáculo",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HCU2",
+"nombre": "Historia del Cine Universal II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MI1",
+"nombre": "Métodos de la Investigación I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TP3",
+"nombre": "Taller Proyectual III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EOL",
+"nombre": "Electiva de otro lenguaje",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "OC1",
+"nombre": "Optativa Complementaria I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "DAR2",
+"nombre": "Dirección de Arte II",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ET4",
+"nombre": "Equipo de Trabajo IV",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HMAA",
+"nombre": "Historia de los Medios Audiovisuales en Argentina",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HCA",
+"nombre": "Historia del Cine Argentino",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TP4",
+"nombre": "Taller Proyectual IV",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OC2",
+"nombre": "Optativa Complementaria II",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "ET5",
+"nombre": "Equipo de Trabajo V",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HCL",
+"nombre": "Historia del Cine Latinoamericano",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MI2",
+"nombre": "Métodos de la Investigación II",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPE",
+"nombre": "Organización y Producción de eventos",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TP5",
+"nombre": "Taller Proyectual V",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OC3",
+"nombre": "Optativa Complementaria III",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "PG",
+"nombre": "Proyecto de Graduación",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis"
+}
+]
+},
+"UNA|Licenciatura en Artes Multimediales": {
+"universidad": "UNA",
+"carrera": "Licenciatura en Artes Multimediales",
+"id": "UNA_lic_artes_multimediales",
+"unidad_academica": "Área Transdepartamental de Artes Multimediales",
+"plan": "Licenciatura en Artes Multimediales, RCS 0025/08 (tambien RM 635/09 listada en la pagina)",
+"titulo_intermedio": "Tecnicatura en Artes Multimediales",
+"duracion_cuatrimestres": 9,
+"modalidad": "presencial",
+"fuente": "https://multimedia.una.edu.ar/carreras/licenciatura-en-artes-multimediales_16580",
+"fuente_correlatividades_detalle": "https://assets.una.edu.ar/files/file/artes-multimediales/2018/2018-mm-lic-artes-multimediales-correlatividades-carga-horaria-julio.pdf",
+"notas": "Carrera presencial de 4 1/2 anos (9 cuatrimestres) con cargas horarias solo semanales en el PDF y sin total de horas ni creditos, sin electivas ni requisitos de idiomas listados, sin CINO mencionado, y con ingreso sin examen (encuentros en 2027) que exige nivel medio completo antes de marzo de 2027; los cuatrimestres de las materias cuatrimestrales sin numero explicito fueron asignados por regla de ano. Extraído del PDF oficial del plan; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "PV1",
+"nombre": "Proyecto Visual 1",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LS1",
+"nombre": "Laboratorio de Sonido 1",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IG",
+"nombre": "Informática General",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AM1",
+"nombre": "Artes Multimediales 1",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HSCA1",
+"nombre": "Historia Sociocultural del Arte 1",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SG",
+"nombre": "Semiología General",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HSCA2",
+"nombre": "Historia Sociocultural del Arte 2",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"HSCA1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SAAV",
+"nombre": "Semiótica de las Artes Audiovisuales",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"SG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PV2",
+"nombre": "Proyecto Visual 2",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"PV1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LS2",
+"nombre": "Laboratorio de Sonido 2",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"LS1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IA1",
+"nombre": "Informática Aplicada 1",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AM2",
+"nombre": "Artes Multimediales 2",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TRI",
+"nombre": "Tecnología de Redes Informáticas",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IG"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AV1",
+"nombre": "Audiovisión 1",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"PV1",
+"LS1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HSCA3",
+"nombre": "Historia Sociocultural del Arte 3",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"HSCA2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PV3",
+"nombre": "Proyecto Visual 3",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"PV2"
+],
+"tipo": "obligatoria",
+"requisito": "Tener aprobadas todas las materias de 1° año"
+},
+{
+"codigo": "LS3",
+"nombre": "Laboratorio de Sonido 3",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"LS2"
+],
+"tipo": "obligatoria",
+"requisito": "Tener aprobadas todas las materias de 1° año"
+},
+{
+"codigo": "AM3",
+"nombre": "Artes Multimediales 3",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM2"
+],
+"tipo": "obligatoria",
+"requisito": "Tener aprobadas todas las materias de 1° año"
+},
+{
+"codigo": "AV2",
+"nombre": "Audiovisión 2",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"PV2",
+"LS2",
+"AV1"
+],
+"tipo": "obligatoria",
+"requisito": "Tener aprobadas todas las materias de 1° año"
+},
+{
+"codigo": "IA2",
+"nombre": "Informática Aplicada 2",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IA1"
+],
+"tipo": "obligatoria",
+"requisito": "Tener aprobadas todas las materias de 1° año"
+},
+{
+"codigo": "AM4",
+"nombre": "Artes Multimediales 4",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"AM3"
+],
+"tipo": "obligatoria",
+"requisito": "Tener aprobadas todas las materias de 2° año"
+},
+{
+"codigo": "FyE",
+"nombre": "Filosofía y Estética",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Tener aprobadas todas las materias de 2° año"
+},
+{
+"codigo": "HAAV",
+"nombre": "Historia de las Artes Audiovisuales",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Tener aprobadas todas las materias de 2° año"
+},
+{
+"codigo": "OyPE",
+"nombre": "Organización y Producción de Eventos",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Tener aprobadas todas las materias de 2° año"
+},
+{
+"codigo": "MEI",
+"nombre": "Metodología de la Investigación",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Tener aprobadas todas las materias de 2° año"
+},
+{
+"codigo": "SEMA",
+"nombre": "Seminario de Actualización A",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Tener aprobadas todas las materias de 2° año"
+},
+{
+"codigo": "SEMB",
+"nombre": "Seminario de Actualización B",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Tener aprobadas todas las materias de 2° año"
+},
+{
+"codigo": "TESIS",
+"nombre": "Tesis de Graduación",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis"
+}
+]
+},
+"UNA|Licenciatura en Folklore mención Culturas Tradicionales": {
+"universidad": "UNA",
+"carrera": "Licenciatura en Folklore mención Culturas Tradicionales",
+"id": "UNA_lic_folklore_culturas",
+"unidad_academica": "Departamento de Folklore",
+"plan": "Licenciatura en Folklore mención Culturas Tradicionales, Resolución CS Nº 0109/2017 (RM 890/2019 listed on page, not read)",
+"duracion_cuatrimestres": 9,
+"carga_horaria_total": 2600,
+"modalidad": "presencial",
+"fuente": "https://folklore.una.edu.ar/carreras/licenciatura-en-folklore-mencion-culturas-tradicionales_19477",
+"fuente_correlatividades_detalle": "https://folklore.una.edu.ar/carreras/licenciatura-en-folklore-mencion-culturas-tradicionales_19477",
+"notas": "El plan se leyó sólo desde la tabla de la página, porque el PDF de la resolución (rcs-0109-17) devolvió error de servidor sin código 502/503/504 y no se reintentó, y el PDF de correlatividades no está enlazado en esta página, así que correlativas, créditos y requisitos quedan vacíos; la página no indica ciclos, requisitos de ingreso ni qué parte es común con las menciones Danzas Folklóricas y Tango, Instrumentos Criollos o Tango, sólo tiene dos electivas \"Materia Optativa I y II\" en 3º año; el régimen \"A\" (anual) aparece sólo en Metodología y Taller de Tesina, y el número de cuatrimestres (9) y la distribución de cuatrimestres son derivados por la regla de años de la consigna, no están en la fuente. Extraído del PDF oficial del plan; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "FOLK1",
+"nombre": "Folklore I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ZAPT",
+"nombre": "Zapateo Folklórico Argentino",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ARTEPRE",
+"nombre": "Arte Prehispánico Americano y Argentino",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HISTREG",
+"nombre": "Historia Regional Argentina",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ELEMMUS",
+"nombre": "Elementos Técnicos de la Música",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FOLK2",
+"nombre": "Folklore II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DANZFOLK",
+"nombre": "Danzas Folklóricas Argentinas",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "POBABOR",
+"nombre": "Población Aborigen Americana y Argentina",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MEDAV",
+"nombre": "Medios Audiovisuales",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "INSTCRI",
+"nombre": "Instrumentos Criollos",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FOLK3",
+"nombre": "Folklore III",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ANTDANZ",
+"nombre": "Antecedentes Históricos y Desarrollo Regional de las Danzas Folklóricas Argentinas",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FOLKLIT",
+"nombre": "Folklore y Literatura",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "INSTCOL",
+"nombre": "Instituciones del Período Colonial e Independiente",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FOLKARTE",
+"nombre": "Folklore y Arte Argentino",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FOLK4",
+"nombre": "Folklore IV",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ORTANGO",
+"nombre": "Origen y Desarrollo del Tango",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ATUENDO",
+"nombre": "Atuendo Tradicional Argentino",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LEGPAT",
+"nombre": "Legislación y Comercialización del Patrimonio Cultural",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "METOD",
+"nombre": "Metodología de la Investigación Folklórica y Folklore Aplicado",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 192,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FOLKMUS",
+"nombre": "Folklore Musical",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TANGOLIT",
+"nombre": "Tango y Literatura",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPT1",
+"nombre": "Materia Optativa I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "TANGOMUS",
+"nombre": "Tango y Música",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPT2",
+"nombre": "Materia Optativa II",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "ARTECOL",
+"nombre": "Arte Colonial Iberoamericano",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PATART",
+"nombre": "Patrimonio Artesanal S. XVIII y XIX",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LINGAB",
+"nombre": "Lingüística Aborigen",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ARTESAN",
+"nombre": "Artesanías Tradicionales Argentinas",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PATTUR",
+"nombre": "Patrimonio, Turismo e Identidad",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TANGO",
+"nombre": "Tango",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TESINA",
+"nombre": "Taller de Tesina",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 456,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis"
+}
+]
+},
+"UNA|Licenciatura en Crítica de Artes": {
+"universidad": "UNA",
+"carrera": "Licenciatura en Crítica de Artes",
+"id": "UNA_lic_critica_artes",
+"unidad_academica": "Área Transdepartamental de Crítica de Artes",
+"plan": "Licenciatura en Crítica de Artes - R.CS 0041/14 (RM 503/16)",
+"duracion_cuatrimestres": 8,
+"carga_horaria_total": 2720,
+"modalidad": "presencial",
+"fuente": "https://criticadeartes.una.edu.ar/carreras/licenciatura-en-critica-de-artes_16590",
+"fuente_correlatividades_detalle": "https://criticadeartes.una.edu.ar/carreras/licenciatura-en-critica-de-artes_16590",
+"notas": "La carrera se cursa en 8 cuatrimestres con 4 asignaturas por cuatrimestre en los primeros 6 y 2 en los últimos 2, incluye un único Espacio Curricular Electivo en el 6º cuatrimestre, no menciona idiomas, y exige como requisito académico de ingreso el Curso Preuniversitario (PREU) de febrero 2027 con asistencia mínima del 75%. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "LA1",
+"nombre": "Lenguajes Artísticos",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HAV",
+"nombre": "Historia de las Artes Visuales",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TPEC1",
+"nombre": "Taller de Producción de Escritura Crítica y Curatorial 1",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "THD",
+"nombre": "Taller de Herramientas Digitales",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SYTC",
+"nombre": "Semiótica y Teoría de la Comunicación",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Cursada aprobada de al menos una asignatura del 1º cuatrimestre"
+},
+{
+"codigo": "ESPC",
+"nombre": "Estado, Sociedad y Procesos Culturales",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Cursada aprobada de al menos una asignatura del 1º cuatrimestre"
+},
+{
+"codigo": "MPC",
+"nombre": "Medios y Políticas de la Comunicación",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Cursada aprobada de al menos una asignatura del 1º cuatrimestre"
+},
+{
+"codigo": "HAM",
+"nombre": "Historia de las Artes Musicales",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Cursada aprobada de al menos una asignatura del 1º cuatrimestre"
+},
+{
+"codigo": "FIL",
+"nombre": "Filosofía",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "4 asignaturas aprobadas"
+},
+{
+"codigo": "HAD",
+"nombre": "Historia de las Artes Dramáticas",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "4 asignaturas aprobadas"
+},
+{
+"codigo": "HAMO",
+"nombre": "Historia de las Artes del Movimiento",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "4 asignaturas aprobadas"
+},
+{
+"codigo": "SEMG",
+"nombre": "Semiótica General",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"SYTC",
+"LA1"
+],
+"tipo": "obligatoria",
+"requisito": "4 asignaturas aprobadas y cursada aprobada de Semiótica y Teorías de la Comunicación y Lenguajes Artísticos"
+},
+{
+"codigo": "TEST",
+"nombre": "Teoría de los Estilos",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"SYTC",
+"SEMG"
+],
+"tipo": "obligatoria",
+"requisito": "4 asignaturas aprobadas, entre ellas Semiótica y Teorías de la Comunicación"
+},
+{
+"codigo": "EG",
+"nombre": "Estética General",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"FIL"
+],
+"tipo": "obligatoria",
+"requisito": "4 asignaturas aprobadas y cursada aprobada de Filosofía"
+},
+{
+"codigo": "MTI",
+"nombre": "Metodologías y Técnicas de la Investigación",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "4 asignaturas aprobadas"
+},
+{
+"codigo": "HAA",
+"nombre": "Historia de las Artes Audiovisuales",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "4 asignaturas aprobadas"
+},
+{
+"codigo": "SEMA",
+"nombre": "Semiótica de las Artes",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"SYTC",
+"SEMG"
+],
+"tipo": "obligatoria",
+"requisito": "8 asignaturas aprobadas, entre ellas Semiótica y Teorías de la Comunicación"
+},
+{
+"codigo": "TPEC2",
+"nombre": "Taller de Producción de Escritura Crítica y Curatorial 2",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"TPEC1"
+],
+"tipo": "obligatoria",
+"requisito": "8 asignaturas aprobadas, entre ellas Taller de Producción de Escritura Crítica y Curatorial 1"
+},
+{
+"codigo": "TPCMA",
+"nombre": "Taller de Producción Crítica para Medios Audiovisuales",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "8 asignaturas aprobadas"
+},
+{
+"codigo": "ASC",
+"nombre": "Arte, Sociedad y Crítica",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"EG"
+],
+"tipo": "obligatoria",
+"requisito": "8 asignaturas aprobadas y cursada aprobada de Estética General"
+},
+{
+"codigo": "TDPDA",
+"nombre": "Taller de Diseño y Planificación de la Difusión Artística",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"TPEC2"
+],
+"tipo": "obligatoria",
+"requisito": "8 asignaturas aprobadas, entre ellas Taller de Producción de Escritura Crítica y Curatorial 2"
+},
+{
+"codigo": "LFT",
+"nombre": "Literatura y Fenómenos Transpositivos",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "8 asignaturas aprobadas"
+},
+{
+"codigo": "TPCE",
+"nombre": "Taller de Producción Crítica Especializada",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"TPEC2",
+"MTI",
+"SEMG"
+],
+"tipo": "obligatoria",
+"requisito": "14 asignaturas aprobadas, entre ellas Taller de Producción de Escritura Crítica y Curatorial 2, Metodologías y Técnicas de la Investigación y Semiótica General"
+},
+{
+"codigo": "ECE",
+"nombre": "Espacio Curricular Electivo",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "8 asignaturas aprobadas"
+},
+{
+"codigo": "SEM",
+"nombre": "Seminario (del lenguaje específico)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"HAV",
+"HAM",
+"HAA",
+"HAD",
+"HAMO"
+],
+"tipo": "obligatoria",
+"requisito": "18 asignaturas aprobadas, entre ellas las cinco asignaturas de Historia de las Artes"
+},
+{
+"codigo": "PG1",
+"nombre": "Proyecto de Graduación I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis",
+"requisito": "18 asignaturas aprobadas"
+},
+{
+"codigo": "CEE",
+"nombre": "Crítica y Estética Especializada (del lenguaje específico)",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"TPCE"
+],
+"tipo": "obligatoria",
+"requisito": "20 asignaturas aprobadas, entre ellas Taller de Producción Crítica Especializada"
+},
+{
+"codigo": "PG2",
+"nombre": "Proyecto de Graduación II",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"PG1"
+],
+"tipo": "tesis",
+"requisito": "19 asignaturas aprobadas, entre ellas Proyecto de Graduación I"
+}
+]
+},
+"UNA|Licenciatura en Música con orientación en Instrumento": {
+"universidad": "UNA",
+"carrera": "Licenciatura en Música con orientación en Instrumento",
+"id": "UNA_lic_instrumento",
+"unidad_academica": "Departamento de Artes Musicales y Sonoras",
+"plan": "Res. CS UNA 0024/2017 (Anexo I, Licenciatura en Música con orientación en Instrumento)",
+"titulo_intermedio": "Intérprete del instrumento respectivo (pregrado, 3 años, 1.792 h reloj)",
+"duracion_cuatrimestres": 10,
+"carga_horaria_total": 2720,
+"modalidad": "presencial",
+"fuente": "https://musicalesysonoras.una.edu.ar/carreras/-licenciatura-en-musica-con-orientacion-en-instrumento_18616",
+"fuente_correlatividades_detalle": "http://assets.una.edu.ar/files/file/rectorado/carreras/rcs-0024-17-lic-interp-musica-instrumento.pdf",
+"notas": "Carrera de 5 años (2.720 h reloj según la resolución; la página web indica 2.936 h) con título intermedio de Intérprete a los 3 años; el ingreso exige las condiciones de la LES y el CINO, las asignaturas son anuales o cuatrimestrales (la resolución no fija el cuatrimestre, así que la ubicación de las cuatrimestrales es inferida), 5º año incluye 128 h de Asignaturas Optativas aprobadas anualmente por el Consejo Departamental, la titulación exige un concierto público y un trabajo final escrito, la Tabla IV articula con las Licenciaturas en Canto, Composición, Dirección Orquestal y Dirección Coral en Acústica, Armonía I-III, Morfología I-II, Historia de la Música Occidental I-II, Contrapunto I-II, Práctica Coral, Teoría Musical, Teclado I, Historia argentina y latinoamericana, Legislación, Sociología, Filosofía del Arte, Estética, Semiótica y Metodología, y el PDF de correlatividades no pudo leerse (error de servidor), por lo que las correlativas son las de la resolución. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "1063",
+"nombre": "Interpretación Instrumental I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1064",
+"nombre": "Música de Cámara I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1044",
+"nombre": "Teclado I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1046",
+"nombre": "Práctica Coral",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1003",
+"nombre": "Armonía I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1004",
+"nombre": "Morfología I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1045",
+"nombre": "Teoría Musical y Entrenamiento Auditivo",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1005",
+"nombre": "Historia de la Música Occidental I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1065",
+"nombre": "Interpretación Instrumental II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"1063"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1066",
+"nombre": "Música de Cámara II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"1064"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1002",
+"nombre": "Acústica Musical",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1010",
+"nombre": "Armonía II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1003"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1011",
+"nombre": "Morfología II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1004"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1012",
+"nombre": "Contrapunto I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1045"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1013",
+"nombre": "Historia de la Música Occidental II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1005"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1067",
+"nombre": "Interpretación Instrumental III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"1065"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1068",
+"nombre": "Música de Cámara III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"1066"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1069",
+"nombre": "Orquesta/Ensamble/Acompañamiento al Teclado",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1065"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1056",
+"nombre": "Armonía III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1010"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1019",
+"nombre": "Contrapunto II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1012",
+"1003"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1020",
+"nombre": "Historia de la Música Argentina",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1005"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1021",
+"nombre": "Historia de la Música Latinoamericana",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1005"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1070",
+"nombre": "Interpretación Instrumental IV",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"1067"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1071",
+"nombre": "Música de Cámara IV",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"1068"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1061",
+"nombre": "Interpretación de la Música de los Siglos XX y XXI",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1067"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1028",
+"nombre": "Legislación de lo Artístico Musical",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1029",
+"nombre": "Sociología de la Cultura",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1005",
+"1013"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1030",
+"nombre": "Filosofía del Arte",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1005",
+"1013"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1072",
+"nombre": "Interpretación Instrumental V - Proyecto de Graduación",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"1070"
+],
+"tipo": "tesis"
+},
+{
+"codigo": "1073",
+"nombre": "Música de Cámara V",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"1071"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1035",
+"nombre": "Estética de la Música",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1030",
+"1029"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPT",
+"nombre": "Asignaturas Optativas",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Trayecto electivo con asignaturas aprobadas anualmente por el Consejo Departamental"
+},
+{
+"codigo": "1036",
+"nombre": "Semiótica de la Música",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1030",
+"1029"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1037",
+"nombre": "Metodología de la Investigación Musical",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1035",
+"1028"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1041",
+"nombre": "Taller de Trabajo Final",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1037"
+],
+"tipo": "tesis"
+}
+]
+},
+"UNA|Licenciatura en Escenografía": {
+"universidad": "UNA",
+"carrera": "Licenciatura en Escenografía",
+"id": "UNA_lic_escenografia",
+"unidad_academica": "Departamento de Artes Visuales",
+"plan": "Licenciatura en Escenografía, Res. CS Nº0014/2016 (Anexo I), RM 980/2018",
+"duracion_cuatrimestres": 9,
+"carga_horaria_total": 3024,
+"modalidad": "presencial",
+"fuente": "https://visuales.una.edu.ar/carreras/licenciatura-en-escenografia_16595",
+"fuente_correlatividades_detalle": "https://visuales.una.edu.ar/carreras/licenciatura-en-escenografia_16595",
+"notas": "El plan se leyó de la tabla de la propia página, porque el texto extraído no mostró las URLs de los PDF \"descargar\" (Res. CS Nº0014/2016, Anexo I, RM 980/2018), así que no pude abrir esos PDF; no se listan electivas ni curso de ingreso o CINO, los números 1º a 9º se tomaron como cuatrimestres (4 años y medio), las asignaturas de régimen A (CN11 y CN42) son anuales, y las correlativas abreviadas \"CN n\" se asignaron por inferencia a \"CN n1\". Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "361",
+"nombre": "Oficio y Técnicas de las Artes Visuales I. Pintura",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "371",
+"nombre": "Oficio y Técnicas de las Artes Visuales I. Dibujo",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "491",
+"nombre": "Oficio y Técnicas de las Artes Visuales I. Escenografía",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "511",
+"nombre": "Lenguaje Visual I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CN11",
+"nombre": "Dibujo. Sistemas de Representación I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "611",
+"nombre": "Fundamentos Teóricos de la Producción Artística",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "3551",
+"nombre": "Psicología General",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CN21",
+"nombre": "Historia de las Artes Visuales I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "451",
+"nombre": "Oficio y Técnicas de las Artes Visuales I. Grabado y Arte Impreso",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "421",
+"nombre": "Oficio y Técnicas de las Artes Visuales I. Escultura",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "501",
+"nombre": "Oficio y Técnicas de las Artes Visuales I. Digitalización de Imágenes",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "481",
+"nombre": "Oficio y Técnicas de las Artes Visuales I. Cerámica",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "521",
+"nombre": "Lenguaje Visual II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"511"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CN31",
+"nombre": "Historia de las Artes Visuales II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"CN21"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "4361",
+"nombre": "Comunicación y Medios",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"611"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "232",
+"nombre": "Luminotecnia Teatral I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"361",
+"371",
+"451",
+"481",
+"421",
+"501",
+"491",
+"511",
+"CN11"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "3802",
+"nombre": "Escenotecnia I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"361",
+"371",
+"451",
+"481",
+"421",
+"501",
+"491",
+"511",
+"CN11"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "3162",
+"nombre": "Maquillaje",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"361",
+"371",
+"451",
+"481",
+"421",
+"501",
+"491",
+"511",
+"CN11"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "3632",
+"nombre": "Filosofía",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CN42",
+"nombre": "Dibujo. Sistemas de Representación 2",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"CN11"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5042",
+"nombre": "Taller Proyectual Escenografía Teatral I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"361",
+"371",
+"451",
+"481",
+"421",
+"501",
+"491",
+"511",
+"CN11",
+"CN21",
+"611"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CN72",
+"nombre": "Historia de las Artes Visuales III",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"CN31"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5222",
+"nombre": "Historia del Teatro y Análisis de Texto I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5202",
+"nombre": "Luminotecnia Teatral II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"232"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "4772",
+"nombre": "Escenotecnia II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"3802"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "4992",
+"nombre": "Taller Proyectual Escenografía Audiovisual I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"361",
+"371",
+"451",
+"481",
+"421",
+"501",
+"491",
+"511",
+"CN11",
+"CN21",
+"611"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "3172",
+"nombre": "Maquillaje y Caracterización I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"3162"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5102",
+"nombre": "Vestuario",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"361",
+"371",
+"451",
+"481",
+"421",
+"501",
+"491",
+"511",
+"CN11"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "532",
+"nombre": "Lenguaje Visual III",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"521"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CN92",
+"nombre": "Historia de las Artes Visuales IV",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"CN72"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5252",
+"nombre": "Historia del Teatro y Análisis de Texto II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"5222"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5053",
+"nombre": "Taller Proyectual Escenografía Teatral II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"5042",
+"521",
+"CN31",
+"3632",
+"4361"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5213",
+"nombre": "Luminotecnia Teatral III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"5202"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5073",
+"nombre": "Maquillaje y Caracterización II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"3172"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5113",
+"nombre": "Vestuario II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"5102"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1303",
+"nombre": "Lenguaje Visual IV",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"532"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CN123",
+"nombre": "Historia de las Artes Visuales V",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"CN92"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "4813",
+"nombre": "Semiótica",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"4361"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5273",
+"nombre": "Historia del Teatro y Análisis de Texto III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"5252"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5083",
+"nombre": "Maquillaje y Caracterización III",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"5073"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5123",
+"nombre": "Vestuario III",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"5113"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5003",
+"nombre": "Taller Proyectual Escenografía Audiovisual II",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"4992",
+"521",
+"CN31",
+"3632",
+"4361"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "3643",
+"nombre": "Lenguaje Visual V",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"1303"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CN133",
+"nombre": "Estética",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"3632"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5473",
+"nombre": "Historia del Teatro y Análisis de Texto IV",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"5273"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5824",
+"nombre": "Taller de Realización I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"5053",
+"5003",
+"232",
+"3802",
+"3162",
+"5102",
+"532",
+"CN42",
+"CN72",
+"5222",
+"4813"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "6374",
+"nombre": "Metodología de la investigación",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"4361"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5094",
+"nombre": "Maquillaje y Caracterización IV",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"5083"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5064",
+"nombre": "Taller Proyectual Escenografía Teatral III",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"5053",
+"232",
+"3802",
+"3162",
+"5102",
+"532",
+"CN42",
+"CN72",
+"5222",
+"4813"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5014",
+"nombre": "Taller Proyectual Escenografía Audiovisual III",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"5003",
+"232",
+"3802",
+"3162",
+"5102",
+"532",
+"CN42",
+"CN72",
+"5222",
+"4813"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "4864",
+"nombre": "Lenguaje Visual VI",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"3643"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5294",
+"nombre": "Historia del Teatro y Análisis de Texto V",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"5473"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "6814",
+"nombre": "Taller Imagen 2D",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"5073",
+"5123"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5904",
+"nombre": "Organización, Producción y Comercialización de Eventos Culturales y Artísticos",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"4813"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "4874",
+"nombre": "Lenguaje Visual VII",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"4864"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5674",
+"nombre": "Taller Proyectual Escenografía Teatral IV",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"5064",
+"5202",
+"4772",
+"3172",
+"5113",
+"1303",
+"CN92",
+"5252",
+"CN133"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5024",
+"nombre": "Taller Proyectual Escenografía Audiovisual IV",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"5014",
+"5202",
+"4772",
+"3172",
+"5113",
+"1303",
+"CN92",
+"5252",
+"CN133"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "6104",
+"nombre": "Taller de Realización II",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"5824",
+"5064",
+"5014",
+"5202",
+"4772",
+"3172",
+"5113",
+"1303",
+"CN92",
+"5252",
+"CN133"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "6824",
+"nombre": "Taller Imagen 3D",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"6814"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5914",
+"nombre": "Idioma I",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "6115",
+"nombre": "Taller de Realización III",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"6104",
+"5024",
+"5674",
+"5213",
+"5073",
+"5123",
+"3643",
+"CN123",
+"5273"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5095",
+"nombre": "Taller Proyectual Escenografía Teatral V",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"5674",
+"5213",
+"5073",
+"5123",
+"3643",
+"CN123",
+"5273"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5035",
+"nombre": "Taller Proyectual Escenografía Audiovisual V",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"5024",
+"5213",
+"5073",
+"5123",
+"3643",
+"CN123",
+"5273"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5925",
+"nombre": "Idioma II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"5914"
+],
+"tipo": "obligatoria"
+}
+]
+},
+"UNA|Licenciatura en Dirección Escénica": {
+"universidad": "UNA",
+"carrera": "Licenciatura en Dirección Escénica",
+"id": "UNA_lic_direccion_escenica",
+"unidad_academica": "Departamento de Artes Dramáticas",
+"plan": "Licenciatura en Dirección Escénica (plan rcs-0033-12 según nombre del PDF; Resolución Ministerial Nº 1443/2015)",
+"titulo_intermedio": "Director/a/e Teatral",
+"duracion_cuatrimestres": 10,
+"carga_horaria_total": 2976,
+"modalidad": "presencial",
+"fuente": "https://dramaticas.una.edu.ar/carreras/licenciatura-en-direccion-escenica_16592",
+"fuente_correlatividades_detalle": "https://dramaticas.una.edu.ar/carreras/licenciatura-en-direccion-escenica_16592",
+"notas": "La página indica título intermedio de Director/a/e Teatral tras el 3º año (1984 h) y título final tras el 5º año (2976 h totales), pero no da horas, créditos ni correlatividades por materia; el PDF del plan (rcs-0033-12) devolvió error de servidor SERVER_ERROR y no se leyó, y no se encontró ningún PDF de correlatividades enlazado en la página, por lo que los cuatrimestres son una distribución de años y las optativas son slots D.1 (3º y 4º año) y D.2 (5º año), y el ingreso requiere cursar el CINO de la Licenciatura en Dirección Escénica. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "DT1",
+"nombre": "Dirección Teatral I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HSMC",
+"nombre": "Historia Social Moderna y Contemporánea",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SEMG",
+"nombre": "Semiótica General",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PCV",
+"nombre": "Percepción y Composición Visual",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SEMT",
+"nombre": "Semiótica del Teatro",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ESCE",
+"nombre": "Escenotecnia",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HSA",
+"nombre": "Historia Social del Arte",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DT2",
+"nombre": "Dirección Teatral II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HTCO",
+"nombre": "Historia del Teatro Clásico (Oriente y Occidente)",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ILM",
+"nombre": "Introducción al Lenguaje Musical",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ILUM",
+"nombre": "Introducción a la Luminotecnia",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HTMC",
+"nombre": "Historia del Teatro Moderno y Contemporáneo",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FEC",
+"nombre": "Problemas de Filosofía y Estética contemporáneas",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ESPE",
+"nombre": "Espacio escénico",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DT3",
+"nombre": "Dirección Teatral III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HTAR",
+"nombre": "Historia del Teatro Argentino",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DSPE",
+"nombre": "Dispositivos sonoros en la Puesta en Escena",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ESCP",
+"nombre": "Escenoplástica",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPD1",
+"nombre": "Optativa D.1.",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "ATT1",
+"nombre": "Análisis del Texto Teatral I",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PTL",
+"nombre": "Panorama del Teatro Latinoamericano",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DRA1",
+"nombre": "Dramaturgia I",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DT4",
+"nombre": "Dirección Teatral IV",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TCDT4",
+"nombre": "Trabajo de campo Dirección Teatral IV",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LTAE",
+"nombre": "Laboratorio de tecnología aplicada a la escena",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ATT2",
+"nombre": "Análisis del Texto Teatral II",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "METI",
+"nombre": "Metodología de la Investigación",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPD1B",
+"nombre": "Optativa D.1.",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "TEAT",
+"nombre": "Teorías Teatrales",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DRA2",
+"nombre": "Dramaturgia II",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IDI1",
+"nombre": "Idioma (nivel I)",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPD2",
+"nombre": "Optativa D.2.",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "IDI2",
+"nombre": "Idioma (nivel II)",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PGRA",
+"nombre": "Proyecto de Graduación",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis"
+},
+{
+"codigo": "TTES",
+"nombre": "Taller de Tesis",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis"
+},
+{
+"codigo": "IDI3",
+"nombre": "Idioma (nivel III)",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+}
+]
+},
+"UNA|Licenciatura en Diseño de Iluminación de Espectáculos": {
+"universidad": "UNA",
+"carrera": "Licenciatura en Diseño de Iluminación de Espectáculos",
+"id": "UNA_lic_iluminacion",
+"unidad_academica": "Departamento de Artes Dramáticas",
+"plan": "Licenciatura en Diseño de Iluminación de Espectáculos, Resolución CS Nº 0180/2025 (Anexo, aprobada 18/12/2025, reemplaza el plan de 2008)",
+"titulo_intermedio": "Técnico/a en Iluminación de Espectáculos (1960 horas, 3 años)",
+"duracion_cuatrimestres": 9,
+"carga_horaria_total": 2504,
+"modalidad": "presencial",
+"fuente": "https://dramaticas.una.edu.ar/carreras/licenciatura-en-diseno-de-iluminacion-de-espectaculos_16593",
+"fuente_correlatividades_detalle": "http://assets.una.edu.ar/files/file/rectorado/carreras/rcs-180-2025-readecuacion-del-plan-de-estudios-lic-en-dise%C3%B1o-de-iluminacion-de-espectaculos.pdf",
+"notas": "El ingreso exige los requisitos de la Ley 24.521 y las actividades de nivelación del Departamento, y el CINO (Seminario Estado, Sociedad y Universidad y Seminario de Lectura y Análisis de Textos, ambos trimestrales) está incorporado al plan pero excluido de esta lista; las optativas y electivas de formación integral son opciones entre materias (aquí tipo optativa), el egreso exige además un Trabajo Final Integrador, y las correlatividades no figuran en el PDF del plan (el page indica \"Próximamente\"), por lo que la columna correlativas queda vacía. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "ELEC",
+"nombre": "Electrotecnia",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FLUZ",
+"nombre": "Física de la luz",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DIB1",
+"nombre": "Dibujo - Sistema de Representación I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SEMG",
+"nombre": "Semiótica General",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "INTL",
+"nombre": "Introducción a la Luminotecnia",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SEGI",
+"nombre": "Seguridad en iluminación",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LCE",
+"nombre": "Luz y composición del espacio",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DIB2",
+"nombre": "Dibujo - Sistema de Representación II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ESC",
+"nombre": "Escenotecnia",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PCV",
+"nombre": "Percepción y Composición Visual",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TP1",
+"nombre": "Taller Proyectual I (anual)",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LT1",
+"nombre": "Luminotecnia Teatral I (Sistemas Lumínicos)",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LTD1",
+"nombre": "Léxico Técnico y Documentación Gráfica I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PAV",
+"nombre": "Panorama de las Artes Visuales",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HTC",
+"nombre": "Historia del Teatro Clásico (Oriente y Occidente)",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MCV",
+"nombre": "Maquillaje, Caracterización y Vestuario",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LT2",
+"nombre": "Luminotecnia Teatral II (Sistemas Lumínicos)",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LTD2",
+"nombre": "Léxico Técnico y Documentación Gráfica II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SMON",
+"nombre": "Sistemas de Montaje",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EFH",
+"nombre": "Electiva Formación Integral (Historia): Historia del Teatro Moderno y Contemporáneo o Panorama del Teatro Latinoamericano",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "HIEE",
+"nombre": "Historia de la Iluminación Escénica y del Espacio Teatral",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TP2",
+"nombre": "Taller Proyectual II (anual)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LT3",
+"nombre": "Luminotecnia Teatral III (Sistemas de control)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ELPL",
+"nombre": "El Lenguaje Plástico de la Luz",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HTA",
+"nombre": "Historia del Teatro Argentino",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPT1",
+"nombre": "Materia / Seminario / Taller Optativo",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "PGT",
+"nombre": "Producción y Gestión Teatral",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EE",
+"nombre": "Espacio escénico",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPT2",
+"nombre": "Materia / Seminario / Taller Optativo",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "EFA",
+"nombre": "Electiva Formación Integral (Análisis): Análisis del Texto Teatral I o Semiótica del Teatro",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "EFT",
+"nombre": "Electiva Formación Integral (Teoría y estética): Problemas de Filosofía y Estética contemporáneas o Teorías Teatrales",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "TP3",
+"nombre": "Taller Proyectual III (anual)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ITD",
+"nombre": "Iluminación en Teatro de Danza",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ITP",
+"nombre": "Iluminación en Teatro de Prosa",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPT3",
+"nombre": "Materia / Seminario / Taller Optativo",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "ITM",
+"nombre": "Iluminación en Teatro Musical",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IEP",
+"nombre": "Iluminación en Eventos Performáticos",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MI",
+"nombre": "Metodología de la Investigación",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PG",
+"nombre": "Proyecto de Graduación",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis"
+},
+{
+"codigo": "TFI",
+"nombre": "Taller de Trabajo Final Integrador",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis"
+}
+]
+},
+"UNA|Licenciatura en Actuación": {
+"universidad": "UNA",
+"carrera": "Licenciatura en Actuación",
+"id": "UNA_lic_actuacion",
+"unidad_academica": "Departamento de Artes Dramáticas",
+"plan": "Licenciatura en Actuación, RCS N° 0001/2014 (año según nombre de archivo)",
+"titulo_intermedio": "Actor/Actriz (pregrado, 3 años, 2208 hs)",
+"duracion_cuatrimestres": 10,
+"carga_horaria_total": 3488,
+"modalidad": "presencial",
+"fuente": "https://dramaticas.una.edu.ar/carreras/licenciatura-en-actuacion_16591",
+"fuente_correlatividades_detalle": "https://assets.una.edu.ar/files/file/rectorado/carreras/rcs-0001-2014-lic-actuacion-actor-actriz.pdf",
+"notas": "El CINO (Ciclo Introductorio de Nivelación y Orientación) y el Curso Pre-Universitario son requisitos de ingreso no incluidos aquí; el PDF da 3488 hs de grado y 2208 hs de pregrado mientras la web da 3704 y 2424; las horas de 684 son ilegibles; Metodología de la Investigación figura en 5º año en el PDF y en 4º en la web; las correlatividades no se pudieron leer (error de servidor en dos intentos), así que la columna correlativas queda vacía; 680 exige elegir 2 electivas cuatrimestrales, 682 y 685 son electivas de Área 2 y Área 1, no se mencionan idiomas en lo leído, y el cuatrimestre de las materias cuatrimestrales es un reparto por año (la fuente no lo indica); la Tesina (cód. 398) y el Proyecto Espectacular de Graduación son requisitos de grado. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "30",
+"nombre": "Actuación 1",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 288,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "33",
+"nombre": "Entrenamiento Corporal del Actor 1",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "667",
+"nombre": "Entrenamiento Vocal del Actor 1",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "668",
+"nombre": "Rítmica Musical 1",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "620",
+"nombre": "Historia Social Moderna y Contemporánea",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "379",
+"nombre": "Semiótica General",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "623",
+"nombre": "Historia Social del Arte",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "385",
+"nombre": "Semiótica del Teatro",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "284",
+"nombre": "Actuación II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 288,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "276",
+"nombre": "Entrenamiento Corporal del Actor II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "669",
+"nombre": "Entrenamiento Vocal del Actor II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "670",
+"nombre": "Rítmica Musical II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "622",
+"nombre": "Escenotecnia",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "624",
+"nombre": "Historia del Teatro Clásico (Oriente y Occidente)",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "626",
+"nombre": "Historia del Teatro Moderno y Contemporáneo",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "629",
+"nombre": "Historia del Teatro Argentino",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "285",
+"nombre": "Actuación III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 288,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "671",
+"nombre": "Taller de Entrenamiento Corporal del Actor (A)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "672",
+"nombre": "Taller de Entrenamiento Corporal del Actor (B)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "675",
+"nombre": "Taller de Entrenamiento Vocal del Actor (A)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "676",
+"nombre": "Taller de Entrenamiento Vocal del Actor (B)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "679",
+"nombre": "Taller de Maquillaje",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "680",
+"nombre": "Área 1: Conocimiento técnico-expresivo (Seminarios, Talleres y Prácticas de laboratorio)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "slot 1 de 2: elegir asignaturas cuatrimestrales de oferta práctica, respetando correlatividad y carga horaria"
+},
+{
+"codigo": "680B",
+"nombre": "Área 1: Conocimiento técnico-expresivo (Seminarios, Talleres y Prácticas de laboratorio)",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "slot 2 de 2 (mismo grupo que el slot 1)"
+},
+{
+"codigo": "681",
+"nombre": "Actuación frente a Cámara",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "632",
+"nombre": "Análisis del Texto Teatral I",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "627",
+"nombre": "Problemas de Filosofía y Estética Contemporáneas",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "501",
+"nombre": "Panorama del Teatro Latinoamericano",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "286",
+"nombre": "Actuación IV",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 288,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "673",
+"nombre": "Taller de Entrenamiento Corporal del Actor (C)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "tras aprobar la formación básica (Entrenamiento Corporal del Actor I y II); disciplina libre según oferta"
+},
+{
+"codigo": "674",
+"nombre": "Taller de Entrenamiento Corporal del Actor (D)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "tras aprobar la formación básica (Entrenamiento Corporal del Actor I y II); disciplina libre según oferta"
+},
+{
+"codigo": "677",
+"nombre": "Taller de Entrenamiento Vocal del Actor (C)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "tras aprobar la formación básica (Entrenamiento Corporal del Actor I y II); disciplina libre según oferta"
+},
+{
+"codigo": "678",
+"nombre": "Taller de Entrenamiento Vocal del Actor (D)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "tras aprobar la formación básica (Entrenamiento Corporal del Actor I y II); disciplina libre según oferta"
+},
+{
+"codigo": "682",
+"nombre": "Área 2: Teoría e Historia de las Artes (Materias y Seminarios)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "electiva de oferta de Área 2"
+},
+{
+"codigo": "685",
+"nombre": "Área 1: Conocimiento técnico-expresivo (Seminarios, Talleres y Prácticas de laboratorio)",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "electiva de oferta práctica de Área 1"
+},
+{
+"codigo": "263",
+"nombre": "Análisis del Texto Teatral II",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "636",
+"nombre": "Teorías Teatrales",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "683",
+"nombre": "Dramaturgia",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "684",
+"nombre": "Producción y Gestión Teatral",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "537",
+"nombre": "Proyecto de Graduación",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 480,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis"
+},
+{
+"codigo": "383",
+"nombre": "Metodología de la Investigación",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "551",
+"nombre": "Taller de Tesis",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis"
+}
+]
+},
+"UNA|Licenciatura en Administración y Gestión Universitaria": {
+"universidad": "UNA",
+"carrera": "Licenciatura en Administración y Gestión Universitaria",
+"id": "UNA_lic_admin_gestion_univ",
+"unidad_academica": "Rectorado",
+"plan": "Licenciatura en Administración y Gestión Universitaria, Resolución CS 077/17 (anexo; número según nombre del PDF)",
+"titulo_intermedio": "Técnico/a en Administración y Gestión Universitaria",
+"duracion_cuatrimestres": 10,
+"carga_horaria_total": 2684,
+"modalidad": "presencial",
+"fuente": "https://una.edu.ar/carreras/licenciatura-en-administracion-y-gestion-universitaria_19471",
+"fuente_correlatividades_detalle": "https://assets.una.edu.ar/files/file/rectorado/2018/2018-re-res-077-17%20-lic-administracion-y-gestion-universitaria.pdf",
+"notas": "Modalidad presencial, con pregrado de Técnico (3 años, 1616 h) y grado de Licenciado/a en Gestión Universitaria (5 años, 2684 h según la tabla del anexo, aunque su texto dice 2712 h); el ingreso remite a la LES y al convenio UNA-FATUN sin detallar requisitos, y los cuatrimestres se infirieron de la asignación por año (2 por año, 3 a 4 materias cada uno) porque el anexo solo indica año y régimen cuatrimestral. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "TALLER",
+"nombre": "Taller de Técnicas de estudio y comunicación",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IEO",
+"nombre": "Introducción al Estudio de las Organizaciones",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"TALLER"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DER",
+"nombre": "Elementos de Derecho",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"TALLER"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TCUANT",
+"nombre": "Técnicas cuantitativas",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"TALLER"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HUNI",
+"nombre": "Historia de la Universidad",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"TALLER"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ESU",
+"nombre": "Estado, Sociedad y Universidad",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"TALLER"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IEA",
+"nombre": "Introducción a la Economía Argentina",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"TALLER"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ESTAD",
+"nombre": "Estadística Aplicada",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"TCUANT"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HIEART",
+"nombre": "Historia de las Instituciones de Educación Artística en la Argentina",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"HUNI"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EOCI",
+"nombre": "Estructuras de Organización y Control Interno",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"IEO"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ECCU",
+"nombre": "Elementos de Contabilidad y Costos Universitarios",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"TCUANT"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LU1",
+"nombre": "Legislación Universitaria I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"DER"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OU",
+"nombre": "Organizaciones Universitarias",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"IEO",
+"ESU"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LU2",
+"nombre": "Legislación Universitaria II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"DER"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ADMU",
+"nombre": "Administración Universitaria",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"ECCU",
+"LU1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "POLC",
+"nombre": "Políticas Culturales",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"ESU"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SINF",
+"nombre": "Sistemas de Información",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"IEO"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GRH",
+"nombre": "Gestión de Recursos Humanos",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"OU"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EINF",
+"nombre": "Elementos de Informática",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"TALLER"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LE1",
+"nombre": "Lengua Extranjera I",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"TALLER"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SEG",
+"nombre": "Taller de Seguridad e Higiene Laboral y Ambiental",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPT1",
+"nombre": "Optativa",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "PAS",
+"nombre": "Pasantía",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 192,
+"creditos": null,
+"correlativas": [
+"EOCI",
+"ECCU",
+"LU1"
+],
+"tipo": "pps"
+},
+{
+"codigo": "FIN",
+"nombre": "Finanzas y Financiamiento Universitario",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"LU2",
+"ADMU"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IAGU",
+"nombre": "Informática aplicada a la Gestión Universitaria",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"SINF",
+"ADMU"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "METO",
+"nombre": "Metodología de la investigación",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"ESTAD",
+"PAS"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PUC",
+"nombre": "Políticas Universitarias Comparadas",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"OU"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PLAN",
+"nombre": "Planeamiento Estratégico",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"ADMU"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GU",
+"nombre": "Gestión Universitaria",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"GRH"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FEP",
+"nombre": "Formulación y Evaluación de Proyectos",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"PUC",
+"PLAN",
+"GU"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LCGP",
+"nombre": "Legislación cultural y gestión patrimonial",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"LU2",
+"POLC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EVAC",
+"nombre": "Evaluación y acreditación en la universidad",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"PUC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPT2",
+"nombre": "Optativa",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "LE2",
+"nombre": "Lengua extranjera II",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"LE1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SEMT",
+"nombre": "Seminario de Tesis",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"PLAN",
+"GU"
+],
+"tipo": "tesis"
+},
+{
+"codigo": "TFI",
+"nombre": "Trabajo Final Integrador",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 300,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis",
+"requisito": "Todas las asignaturas"
+}
+]
+},
+"UNA|Licenciatura en Artes Visuales orientación Artes del Fuego": {
+"universidad": "UNA",
+"carrera": "Licenciatura en Artes Visuales orientación Artes del Fuego",
+"id": "UNA_lic_artes_fuego",
+"unidad_academica": "Departamento de Artes Visuales",
+"plan": "Res. CS 0015/2016 Anexo VI - Licenciatura en Artes Visuales orientación Artes del Fuego",
+"titulo_intermedio": "Técnico/a en Cerámica (2160 h, 2½ años)",
+"duracion_cuatrimestres": 8,
+"carga_horaria_total": 3152,
+"modalidad": "presencial",
+"fuente": "https://visuales.una.edu.ar/carreras/licenciatura-en-artes-visuales-orientacion-artes-del-fuego_19745",
+"fuente_correlatividades_detalle": "http://assets.una.edu.ar/files/file/rectorado/2018/carreras/2016-re-res-cs-0015-2016-anexo-6-artes-del-fuego.pdf",
+"notas": "La carrera dura 4 años (8 cuatrimestres), el título intermedio exige haber aprobado todas las materias consignadas hasta el 5º cuatrimestre, solo Dibujo. Sistemas de Representación I es anual, no se publican créditos ni electivas u optativas, la graduación exige aprobar todas las asignaturas y el Proyecto de Graduación (código 668), el ingreso exige nivel medio y el Curso Pre Universitario (CPU) de la UNA (el anexo no menciona CINO), y la página web difiere del PDF en varias correlativas (p. ej. 387, 605), por lo que aquí se usan las del PDF. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "48",
+"nombre": "Oficio y Técnicas de las Artes Visuales I. Cerámica",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "37",
+"nombre": "Oficio y Técnicas de las Artes Visuales I. Dibujo",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "45",
+"nombre": "Oficio y Técnicas de las Artes Visuales I. Grabado y Arte Impreso",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "51",
+"nombre": "Lenguaje Visual I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "54",
+"nombre": "Dibujo. Sistemas de Representación I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "61",
+"nombre": "Fundamentos Teóricos de la Producción Artística",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "57",
+"nombre": "Historia de las Artes Visuales I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "36",
+"nombre": "Oficio y Técnicas de las Artes Visuales I. Pintura",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "42",
+"nombre": "Oficio y Técnicas de las Artes Visuales I. Escultura",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "50",
+"nombre": "Oficio y Técnicas de las Artes Visuales I. Digitalización de Imágenes",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "49",
+"nombre": "Oficio y Técnicas de las Artes Visuales I. Escenografía",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "52",
+"nombre": "Lenguaje Visual II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"51"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "58",
+"nombre": "Historia de las Artes Visuales II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"57"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "436",
+"nombre": "Comunicación y Medios",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "484",
+"nombre": "Taller Cerámico II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"48",
+"37",
+"45",
+"51",
+"54",
+"61",
+"57"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "387",
+"nombre": "Ciencias Aplicadas a las Artes del Fuego I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"37",
+"51",
+"48"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "432",
+"nombre": "Diseño Producción y Serialización I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"48",
+"37",
+"45",
+"51",
+"54",
+"61",
+"57"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "498",
+"nombre": "Dibujo. Artes del Fuego II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"54"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "363",
+"nombre": "Filosofía",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"61"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "27",
+"nombre": "Historia de la Cultura I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "59",
+"nombre": "Historia de las Artes Visuales III",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"58"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "551",
+"nombre": "Taller Cerámico III",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"484"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "494",
+"nombre": "Ciencias Aplicadas a las Artes del Fuego II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"387"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "595",
+"nombre": "Dibujo. Artes del Fuego III",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"498"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "553",
+"nombre": "Lenguaje Visual Artes del Fuego I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"52"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "593",
+"nombre": "Diseño Producción y Serialización II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"432",
+"52",
+"387",
+"58",
+"28",
+"436",
+"363"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "28",
+"nombre": "Historia de la Cultura II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"27"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "481",
+"nombre": "Semiótica",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"436"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "131",
+"nombre": "Historia de las Artes Visuales IV",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"59"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "552",
+"nombre": "Taller Cerámico IV",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"551"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "495",
+"nombre": "Ciencias Aplicadas a las Artes del Fuego III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"494"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "554",
+"nombre": "Lenguaje Visual Artes del Fuego II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"553"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "596",
+"nombre": "Dibujo Artes del Fuego IV",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"595"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "497",
+"nombre": "Diseño Producción y Serialización III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"593",
+"494",
+"498",
+"553",
+"59",
+"271",
+"481"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "271",
+"nombre": "Historia de la Cultura III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"28"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "450",
+"nombre": "Estética",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"363"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "597",
+"nombre": "Ciencias Aplicadas a las Artes del Fuego IV",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"495"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "275",
+"nombre": "Historia de la Cultura IV",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"271"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "132",
+"nombre": "Historia de las Artes Visuales V",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"131"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "607",
+"nombre": "Taller de Vidrio I",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"497"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "606",
+"nombre": "Taller de Esmaltado sobre Metales",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"497"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "603",
+"nombre": "Taller de Artes del Fuego I",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"497"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "590",
+"nombre": "Organización, Producción y Comercialización de Eventos Culturales y Artísticos",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"450"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "637",
+"nombre": "Metodología de la Investigación",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"481"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "598",
+"nombre": "Ciencias Aplicadas a las Artes del Fuego V",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"597"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "608",
+"nombre": "Taller de Vidrio II",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"607"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "604",
+"nombre": "Taller de Artes del Fuego II",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"603"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "601",
+"nombre": "Teoría e Historia de las Artes del Fuego I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"497"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "355",
+"nombre": "Psicología General",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "591",
+"nombre": "Idioma I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "605",
+"nombre": "Taller de Mosaico",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"497"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "602",
+"nombre": "Teoría e Historia de las Artes del Fuego II",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"601"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "592",
+"nombre": "Idioma II",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"591"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "668",
+"nombre": "Proyecto de Graduación",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis",
+"requisito": "Tener aprobadas todas las asignaturas del Plan; cuatrimestre y horas no indicados en la fuente, ubicado en 8 por convención"
+}
+]
+},
+"UNA|Licenciatura en Conservación-Restauración de Bienes Culturales": {
+"universidad": "UNA",
+"carrera": "Licenciatura en Conservación-Restauración de Bienes Culturales",
+"id": "UNA_lic_conservacion",
+"unidad_academica": "Departamento de Artes Visuales",
+"plan": "Licenciatura en Conservación-Restauración de Bienes Culturales / Res CS Nº 13/2016 (Anexo I)",
+"titulo_intermedio": "Técnico/a en Conservación-Restauración de Bienes Culturales (2432 h, 3 años)",
+"duracion_cuatrimestres": 8,
+"carga_horaria_total": 3056,
+"modalidad": "presencial",
+"fuente": "https://visuales.una.edu.ar/carreras/licenciatura-en-conservacion-restauracion-de-bienes-culturales_19742",
+"fuente_correlatividades_detalle": "http://assets.una.edu.ar/files/file/rectorado/2018/carreras/2016-re-res-cs-0013-2016-anexo-conservaci%C3%B3n.pdf",
+"notas": "Para ingresar se requiere secundario completo (excepción para mayores de 25 con evaluación) y aprobar el Curso Pre Universitario del Departamento de Artes Visuales, y el anexo no menciona el CINO; el plan tiene un único espacio electivo (cód. 683, elegir 1 de 38, 43 o 46) y el egreso exige aprobar todas las asignaturas más el Proyecto de Graduación (cód. 668). Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "67",
+"nombre": "Física, Química, Biología I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "587",
+"nombre": "Tecnología de los Materiales I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "62",
+"nombre": "Técnicas de la Conservación-Restauración I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "37",
+"nombre": "Oficio y Técnica de las Artes Visuales I. Dibujo",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "383",
+"nombre": "Prácticas de Laboratorio Física, Química, Biología I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "57",
+"nombre": "Historia de las Artes Visuales I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "66",
+"nombre": "Historia de la Restauración I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "64",
+"nombre": "Conservación Museológica",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "376",
+"nombre": "Física, Química, Biología II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"67"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "133",
+"nombre": "Tecnología de los Materiales II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"587"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "386",
+"nombre": "Técnicas Fotográficas",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "63",
+"nombre": "Técnicas de la Conservación-Restauración II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"62"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "40",
+"nombre": "Oficio y Técnica de las Artes Visuales II. Dibujo",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"37"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "51",
+"nombre": "Lenguaje Visual I",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "384",
+"nombre": "Prácticas de Laboratorio Física, Química, Biología II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"67",
+"383"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "58",
+"nombre": "Historia de las Artes Visuales II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"57"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "515",
+"nombre": "Historia de la Restauración II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"66"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "429",
+"nombre": "Física, Química, Biología III",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"376"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "594",
+"nombre": "Tecnología de los Materiales III",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"133"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "36",
+"nombre": "Oficio y Técnica de las Artes Visuales I. Pintura",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "41",
+"nombre": "Oficio y Técnica de las Artes Visuales III. Dibujo",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"40"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "52",
+"nombre": "Lenguaje Visual II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"51"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "433",
+"nombre": "Prácticas de Laboratorio Física, Química, Biología III",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"376",
+"384"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "59",
+"nombre": "Historia de las Artes Visuales III",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"58"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "549",
+"nombre": "Documentación y Metodología",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"386"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "54",
+"nombre": "Dibujo. Sistema de Representación I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "anual"
+},
+{
+"codigo": "514",
+"nombre": "Física, Química, Biología IV",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"429"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "45",
+"nombre": "Oficio y Técnica de las Artes Visuales I. Grabado y Arte Impreso",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "42",
+"nombre": "Oficio y Técnica de las Artes Visuales I. Escultura",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "53",
+"nombre": "Lenguaje Visual III",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"52"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "550",
+"nombre": "Prácticas de Laboratorio Física, Química, Biología IV",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"429",
+"433"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "581",
+"nombre": "Prácticas de Conservación-Restauración I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 144,
+"creditos": null,
+"correlativas": [
+"67",
+"383",
+"587",
+"62",
+"37",
+"36",
+"51",
+"64",
+"66",
+"57"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "434",
+"nombre": "Conservación Preventiva I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"67",
+"383",
+"587",
+"62",
+"37",
+"36",
+"51",
+"64",
+"66",
+"57"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "131",
+"nombre": "Historia de las Artes Visuales IV",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"59"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "48",
+"nombre": "Oficio y Técnica de las Artes Visuales I. Cerámica",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "50",
+"nombre": "Oficio y Técnica de las Artes Visuales I. Digitalización de Imágenes",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "617",
+"nombre": "Prácticas de Laboratorio Física, Química, Biología V",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"514",
+"550"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "619",
+"nombre": "Conservación-Restauración Pintura de Caballete y Mural",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"581",
+"434",
+"376",
+"384",
+"133",
+"63",
+"40",
+"42",
+"52",
+"515",
+"58"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "478",
+"nombre": "Conservación Preventiva II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"581",
+"434",
+"376",
+"384",
+"133",
+"63",
+"40",
+"42",
+"52",
+"515",
+"58"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "132",
+"nombre": "Historia de las Artes Visuales V",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"131"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "591",
+"nombre": "Idioma I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "683",
+"nombre": "Oficio y Técnica de las Artes Visuales II (elegir 1 de 38, 43, 46)",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"36",
+"42",
+"45"
+],
+"tipo": "optativa",
+"requisito": "Nivel I OTAV elegida"
+},
+{
+"codigo": "618",
+"nombre": "Prácticas de Laboratorio Física, Química, Biología VI",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"617"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "620",
+"nombre": "Conservación-Restauración de Documentos Gráficos y Papel",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"619",
+"386",
+"433",
+"41",
+"45",
+"581",
+"59"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "621",
+"nombre": "Conservación-Restauración de Escultura y Arqueología",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"619",
+"386",
+"433",
+"41",
+"45",
+"581",
+"59"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "622",
+"nombre": "Seguridad e Higiene",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"478"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "592",
+"nombre": "Idioma II",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"591"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "626",
+"nombre": "Procedimientos Pictóricos",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"550",
+"617",
+"132",
+"620",
+"621"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "624",
+"nombre": "Color y Retoque Pictórico I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"550",
+"617",
+"132",
+"620",
+"621"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "623",
+"nombre": "Conservación-Restauración de Materiales no Tradicionales",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"550",
+"617",
+"132",
+"620",
+"621"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "627",
+"nombre": "Conservación-Restauración de Pintura I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"550",
+"617",
+"132",
+"620",
+"621"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "642",
+"nombre": "Seminario La obra de Arte y su sentido Histórico Cultural Social",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "625",
+"nombre": "Color y Retoque Pictórico II",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"624"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "636",
+"nombre": "Depósito, Traslado y Exposición",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"623"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "628",
+"nombre": "Conservación-Restauración de Pintura II",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"627"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "647",
+"nombre": "Seminario de Gestión y Organización de Proyectos de Conservación-Restauración de Bienes Culturales",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"623",
+"549"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "632",
+"nombre": "Peritaje y Catalogación de Bienes Culturales",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"623"
+],
+"tipo": "obligatoria"
+}
+]
+},
+"UNA|Licenciatura en Folklore mención Instrumentos Criollos": {
+"universidad": "UNA",
+"carrera": "Licenciatura en Folklore mención Instrumentos Criollos",
+"id": "UNA_lic_folklore_instrumentos",
+"unidad_academica": "Departamento de Folklore",
+"plan": "Licenciatura en Folklore mención Instrumentos Criollos - Resolución CS Nº 0111/2017 y Resolución Ministerial Nº935/2019",
+"duracion_cuatrimestres": 8,
+"carga_horaria_total": 3040,
+"modalidad": "presencial",
+"fuente": "https://folklore.una.edu.ar/carreras/licenciatura-en-folklore-mencion-instrumentos-criollos_19480",
+"fuente_correlatividades_detalle": "https://folklore.una.edu.ar/carreras/licenciatura-en-folklore-mencion-instrumentos-criollos_19480",
+"notas": "La tabla indica régimen A (anual) o C (cuatrimestral) y horas totales, pero no el cuatrimestre ni las correlativas, así que la ubicación por cuatrimestre es una estimación según la regla de años (anuales en 2Y-1, cuatrimestrales repartidas entre 2Y-1 y 2Y en orden de tabla) y las correlativas no figuran en la página, y la carrera exige aprobar el Curso Nivelatorio Universitario (CNU) antes de ingresar. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "FOLK1",
+"nombre": "Folklore I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ZAPA",
+"nombre": "Zapateo Folklórico Argentino",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "APREH",
+"nombre": "Arte Prehispánico Americano y Argentino",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HREG",
+"nombre": "Historia Regional Argentina",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ETM1",
+"nombre": "Elementos Técnicos de la Música I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IC1",
+"nombre": "Instrumentos Criollos I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FOLK2",
+"nombre": "Folklore II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DANZ",
+"nombre": "Danzas Folklóricas Argentinas",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "POBL",
+"nombre": "Población Aborigen Americana y Argentina",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MAUD",
+"nombre": "Medios Audiovisuales",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ETM2",
+"nombre": "Elementos Técnicos de la Música II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IC2",
+"nombre": "Instrumentos Criollos II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FOLK3",
+"nombre": "Folklore III",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "INSTC",
+"nombre": "Instituciones del Período Colonial e Independiente",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ANTDZ",
+"nombre": "Antecedentes Históricos y Desarrollo Regional de las Danzas Folklóricas Argentinas",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FOLKLIT",
+"nombre": "Folklore y Literatura",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FOLKART",
+"nombre": "Folklore y Arte Argentino",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IC3",
+"nombre": "Instrumentos Criollos III (anual)",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FOLK4",
+"nombre": "Folklore IV",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LEGIS",
+"nombre": "Legislación y Comercialización del Patrimonio Cultural",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TANGO",
+"nombre": "Origen y Desarrollo del Tango",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ATUEN",
+"nombre": "Atuendo Tradicional Argentino",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ETM3",
+"nombre": "Elementos Técnicos de la Música III",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "METOD",
+"nombre": "Metodología de la Investigación Folklórica y Folklore Aplicado (anual)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 192,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AUDIO",
+"nombre": "Audioperceptiva (anual)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ASOC",
+"nombre": "Asociación de Instrumentos Criollos (anual)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ARMON",
+"nombre": "Armonía para Folklore (anual)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SIST",
+"nombre": "Sistemática y Caracterología de la Música Criolla Argentina",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ICR1",
+"nombre": "Instrumentos Criollos y Repertorio I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ICR2",
+"nombre": "Instrumentos Criollos y Repertorio II",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IC4",
+"nombre": "Instrumentos Criollos IV (anual)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PROD",
+"nombre": "Producción, Administración y Organización de Espectáculos (anual)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 192,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "COMP",
+"nombre": "Composición y Escritura Musical",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPT",
+"nombre": "Materia Optativa",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "ICO1",
+"nombre": "Instrumento Criollo Optativo I",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "ICO2",
+"nombre": "Instrumento Criollo Optativo II",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+}
+]
+},
+"UNA|Licenciatura en Folklore mención Danzas Folklóricas y Tango": {
+"universidad": "UNA",
+"carrera": "Licenciatura en Folklore mención Danzas Folklóricas y Tango",
+"id": "UNA_lic_folklore_danzas",
+"unidad_academica": "Departamento de Folklore",
+"plan": "Licenciatura en Folklore mención Danzas Folklóricas y Tango (Resolución CS Nº 0110/2017; Resolución Ministerial Nº 1567/2018)",
+"duracion_cuatrimestres": 8,
+"carga_horaria_total": 3072,
+"modalidad": "presencial",
+"fuente": "https://folklore.una.edu.ar/carreras/licenciatura-en-folklore-mencion-danzas-folkloricas-y-tango_19479",
+"fuente_correlatividades_detalle": "https://folklore.una.edu.ar/carreras/licenciatura-en-folklore-mencion-danzas-folkloricas-y-tango_19479",
+"notas": "La tabla da horas totales por asignatura pero no créditos, correlativas, tipo de asignatura ni cuatrimestre; se asumió que \"A\" es anual y \"C\" cuatrimestral, las anuales van en el primer cuatrimestre de su año, las cuatrimestrales se repartieron en orden de tabla, y el CNU/ingreso queda fuera del plan. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "FOL1",
+"nombre": "Folklore I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DFA1",
+"nombre": "Danzas Folklóricas Argentinas I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ZAP1",
+"nombre": "Zapateo Folklórico Argentino I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TAN1",
+"nombre": "Tango I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "APAA",
+"nombre": "Arte Prehispánico Americano y Argentino",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HRA",
+"nombre": "Historia Regional Argentina",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ETM",
+"nombre": "Elementos Técnicos de la Música",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FOL2",
+"nombre": "Folklore II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DFA2",
+"nombre": "Danzas Folklóricas Argentinas II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ZAP2",
+"nombre": "Zapateo Folklórico Argentino II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TAN2",
+"nombre": "Tango II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PAA",
+"nombre": "Población Aborigen Americana y Argentina",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MAV",
+"nombre": "Medios Audiovisuales",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "INS",
+"nombre": "Instrumentos Criollos",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FOL3",
+"nombre": "Folklore III",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ADF",
+"nombre": "Antecedentes Históricos y Desarrollo Regional de las Danzas Folklóricas Argentinas",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FYL",
+"nombre": "Folklore y Literatura",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IPC",
+"nombre": "Instituciones del Período Colonial e Independiente",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DFA3",
+"nombre": "Danzas Folklóricas Argentinas III",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ZAP3",
+"nombre": "Zapateo Folklórico Argentino III",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FAA",
+"nombre": "Folklore y Arte Argentino",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FOL4",
+"nombre": "Folklore IV",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OYT",
+"nombre": "Origen y Desarrollo del Tango",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ATR",
+"nombre": "Atuendo Tradicional Argentino",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LCP",
+"nombre": "Legislación y Comercialización del Patrimonio Cultural",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MIF",
+"nombre": "Metodología de la Investigación Folklórica y Folklore Aplicado",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 192,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FMU",
+"nombre": "Folklore Musical",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TYL",
+"nombre": "Tango y Literatura",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DFA4",
+"nombre": "Danzas Folklóricas Argentinas IV",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ZAP4",
+"nombre": "Zapateo Folklórico Argentino IV",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TDM1",
+"nombre": "Técnica de la Danza Moderna y Contemporánea I",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TDM2",
+"nombre": "Técnica de la Danza Moderna y Contemporánea II",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TTE",
+"nombre": "Técnica Teatral",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ICD",
+"nombre": "Interpretación Coreográfica de las Danzas Folklóricas Argentinas",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ZEE",
+"nombre": "Zapateo para Espectáculos",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ICT",
+"nombre": "Interpretación Coreográfica del Tango",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PAO",
+"nombre": "Producción, Administración y Organización de Espectáculos",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 192,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TDM3",
+"nombre": "Técnica de la Danza Moderna y Contemporánea III",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MCA",
+"nombre": "Maquillaje y Caracterización",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TDM4",
+"nombre": "Técnica de la Danza Moderna y Contemporánea IV",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+}
+]
+},
+"UNA|Licenciatura en Artes Musicales con orientación en Composición": {
+"universidad": "UNA",
+"carrera": "Licenciatura en Artes Musicales con orientación en Composición",
+"id": "UNA_lic_composicion",
+"unidad_academica": "Departamento de Artes Musicales y Sonoras",
+"plan": "Licenciatura en Artes Musicales con orientación en Composición / Res. CS 0059/2021",
+"titulo_intermedio": "Compositor/a",
+"duracion_cuatrimestres": 10,
+"carga_horaria_total": 2936,
+"modalidad": "presencial",
+"fuente": "https://musicalesysonoras.una.edu.ar/carreras/-licenciatura-en-artes-musicales-con-orientacion-en-composicion_18613",
+"fuente_correlatividades_detalle": "http://assets.una.edu.ar/files/file/r-cs-59-21-lic-artes-musicales-composicion-titulo-intermedio.pdf",
+"notas": "Se excluye el CINO (6 materias, 216 h, incluidas en el total de 2936 h); la resolución no informa créditos ni correlatividades, así que esas columnas van vacías, la asignación a cuatrimestres es propia (anuales en 2Y-1 y cuatrimestrales repartidas entre 2Y-1 y 2Y), las Optativas aparecen como un único bloque de 128 h porque no se indica su cantidad, y el título de grado requiere aprobar la tesina (Composición V como proyecto de graduación más Taller de Trabajo Final). Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "COMP1",
+"nombre": "Composición I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "NOTMUS",
+"nombre": "Notación Musical",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PCORAL",
+"nombre": "Práctica Coral",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TECL1",
+"nombre": "Teclado I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ARM1",
+"nombre": "Armonía I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MORF1",
+"nombre": "Morfología I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TMEA",
+"nombre": "Teoría Musical y Entrenamiento Auditivo",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HMO1",
+"nombre": "Historia de la Música Occidental I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "COMP2",
+"nombre": "Composición II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CONT1",
+"nombre": "Contrapunto I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EMPA",
+"nombre": "Elementos de la Música Popular Argentina",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ARM2",
+"nombre": "Armonía II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MORF2",
+"nombre": "Morfología II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HMO2",
+"nombre": "Historia de la Música Occidental II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "INSTRO",
+"nombre": "Instrumentología",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EXPREC",
+"nombre": "Experimentación de Recursos Instrumentales",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "COMP3",
+"nombre": "Composición III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CONT2",
+"nombre": "Contrapunto II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "INSTR1",
+"nombre": "Instrumentación I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ARM3",
+"nombre": "Armonía III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ACUS",
+"nombre": "Acústica Musical",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CATEXT",
+"nombre": "Composición aplicada a textos poéticos y dramáticos",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HMARG",
+"nombre": "Historia de la Música Argentina",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HMLAT",
+"nombre": "Historia de la Música Latinoamericana",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "COMP4",
+"nombre": "Composición IV",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FUGA",
+"nombre": "Fuga",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MELEC",
+"nombre": "Música electroacústica",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TCM1",
+"nombre": "Técnicas de la Música Contemporánea I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "INSTR2",
+"nombre": "Instrumentación II",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FILART",
+"nombre": "Filosofía del Arte",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SOCCUL",
+"nombre": "Sociología de la Cultura",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LEGART",
+"nombre": "Legislación de lo Artístico Musical",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "COMP5",
+"nombre": "Composición V - Proyecto de Graduación",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis"
+},
+{
+"codigo": "MINC",
+"nombre": "Música Incidental",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "INSTR3",
+"nombre": "Instrumentación III",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TCM2",
+"nombre": "Técnicas de la Música Contemporánea II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SEMIO",
+"nombre": "Semiótica de la Música",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "METINV",
+"nombre": "Metodología de la Investigación Musical",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPT",
+"nombre": "Optativas",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "ESTMUS",
+"nombre": "Estética de la Música",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TTF",
+"nombre": "Taller de Trabajo Final",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+}
+]
+},
+"UNA|Licenciatura en Artes de la Escritura": {
+"universidad": "UNA",
+"carrera": "Licenciatura en Artes de la Escritura",
+"id": "UNA_lic_artes_escritura",
+"unidad_academica": "Área Transdepartamental de Crítica de Artes",
+"plan": "Licenciatura en Artes de la Escritura, plan aprobado por Res. CS 0054/19 (Anexo)",
+"duracion_cuatrimestres": 10,
+"carga_horaria_total": 2896,
+"modalidad": "presencial",
+"fuente": "https://criticadeartes.una.edu.ar/carreras/licenciatura-en-artes-de-la-escritura_16594",
+"fuente_correlatividades_detalle": "http://assets.una.edu.ar/files/file/rectorado/carreras/r-cs-0054-19-lic-en-artes-de-la-escritura.pdf",
+"notas": "El CINO de cinco asignaturas (cuatrimestres 1 y 2, no listado) es condición para el ciclo profesional, las asignaturas dictadas en \"Ambos\" se ubican en el 1º cuatrimestre de su año, las electivas exigen aprobar 21 asignaturas o un nivel previo, el plan 2019 no lista idiomas, las correlatividades son las del régimen del 16.08.22, Proyectual de Obra II se tipifica como tesis por ser el proyecto de graduación según el anexo, y el documento general del plan 2019 no pudo leerse (http://assets.una.edu.ar/files/file/critica-de-arte/2019/2019-una-ca-carreras-documento-general-plan-de-estudios-ade.pdf, client_error). Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "TNAR1",
+"nombre": "Taller de Narrativa I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "CINO aprobado"
+},
+{
+"codigo": "TPOE1",
+"nombre": "Taller de Poesía I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "CINO aprobado"
+},
+{
+"codigo": "TEAE",
+"nombre": "Teoría y Análisis de las Artes de la Escritura",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "CINO aprobado"
+},
+{
+"codigo": "MOSI",
+"nombre": "Morfología y Sintaxis",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "CINO aprobado"
+},
+{
+"codigo": "NARG1",
+"nombre": "Narrativa Argentina I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "CINO aprobado"
+},
+{
+"codigo": "NLAT1",
+"nombre": "Narrativa Latinoamericana I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "CINO aprobado"
+},
+{
+"codigo": "PUNI1",
+"nombre": "Poesía Universal I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "CINO aprobado"
+},
+{
+"codigo": "TCRO",
+"nombre": "Taller de Crónica",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Cursadas: Teoría y Análisis de las Artes de la Escritura o Morfología y Sintaxis; aprobadas: Taller de Narrativa I o Taller de Poesía I"
+},
+{
+"codigo": "TNAR2",
+"nombre": "Taller de Narrativa II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"MOSI",
+"TEAE",
+"TNAR1"
+],
+"tipo": "obligatoria",
+"requisito": "Cursada: Morfología y Sintaxis; aprobadas: Teoría y Análisis de las Artes de la Escritura y Taller de Narrativa I"
+},
+{
+"codigo": "PALA1",
+"nombre": "Poesía Argentina y Latinoamericana I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"MOSI",
+"TEAE"
+],
+"tipo": "obligatoria",
+"requisito": "Cursada: Morfología y Sintaxis; aprobada: Teoría y Análisis de las Artes de la Escritura"
+},
+{
+"codigo": "SEMG",
+"nombre": "Semiótica General",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Cursada: Morfología y Sintaxis; aprobadas: Teoría y Análisis de las Artes de la Escritura y Taller de Narrativa I o Taller de Poesía I"
+},
+{
+"codigo": "TPOE2",
+"nombre": "Taller de Poesía II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"MOSI",
+"TPOE1",
+"TEAE"
+],
+"tipo": "obligatoria",
+"requisito": "Cursada: Morfología y Sintaxis; aprobadas: Taller de Poesía I y Teoría y Análisis de las Artes de la Escritura"
+},
+{
+"codigo": "NUNI1",
+"nombre": "Narrativa Universal I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Cursada: Morfología y Sintaxis; aprobadas: Teoría y Análisis de las Artes de la Escritura y Narrativa Argentina I o Narrativa Latinoamericana I"
+},
+{
+"codigo": "TEAD",
+"nombre": "Teoría y Análisis de las Artes Dramáticas",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Cursada: Semiótica General; aprobada: Narrativa Latinoamericana I o Narrativa Argentina I o Poesía Universal I"
+},
+{
+"codigo": "TSEM",
+"nombre": "Taller de Semiótica",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"SEMG",
+"TNAR1",
+"TPOE1"
+],
+"tipo": "obligatoria",
+"requisito": "Cursada: Semiótica General; aprobadas: Taller de Narrativa I y Taller de Poesía I"
+},
+{
+"codigo": "TGEN",
+"nombre": "Taller de Géneros",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Cursada: Taller de Narrativa II; aprobadas: Taller de Narrativa I y Taller de Poesía I, Narrativa Argentina I o Narrativa Latinoamericana I o Poesía Universal I"
+},
+{
+"codigo": "ELC1",
+"nombre": "Electiva cerrada 1: Narrativa Latinoamericana II o Narrativa Argentina II",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Aprobado el nivel 1 correspondiente a la asignatura elegida"
+},
+{
+"codigo": "TDRA1",
+"nombre": "Taller de Dramaturgia I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"SEMG",
+"TNAR1",
+"TPOE1"
+],
+"tipo": "obligatoria",
+"requisito": "Cursada: Semiótica General; aprobadas: Taller de Narrativa I y Taller de Poesía I"
+},
+{
+"codigo": "ELC2",
+"nombre": "Electiva cerrada 2: Taller de Poesía III o Taller de Narrativa III",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Aprobado el nivel 2 correspondiente a la asignatura elegida"
+},
+{
+"codigo": "TELE",
+"nombre": "Taller electivo",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "21 asignaturas aprobadas"
+},
+{
+"codigo": "SEMT1",
+"nombre": "Seminario o asignatura teórica electiva (1)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "21 asignaturas aprobadas"
+},
+{
+"codigo": "TEAA",
+"nombre": "Teoría y Análisis de las Artes Audiovisuales",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Cursada: Semiótica General; aprobadas: Narrativa Latinoamericana I o Narrativa Argentina I o Poesía Universal I"
+},
+{
+"codigo": "PALA2",
+"nombre": "Poesía Argentina y Latinoamericana II",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"MOSI",
+"TEAE",
+"PALA1"
+],
+"tipo": "obligatoria",
+"requisito": "Aprobadas: Morfología y Sintaxis, Teoría y Análisis de las Artes de la Escritura y Poesía Argentina y Latinoamericana I"
+},
+{
+"codigo": "ESTG",
+"nombre": "Estética General",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"TEAE",
+"TNAR1",
+"TPOE1",
+"NARG1",
+"NLAT1",
+"PUNI1"
+],
+"tipo": "obligatoria",
+"requisito": "Aprobadas: Teoría y Análisis de las Artes de la Escritura, Taller de Narrativa I, Taller de Poesía I, Narrativa Argentina I, Narrativa Latinoamericana I y Poesía Universal I"
+},
+{
+"codigo": "TNAA1",
+"nombre": "Taller de Narrativa Audiovisual I",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "Cursada: Semiótica General; aprobadas: Taller de Narrativa I, Taller de Poesía I y Taller de Narrativa II o Taller de Poesía II"
+},
+{
+"codigo": "ELC3",
+"nombre": "Electiva cerrada 3: Narrativa Universal II o Poesía Universal II",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Aprobado el nivel 1 correspondiente a la asignatura elegida"
+},
+{
+"codigo": "HLEC",
+"nombre": "Historia de la Lectura y la Escritura",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"SEMG"
+],
+"tipo": "obligatoria",
+"requisito": "Aprobada: Semiótica General"
+},
+{
+"codigo": "EDLE",
+"nombre": "Edición y Legislación",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"SEMG"
+],
+"tipo": "obligatoria",
+"requisito": "21 asignaturas aprobadas, entre ellas Semiótica General"
+},
+{
+"codigo": "SEMT2",
+"nombre": "Seminario o asignatura teórica electiva (2)",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "21 asignaturas aprobadas"
+},
+{
+"codigo": "ECUR",
+"nombre": "Espacio curricular electivo",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "21 asignaturas aprobadas"
+},
+{
+"codigo": "LABE",
+"nombre": "Laboratorio de experimentación",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"TNAR2",
+"TPOE2",
+"TSEM",
+"TDRA1",
+"TNAA1"
+],
+"tipo": "obligatoria",
+"requisito": "21 asignaturas aprobadas, entre ellas Taller de Narrativa II, Taller de Poesía II, Taller de Semiótica, Taller de Dramaturgia I y Taller de Narrativa Audiovisual I"
+},
+{
+"codigo": "PDO1",
+"nombre": "Proyectual de Obra I",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 176,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "30 asignaturas aprobadas, entre ellas Taller de Crónica, Taller de Narrativa II, Taller de Poesía II, Taller de Semiótica, Taller de Géneros, Taller de Dramaturgia I, Taller de Narrativa Audiovisual I y Taller de Narrativa III o Taller de Poesía III"
+},
+{
+"codigo": "TENS",
+"nombre": "Taller de Ensayo",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "21 asignaturas aprobadas, entre ellas Narrativa Latinoamericana II o Narrativa Argentina II, Taller de Narrativa II o Taller de Poesía II, y Narrativa Universal I o Poesía Argentina y Latinoamericana II"
+},
+{
+"codigo": "PDO2",
+"nombre": "Proyectual de Obra II",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 176,
+"creditos": null,
+"correlativas": [
+"PDO1"
+],
+"tipo": "tesis",
+"requisito": "31 asignaturas aprobadas, entre ellas Proyectual de Obra I"
+}
+]
+},
+"UNA|Licenciatura en Música con orientación en Canto": {
+"universidad": "UNA",
+"carrera": "Licenciatura en Música con orientación en Canto",
+"id": "UNA_lic_canto",
+"unidad_academica": "Departamento de Artes Musicales y Sonoras",
+"plan": "Licenciatura en Música con orientación en Canto (Res. CS 0021/2017, Res. CS 0113/2017, Res. Ministerial 894/2018)",
+"titulo_intermedio": "Intérprete de Canto",
+"duracion_cuatrimestres": 10,
+"carga_horaria_total": 2936,
+"modalidad": "presencial",
+"fuente": "https://musicalesysonoras.una.edu.ar/carreras/licenciatura-en-musica-con-orientacion-en-canto_18609",
+"fuente_correlatividades_detalle": "https://musicalesysonoras.una.edu.ar/carreras/licenciatura-en-musica-con-orientacion-en-canto_18609",
+"notas": "La página no da cuatrimestres, horas por materia, créditos ni correlatividades (el texto de correlatividades no aparece en la página), así que repartí cada año en dos cuatrimestres por mitad del listado, como supuesto; el PDF de resolución no apareció como enlace en el texto extraído y no lo abrí; Canto V y Proyecto de Graduación aparecen en una sola línea y los separé. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "CANTO1",
+"nombre": "Canto I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ITAL",
+"nombre": "Idioma Italiano aplicado al canto",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TEC1",
+"nombre": "Teclado I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ARM1",
+"nombre": "Armonía I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MORF1",
+"nombre": "Morfología I",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TMEA",
+"nombre": "Teoría Musical y Entrenamiento Auditivo",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PCOR",
+"nombre": "Práctica Coral",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HMO1",
+"nombre": "Historia de la Música Occidental I",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CANTO2",
+"nombre": "Canto II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "REP1",
+"nombre": "Repertorio I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ALEM",
+"nombre": "Idioma Alemán aplicado al canto",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TEC2",
+"nombre": "Teclado II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ARM2",
+"nombre": "Armonía II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MORF2",
+"nombre": "Morfología II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CONT1",
+"nombre": "Contrapunto I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HMO2",
+"nombre": "Historia de la Música Occidental II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CANTO3",
+"nombre": "Canto III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "REP2",
+"nombre": "Repertorio II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FRAN",
+"nombre": "Idioma Francés aplicado al canto",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TACT",
+"nombre": "Técnicas de actuación para cantantes",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CVOC",
+"nombre": "Conjunto Vocal",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ARM3",
+"nombre": "Armonía III",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CONT2",
+"nombre": "Contrapunto II",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HMA",
+"nombre": "Historia de la Música Argentina",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HML",
+"nombre": "Historia de la Música Latinoamericana",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CANTO4",
+"nombre": "Canto IV",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "REP3",
+"nombre": "Repertorio III",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ACUS",
+"nombre": "Acústica Musical",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PESC",
+"nombre": "Práctica escénica para cantantes de Ópera y Cámara",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SOCC",
+"nombre": "Sociología de la Cultura",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FILA",
+"nombre": "Filosofía del Arte",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LEGA",
+"nombre": "Legislación de lo Artístico Musical",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CANTO5",
+"nombre": "Canto V",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PGRAD",
+"nombre": "Proyecto de Graduación",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IMS",
+"nombre": "Interpretación de la Música de los Siglos XX y XXI",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "REP4",
+"nombre": "Repertorio IV",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ESTE",
+"nombre": "Estética de la Música",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SEMI",
+"nombre": "Semiótica de la Música",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "METI",
+"nombre": "Metodología de la Investigación Musical",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPT",
+"nombre": "Materias Optativas",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "TTF",
+"nombre": "Taller de Trabajo Final",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+}
+]
+},
+"UNA|Licenciatura en Artes Musicales con orientación en Dirección Coral": {
+"universidad": "UNA",
+"carrera": "Licenciatura en Artes Musicales con orientación en Dirección Coral",
+"id": "UNA_lic_direccion_coral",
+"unidad_academica": "Departamento de Artes Musicales y Sonoras",
+"plan": "Licenciatura en Artes Musicales con orientación en Dirección Coral, RCS 0025/2017",
+"titulo_intermedio": "Director/a Coral",
+"duracion_cuatrimestres": 10,
+"carga_horaria_total": 2720,
+"modalidad": "presencial",
+"fuente": "https://musicalesysonoras.una.edu.ar/carreras/licenciatura-en-artes-musicales-con-orientacion-en-direccion-coral_18614",
+"fuente_correlatividades_detalle": "http://assets.una.edu.ar/files/file/rectorado/carreras/rcs-0025-17-lic-artes-musicales-dir%20coral.pdf",
+"notas": "La web indica 2936 hs (grado) y 2008 hs (pregrado), pero la RCS 0025/2017 indica 2720 y 1792 hs, por lo que uso esas; no hay créditos publicados, la cantidad de slots de optativas no está especificada, y las asignaturas cuatrimestrales se ubicaron en la cuatrimestre 2Y. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "1091",
+"nombre": "Dirección Coral I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1046",
+"nombre": "Práctica Coral",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1092",
+"nombre": "Técnica Vocal I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1044",
+"nombre": "Teclado I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1003",
+"nombre": "Armonía I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1004",
+"nombre": "Morfología I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1045",
+"nombre": "Teoría Musical y Entrenamiento Auditivo",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1005",
+"nombre": "Historia de la Música Occidental I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1093",
+"nombre": "Dirección Coral II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"1091"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1012",
+"nombre": "Contrapunto I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1045"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1010",
+"nombre": "Armonía II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1003"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1011",
+"nombre": "Morfología II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1004"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1013",
+"nombre": "Historia de la Música Occidental II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1005"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1094",
+"nombre": "Técnica Vocal II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1092"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1095",
+"nombre": "Reducción al Teclado I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1044"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1096",
+"nombre": "Morfología Coral I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1003",
+"1004"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1097",
+"nombre": "Dirección Coral III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"1093"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1019",
+"nombre": "Contrapunto II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1012"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1103",
+"nombre": "Canto Gregoriano",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1012"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1056",
+"nombre": "Armonía III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1010"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1099",
+"nombre": "Morfología Coral II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1096"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1100",
+"nombre": "Arreglos Corales",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1010",
+"1012"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1043",
+"nombre": "Idioma Italiano aplicado al Canto",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1020",
+"nombre": "Historia de la Música Argentina",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1005"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1021",
+"nombre": "Historia de la Música Latinoamericana",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1005"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1098",
+"nombre": "Dirección Coral IV",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"1097"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1101",
+"nombre": "Morfología Coral III",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1099"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1002",
+"nombre": "Acústica Musical",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1049",
+"nombre": "Idioma Alemán aplicado al Canto",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1053",
+"nombre": "Idioma Francés aplicado al Canto",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1030",
+"nombre": "Filosofía del Arte",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1005",
+"1013"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1028",
+"nombre": "Legislación de lo Artístico Musical",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1029",
+"nombre": "Sociología de la Cultura",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1005",
+"1013"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1102",
+"nombre": "Dirección Coral V - Proyecto de Graduación",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"1098"
+],
+"tipo": "tesis"
+},
+{
+"codigo": "1061",
+"nombre": "Interpretación de la Música de los Siglos XX y XXI",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1097"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPT",
+"nombre": "Optativas (trayecto electivo; cantidad de slots no indicada)",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "1036",
+"nombre": "Semiótica de la Música",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1030",
+"1029"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1035",
+"nombre": "Estética de la Música",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1030",
+"1029"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1037",
+"nombre": "Metodología de la Investigación Musical",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1035",
+"1028"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1041",
+"nombre": "Taller de Trabajo Final",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1037"
+],
+"tipo": "tesis"
+}
+]
+},
+"UNA|Licenciatura en Artes Musicales con orientación en Dirección Orquestal": {
+"universidad": "UNA",
+"carrera": "Licenciatura en Artes Musicales con orientación en Dirección Orquestal",
+"id": "UNA_lic_direccion_orquestal",
+"unidad_academica": "Departamento de Artes Musicales y Sonoras",
+"plan": "Licenciatura en Artes Musicales con orientación en Dirección Orquestal - Res. CS 0023/2017",
+"titulo_intermedio": "Director/a Orquestal",
+"duracion_cuatrimestres": 10,
+"carga_horaria_total": 2720,
+"modalidad": "presencial",
+"fuente": "https://musicalesysonoras.una.edu.ar/carreras/licenciatura-en-artes-musicales-con-orientacion-en-direccion-orquestal_18615",
+"fuente_correlatividades_detalle": "http://assets.una.edu.ar/files/file/rectorado/carreras/rcs-0023-17-lic-artes-musicales-dir-orquestal.pdf",
+"notas": "Horas, estructura y correlativas tomadas de la Tabla II de la Res. CS 0023/2017 (carga total 2.720 horas reloj, mientras la página web dice 2936 para el grado y 2008 frente a 1.792 para el pregrado); las anuales van en el cuatrimestre 2Y-1, las cuatrimestrales se repartieron entre 2Y-1 y 2Y, el PDF de correlatividades 2018 devolvió error 500 y no pudo leerse, y las optativas figuran como un único bloque de 128 horas sin cantidad de espacios ni créditos. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "1104",
+"nombre": "Dirección Orquestal I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1078",
+"nombre": "Instrumentología",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1044",
+"nombre": "Teclado I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1046",
+"nombre": "Práctica Coral",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1003",
+"nombre": "Armonía I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1004",
+"nombre": "Morfología I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1045",
+"nombre": "Teoría Musical y Entrenamiento Auditivo",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1005",
+"nombre": "Historia de la Música Occidental I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1079",
+"nombre": "Experimentación de Recursos Instrumentales",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1105",
+"nombre": "Dirección Orquestal II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"1104"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1012",
+"nombre": "Contrapunto I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1045"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1010",
+"nombre": "Armonía II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1003"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1011",
+"nombre": "Morfología II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1004"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1013",
+"nombre": "Historia de la Música Occidental II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1005"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1106",
+"nombre": "Análisis de Repertorio Sinfónico",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"1003",
+"1004"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1095",
+"nombre": "Reducción al Teclado I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1044"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1081",
+"nombre": "Instrumentación I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1078"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1107",
+"nombre": "Dirección Orquestal III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"1105"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1019",
+"nombre": "Contrapunto II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1012"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1056",
+"nombre": "Armonía III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1010"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1002",
+"nombre": "Acústica Musical",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1108",
+"nombre": "Reducción al Teclado II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1095"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1086",
+"nombre": "Instrumentación II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1081"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1020",
+"nombre": "Historia de la Música Argentina",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1005"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1021",
+"nombre": "Historia de la Música Latinoamericana",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1005"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1109",
+"nombre": "Dirección Orquestal IV",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"1107"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1091",
+"nombre": "Dirección Coral I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"1105"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1112",
+"nombre": "Análisis de Repertorio Escénico",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"1106"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1061",
+"nombre": "Interpretación de la Música de los Siglos XX y XXI",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1107"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1030",
+"nombre": "Filosofía del Arte",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1005",
+"1013"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1029",
+"nombre": "Sociología de la Cultura",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1005",
+"1013"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1028",
+"nombre": "Legislación de lo Artístico Musical",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1110",
+"nombre": "Dirección Orquestal V - Proyecto de Graduación",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"1109"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1036",
+"nombre": "Semiótica de la Música",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1030",
+"1029"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1035",
+"nombre": "Estética de la Música",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1030",
+"1029"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1037",
+"nombre": "Metodología de la Investigación Musical",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1035",
+"1028"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPT",
+"nombre": "Materias Optativas (trayecto electivo)",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "1041",
+"nombre": "Taller de Trabajo Final",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1037"
+],
+"tipo": "tesis"
+}
+]
+},
+"UNA|Licenciatura en Composición con Medios Electroacústicos": {
+"universidad": "UNA",
+"carrera": "Licenciatura en Composición con Medios Electroacústicos",
+"id": "UNA_lic_electroacusticos",
+"unidad_academica": "Departamento de Artes Musicales y Sonoras",
+"plan": "Licenciatura en Composición con Medios Electroacústicos (RCS 0020/2017)",
+"titulo_intermedio": "Diseñador/a de Sonido",
+"duracion_cuatrimestres": 10,
+"carga_horaria_total": 2720,
+"modalidad": "presencial",
+"fuente": "https://musicalesysonoras.una.edu.ar/carreras/licenciatura-en-composicion-con-medios-electroacusticos_18612",
+"fuente_correlatividades_detalle": "http://assets.una.edu.ar/files/file/rectorado/carreras/rcs-0020-17-lic-artes-musicales-comp-dis-sonido.pdf",
+"notas": "Según la RCS 0020/2017 las asignaturas anuales suman 64 h y las cuatrimestrales 32 h, el pregrado de Diseñador/a de Sonido suma 1792 h, las optativas son un bloque de 128 h sin cantidad de espacios definida, no se publican créditos, y la página web del plan indica 2936 h totales en lugar de 2720 h; las anuales se ubican en el primer cuatrimestre de su año y las cuatrimestrales en el segundo (convención mía, la resolución no lo fija), y el campo requisito queda vacío porque el formato no lo define. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "1001",
+"nombre": "Composición con Medios Electroacústicos I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1002",
+"nombre": "Acústica Musical",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1003",
+"nombre": "Armonía I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1004",
+"nombre": "Morfología I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1005",
+"nombre": "Historia de la Música Occidental I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1006",
+"nombre": "Aplicaciones Numéricas",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1007",
+"nombre": "Historia y Estética de la Música Electroacústica",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1008",
+"nombre": "Lenguajes de Programación",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1009",
+"nombre": "Composición con Medios Electroacústicos II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"1001"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1010",
+"nombre": "Armonía II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1003"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1011",
+"nombre": "Morfología II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1004"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1012",
+"nombre": "Contrapunto I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1001"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1013",
+"nombre": "Historia de la Música Occidental II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1005"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1014",
+"nombre": "Técnicas de Grabación",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1015",
+"nombre": "Recursos Instrumentales",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1003",
+"1004"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1016",
+"nombre": "Síntesis y Procesamiento Digital del Sonido I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1017",
+"nombre": "Psicoacústica y Psicología de la Música",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1002"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1018",
+"nombre": "Composición con Medios Electroacústicos III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"1009",
+"1015"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1019",
+"nombre": "Contrapunto II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1012",
+"1003"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1020",
+"nombre": "Historia de la Música Argentina",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1005"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1021",
+"nombre": "Historia de la Música Latinoamericana",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1005"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1022",
+"nombre": "Síntesis y Procesamiento Digital del Sonido II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1016"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1023",
+"nombre": "Lenguajes Gráficos de Programación",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1008"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1024",
+"nombre": "Análisis de la Música Electroacústica",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1007",
+"1017"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1025",
+"nombre": "Imagen Fija y Móvil",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1026",
+"nombre": "Diseño de Sonido",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1014",
+"1016"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1027",
+"nombre": "Composición con Medios Electroacústicos IV",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"1018",
+"1022"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1028",
+"nombre": "Legislación de lo Artístico Musical",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1029",
+"nombre": "Sociología de la Cultura",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1005",
+"1013"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1030",
+"nombre": "Filosofía del Arte",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1005",
+"1013"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1031",
+"nombre": "Fundamentos Teóricos de Señales y Sistemas Digitales",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1006"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1032",
+"nombre": "Audiovisión",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1025",
+"1026"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1033",
+"nombre": "Música Mixta",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1018"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1034",
+"nombre": "Composición con Medios Electroacústicos V - Proyecto de Graduación",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"1027",
+"1022"
+],
+"tipo": "tesis"
+},
+{
+"codigo": "1038",
+"nombre": "Música Interactiva",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1023"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1039",
+"nombre": "Tecnología y Arte Interdisciplinario",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1027",
+"1032",
+"1033"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1040",
+"nombre": "Música Algorítmica",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1027",
+"1023"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1035",
+"nombre": "Estética de la Música",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1030",
+"1029"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1036",
+"nombre": "Semiótica de la Música",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1030",
+"1029"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1037",
+"nombre": "Metodología de la Investigación Musical",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1035",
+"1028"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPT",
+"nombre": "Materias Optativas (bloque)",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "1041",
+"nombre": "Taller de Trabajo Final",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"1037"
+],
+"tipo": "tesis"
+}
+]
+},
+"UNA|Licenciatura en Folklore mención Tango": {
+"universidad": "UNA",
+"carrera": "Licenciatura en Folklore mención Tango",
+"id": "UNA_lic_folklore_tango",
+"unidad_academica": "Departamento de Folklore",
+"plan": "Licenciatura en Folklore mención Tango (Resolución CS Nº 0112/2017; Resolución Ministerial Nº 1298/2018)",
+"duracion_cuatrimestres": 8,
+"carga_horaria_total": 3040,
+"modalidad": "presencial",
+"fuente": "https://folklore.una.edu.ar/carreras/licenciatura-en-folklore-mencion-tango_19481",
+"fuente_correlatividades_detalle": "https://folklore.una.edu.ar/carreras/licenciatura-en-folklore-mencion-tango_19481",
+"notas": "La página indica una duración de 4 años y 3040 horas, no informa créditos ni titulo intermedio, asigna las materias de régimen A a la primera cuatrimestre de cada año y reparte las de régimen C entre ambos cuatrimestres en el orden de la tabla, por lo que la división de cuatrimestres es una inferencia mía, y las correlativas quedan vacías porque la resolución PDF no pudo leerse. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "FOL1",
+"nombre": "Folklore I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FOL2",
+"nombre": "Folklore II",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TAN1",
+"nombre": "Tango I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TAN2",
+"nombre": "Tango II",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TDM1",
+"nombre": "Técnica de la Danza Moderna y Contemporánea I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TDM2",
+"nombre": "Técnica de la Danza Moderna y Contemporánea II",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ETM",
+"nombre": "Elementos Técnicos de la Música",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TTE",
+"nombre": "Técnica Teatral",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "APA",
+"nombre": "Arte Prehispánico Americano y Argentino",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HRA",
+"nombre": "Historia Regional Argentina",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PAA",
+"nombre": "Población Aborigen Americana y Argentina",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MAV",
+"nombre": "Medios Audiovisuales",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TAN3",
+"nombre": "Tango III",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ITC1",
+"nombre": "Interpretación Coreográfica del Tango I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FAA",
+"nombre": "Folklore y Arte Argentino",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LUN1",
+"nombre": "Lunfardo I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FOL3",
+"nombre": "Folklore III",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FOL4",
+"nombre": "Folklore IV",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TDM3",
+"nombre": "Técnica de la Danza Moderna y Contemporánea III",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TDM4",
+"nombre": "Técnica de la Danza Moderna y Contemporánea IV",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ICR",
+"nombre": "Instrumentos Criollos",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FMU",
+"nombre": "Folklore Musical",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TAN4",
+"nombre": "Tango IV",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ITC2",
+"nombre": "Interpretación Coreográfica del Tango II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ATU",
+"nombre": "Atuendo Tradicional Argentino",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TMC",
+"nombre": "Tango y Medios de Comunicación",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TCI",
+"nombre": "Tango y Cine",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FLI",
+"nombre": "Folklore y literatura",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DFA",
+"nombre": "Danzas Folklóricas Argentinas",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LCP",
+"nombre": "Legislación y Comercialización del Patrimonio Cultural",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ZAP",
+"nombre": "Zapateo Folklórico Argentino",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MIF",
+"nombre": "Metodología de la Investigación Folklórica y Folklore Aplicado",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 192,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "POE",
+"nombre": "Producción, Administración y Organización de Espectáculos",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 192,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MAQ",
+"nombre": "Maquillaje y Caracterización",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TMU",
+"nombre": "Tango y Música",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TLI",
+"nombre": "Tango y Literatura",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ADR",
+"nombre": "Antecedentes históricos y Desarrollo Regional de las Danzas Folklóricas Argentinas",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OTD",
+"nombre": "Origen y desarrollo del Tango",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IPC",
+"nombre": "Instituciones del Periodo Colonial e Independiente",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPT",
+"nombre": "Materia Optativa",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+}
+]
 }
 }
