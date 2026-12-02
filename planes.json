@@ -89745,5 +89745,6966 @@
 "requisito": "Trayecto Electivo de 400 h en total"
 }
 ]
+},
+"UNAB|Licenciatura en Administración": {
+"universidad": "UNAB",
+"carrera": "Licenciatura en Administración",
+"id": "UNAB_lic_administracion",
+"unidad_academica": "Universidad Nacional Almirante Guillermo Brown",
+"plan": "Licenciatura en Administración (correlativas Res. RR-87/22-CS)",
+"duracion_cuatrimestres": 9,
+"carga_horaria_total": 2656,
+"modalidad": "presencial",
+"fuente": "https://www.unab.edu.ar/lic-administracion/",
+"fuente_correlatividades_detalle": "https://www.unab.edu.ar/wp-content/uploads/2026/06/LIC-Administracion-PE-2023.pdf",
+"notas": "Plan de 4 años y medio que cierra con el Taller Trabajo de integración final; en correlativas, lo que va antes del \";\" se pide cursado y lo que va después, aprobado; los dos primeros años coinciden con la Tecnicatura en Gestión de las Organizaciones; el PDF no da créditos. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "1",
+"nombre": "Taller de Ciencia, Tecnología y Sociedad",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "27",
+"nombre": "Comunicación Institucional",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "28",
+"nombre": "Sistemas Contables I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "29",
+"nombre": "Matemática",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5",
+"nombre": "Inglés",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "30",
+"nombre": "Economía",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"29"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "31",
+"nombre": "Administración",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "32",
+"nombre": "Problemáticas Socio Contemporáneas",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "33",
+"nombre": "Teoría y Comportamiento Organizacional",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"27"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "154",
+"nombre": "Historia Económica y Social",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "34",
+"nombre": "Sociología de las Organizaciones",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"33",
+"27"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"33"
+],
+"correlativas_aprobada": [
+"27"
+]
+},
+{
+"codigo": "35",
+"nombre": "Sistemas Contables II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"31",
+"28",
+"29"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"31"
+],
+"correlativas_aprobada": [
+"28",
+"29"
+]
+},
+{
+"codigo": "36",
+"nombre": "Gestión de la Producción",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"30",
+"31",
+"28",
+"29"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"30",
+"31"
+],
+"correlativas_aprobada": [
+"28",
+"29"
+]
+},
+{
+"codigo": "37",
+"nombre": "Estadística",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"31",
+"29"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"31"
+],
+"correlativas_aprobada": [
+"29"
+]
+},
+{
+"codigo": "38",
+"nombre": "Informática",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "39",
+"nombre": "Gestión de Cooperativas",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"27",
+"31",
+"32",
+"33"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"27",
+"31",
+"32",
+"33"
+]
+},
+{
+"codigo": "155",
+"nombre": "Gestión de las Relaciones Laborales",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"35",
+"36",
+"27",
+"28",
+"30",
+"31",
+"33"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"35",
+"36"
+],
+"correlativas_aprobada": [
+"27",
+"28",
+"30",
+"31",
+"33"
+]
+},
+{
+"codigo": "41",
+"nombre": "Gestión de Costos",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"35",
+"28"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"35"
+],
+"correlativas_aprobada": [
+"28"
+]
+},
+{
+"codigo": "42",
+"nombre": "Gestión de la Comercialización e Investigación Comercial",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"35",
+"36",
+"28"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"35",
+"36"
+],
+"correlativas_aprobada": [
+"28"
+]
+},
+{
+"codigo": "156",
+"nombre": "Macroeconomía",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"37",
+"30"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"37"
+],
+"correlativas_aprobada": [
+"30"
+]
+},
+{
+"codigo": "44",
+"nombre": "Legislación Comercial y Tributaria",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"28"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"28"
+]
+},
+{
+"codigo": "45",
+"nombre": "Estrategia Empresarial",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"42",
+"34",
+"36"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"42"
+],
+"correlativas_aprobada": [
+"34",
+"36"
+]
+},
+{
+"codigo": "46",
+"nombre": "Sistemas de Información para la Gestión de las Organizaciones",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"41",
+"34",
+"36",
+"38"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"41"
+],
+"correlativas_aprobada": [
+"34",
+"36",
+"38"
+]
+},
+{
+"codigo": "157",
+"nombre": "Administración Pública",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"32",
+"33",
+"34"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"32",
+"33",
+"34"
+]
+},
+{
+"codigo": "158",
+"nombre": "Matemática Financiera",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"37",
+"30"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"37"
+],
+"correlativas_aprobada": [
+"30"
+]
+},
+{
+"codigo": "48",
+"nombre": "Higiene, Seguridad y Gestión Ambiental",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"34"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"34"
+]
+},
+{
+"codigo": "49",
+"nombre": "Evaluación y Administración de Proyecto",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"46",
+"37",
+"41"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"46"
+],
+"correlativas_aprobada": [
+"37",
+"41"
+]
+},
+{
+"codigo": "50",
+"nombre": "Control de Gestión",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"46",
+"37",
+"41"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"46"
+],
+"correlativas_aprobada": [
+"37",
+"41"
+]
+},
+{
+"codigo": "159",
+"nombre": "Métodos de Investigación en Ciencias Sociales",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1",
+"34"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"1",
+"34"
+]
+},
+{
+"codigo": "160",
+"nombre": "Derecho del Trabajo y Seguridad Social",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"44"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"44"
+]
+},
+{
+"codigo": "161",
+"nombre": "Estadística Aplicada a la Administración",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"37",
+"46"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"37",
+"46"
+]
+},
+{
+"codigo": "162",
+"nombre": "Derecho Civil y Comercial",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"160",
+"44"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"160"
+],
+"correlativas_aprobada": [
+"44"
+]
+},
+{
+"codigo": "163",
+"nombre": "Finanzas Públicas",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"37",
+"156",
+"157",
+"158"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"37",
+"156",
+"157",
+"158"
+]
+},
+{
+"codigo": "164",
+"nombre": "Microeconomía",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"156"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"156"
+]
+},
+{
+"codigo": "165",
+"nombre": "Economía Social",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"39"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"39"
+]
+},
+{
+"codigo": "166",
+"nombre": "Administración Financiera",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"157",
+"50",
+"158"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"157"
+],
+"correlativas_aprobada": [
+"50",
+"157",
+"158"
+]
+},
+{
+"codigo": "167",
+"nombre": "Comercio Exterior",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"163",
+"45",
+"156"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"163"
+],
+"correlativas_aprobada": [
+"45",
+"156"
+]
+},
+{
+"codigo": "168",
+"nombre": "Administración de la Producción",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"36",
+"45",
+"50"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"36"
+],
+"correlativas_aprobada": [
+"45",
+"50"
+]
+},
+{
+"codigo": "169",
+"nombre": "Marketing",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"42",
+"45",
+"159"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"42",
+"45",
+"159"
+]
+},
+{
+"codigo": "170",
+"nombre": "Taller Trabajo de Integración Final",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 192,
+"creditos": null,
+"correlativas": [
+"166",
+"168",
+"169",
+"159",
+"161",
+"162",
+"163",
+"164"
+],
+"tipo": "tesis",
+"correlativas_regular": [
+"166",
+"168",
+"169"
+],
+"correlativas_aprobada": [
+"159",
+"161",
+"162",
+"163",
+"164"
+]
+}
+]
+},
+"UNAB|Licenciatura en Ciencias de Datos": {
+"universidad": "UNAB",
+"carrera": "Licenciatura en Ciencias de Datos",
+"id": "UNAB_lic_ciencia_datos",
+"unidad_academica": "Universidad Nacional Almirante Guillermo Brown",
+"plan": "Licenciatura en Ciencias de Datos (correlativas Res. RR-170/24-CS)",
+"duracion_cuatrimestres": 8,
+"carga_horaria_total": 2608,
+"modalidad": "presencial",
+"fuente": "https://www.unab.edu.ar/lic-ciencia-datos/",
+"fuente_correlatividades_detalle": "https://www.unab.edu.ar/wp-content/uploads/2026/06/LIC-Ciencias-Datos-PE-2023.pdf",
+"notas": "Plan de 4 años; en correlativas, lo que va antes del \";\" se pide cursado y lo que va después, aprobado; el Seminario Final y la PPS piden cursadas todas las materias de 3º año; el PDF no da créditos. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "1",
+"nombre": "Taller de Ciencia, Tecnología y Sociedad",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "173",
+"nombre": "Análisis Matemático I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "174",
+"nombre": "Herramientas Computacionales",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5",
+"nombre": "Inglés",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "175",
+"nombre": "Introducción a la Programación",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"174"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "176",
+"nombre": "Análisis Matemático II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"173"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "177",
+"nombre": "Álgebra",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"173"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "178",
+"nombre": "Administración",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "179",
+"nombre": "Economía",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"178",
+"1"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"178"
+],
+"correlativas_aprobada": [
+"1"
+]
+},
+{
+"codigo": "180",
+"nombre": "Probabilidad y Estadística",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"177"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "181",
+"nombre": "Recolección de Datos y Análisis Primario de la Información",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"174",
+"175"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "182",
+"nombre": "Introducción al Análisis Contable y Financiero",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"178"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "183",
+"nombre": "Inferencia Estadística y Reconocimiento de Patrones",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"180"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "184",
+"nombre": "Algoritmos y Estructuras de Datos",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"181",
+"175"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"181"
+],
+"correlativas_aprobada": [
+"175"
+]
+},
+{
+"codigo": "185",
+"nombre": "Metodologías de Investigación",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"178"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "186",
+"nombre": "Gestión de Datos",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"181"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "187",
+"nombre": "Modelado y Simulación",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"184",
+"186",
+"181"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"184",
+"186"
+],
+"correlativas_aprobada": [
+"181"
+]
+},
+{
+"codigo": "188",
+"nombre": "Visualización de la Información",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"181"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "189",
+"nombre": "Programación Avanzada",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"186"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "190",
+"nombre": "Análisis Multivariado",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"184",
+"173"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"184"
+],
+"correlativas_aprobada": [
+"173"
+]
+},
+{
+"codigo": "191",
+"nombre": "Inteligencia Artificial",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"183"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "192",
+"nombre": "Análisis en Redes Sociales",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"188"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "193",
+"nombre": "Taller I - Big Data y las Políticas Públicas",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "194",
+"nombre": "Técnicas de Investigación de Mercado",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "195",
+"nombre": "Computación en la Nube",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"189",
+"186"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"189"
+],
+"correlativas_aprobada": [
+"186"
+]
+},
+{
+"codigo": "196",
+"nombre": "Comercio Electrónico",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"194"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "197",
+"nombre": "Taller II - Big Data y la Salud",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"193"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "198",
+"nombre": "Formulación y Evaluación de Proyectos Tecnológicos",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "199",
+"nombre": "Seminario Final",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 160,
+"creditos": null,
+"correlativas": [
+"187",
+"188",
+"189",
+"190",
+"191",
+"192",
+"193",
+"194"
+],
+"tipo": "tesis",
+"requisito": "Todas las materias de 3º año cursadas"
+},
+{
+"codigo": "200",
+"nombre": "Práctica Profesional Supervisada (PPS)",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 192,
+"creditos": null,
+"correlativas": [
+"187",
+"188",
+"189",
+"190",
+"191",
+"192",
+"193",
+"194"
+],
+"tipo": "pps",
+"requisito": "Todas las materias de 3º año cursadas"
+}
+]
+},
+"UNAB|Licenciatura en Ciencia Política": {
+"universidad": "UNAB",
+"carrera": "Licenciatura en Ciencia Política",
+"id": "UNAB_lic_ciencia_politica",
+"unidad_academica": "Universidad Nacional Almirante Guillermo Brown",
+"plan": "Licenciatura en Ciencia Política (correlativas Res. RR-90/22-CS)",
+"duracion_cuatrimestres": 8,
+"carga_horaria_total": 2624,
+"modalidad": "presencial",
+"fuente": "https://www.unab.edu.ar/lic-ciencia-politica/",
+"fuente_correlatividades_detalle": "https://www.unab.edu.ar/wp-content/uploads/2026/06/Ciencia-Politica-PE-2023.pdf",
+"notas": "Plan de 4 años; en correlativas, lo que va antes del \";\" se pide cursado y lo que va después, aprobado; los Seminarios I, II y III piden 20 materias aprobadas más el CPU; el PDF no da créditos. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "1",
+"nombre": "Taller de Ciencia, Tecnología y Sociedad",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "32",
+"nombre": "Problemáticas Socio Contemporáneas",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "29",
+"nombre": "Matemática",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "221",
+"nombre": "Introducción a la Ciencia Política",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "27",
+"nombre": "Comunicación Institucional",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "222",
+"nombre": "Teoría Política",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"221"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "154",
+"nombre": "Historia Económica y Social",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"32"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "30",
+"nombre": "Economía",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"29"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "223",
+"nombre": "Derecho",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5",
+"nombre": "Inglés",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "224",
+"nombre": "Sociología",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"222",
+"32",
+"221"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"222"
+],
+"correlativas_aprobada": [
+"32",
+"221"
+]
+},
+{
+"codigo": "225",
+"nombre": "Epistemología",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1",
+"32"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"1",
+"32"
+]
+},
+{
+"codigo": "157",
+"nombre": "Administración Pública",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"222",
+"221"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"222"
+],
+"correlativas_aprobada": [
+"221"
+]
+},
+{
+"codigo": "226",
+"nombre": "Historia Argentina y Latinoamericana",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"154"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "37",
+"nombre": "Estadística",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"30",
+"1",
+"29"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"30"
+],
+"correlativas_aprobada": [
+"1",
+"29"
+]
+},
+{
+"codigo": "227",
+"nombre": "Teoría Política Contemporánea",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"224",
+"222"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"224"
+],
+"correlativas_aprobada": [
+"222"
+]
+},
+{
+"codigo": "159",
+"nombre": "Métodos de Investigación en Ciencias Sociales",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"225",
+"1"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"225"
+],
+"correlativas_aprobada": [
+"1"
+]
+},
+{
+"codigo": "34",
+"nombre": "Sociología de las Organizaciones",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"32"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"32"
+]
+},
+{
+"codigo": "228",
+"nombre": "Derecho Administrativo",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"157",
+"223"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"157"
+],
+"correlativas_aprobada": [
+"223"
+]
+},
+{
+"codigo": "229",
+"nombre": "Instituciones Políticas y de Gobierno",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"224",
+"222"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"224"
+],
+"correlativas_aprobada": [
+"222"
+]
+},
+{
+"codigo": "163",
+"nombre": "Finanzas Públicas",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"30",
+"37",
+"157"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"30",
+"37",
+"157"
+]
+},
+{
+"codigo": "230",
+"nombre": "Actores Sociales",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"227",
+"229",
+"224"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"227",
+"229"
+],
+"correlativas_aprobada": [
+"224"
+]
+},
+{
+"codigo": "231",
+"nombre": "Relaciones Internacionales I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"227",
+"224"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"227"
+],
+"correlativas_aprobada": [
+"224"
+]
+},
+{
+"codigo": "232",
+"nombre": "Análisis de las Políticas Públicas",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"159",
+"227",
+"157",
+"224"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"159",
+"227"
+],
+"correlativas_aprobada": [
+"157",
+"224"
+]
+},
+{
+"codigo": "38",
+"nombre": "Informática",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "233",
+"nombre": "Gobierno Local",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"230",
+"229"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"230"
+],
+"correlativas_aprobada": [
+"229"
+]
+},
+{
+"codigo": "234",
+"nombre": "Opinión Pública",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"27",
+"159",
+"227"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"27",
+"159",
+"227"
+]
+},
+{
+"codigo": "103",
+"nombre": "Fundamentos del Big Data",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"38",
+"37",
+"159",
+"227"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"38"
+],
+"correlativas_aprobada": [
+"37",
+"159",
+"227"
+]
+},
+{
+"codigo": "235",
+"nombre": "Seminario I",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "20 materias aprobadas + CPU"
+},
+{
+"codigo": "156",
+"nombre": "Macroeconomía",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"30",
+"37"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"30",
+"37"
+]
+},
+{
+"codigo": "236",
+"nombre": "Teoría de los Partidos Políticos",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"224",
+"229",
+"230"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"224",
+"229",
+"230"
+]
+},
+{
+"codigo": "237",
+"nombre": "Teoría Política Analítica",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"224",
+"229",
+"230"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"224",
+"229",
+"230"
+]
+},
+{
+"codigo": "238",
+"nombre": "Relaciones Internacionales II",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"231"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"231"
+]
+},
+{
+"codigo": "239",
+"nombre": "Política Argentina",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"233",
+"226",
+"229",
+"230"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"233"
+],
+"correlativas_aprobada": [
+"226",
+"229",
+"230"
+]
+},
+{
+"codigo": "240",
+"nombre": "Seminario II",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "20 materias aprobadas + CPU"
+},
+{
+"codigo": "241",
+"nombre": "Institución Presidencial y Poder Ejecutivo",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"236",
+"229",
+"230"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"236"
+],
+"correlativas_aprobada": [
+"229",
+"230"
+]
+},
+{
+"codigo": "242",
+"nombre": "Análisis Político",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"236",
+"229",
+"230"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"236"
+],
+"correlativas_aprobada": [
+"229",
+"230"
+]
+},
+{
+"codigo": "243",
+"nombre": "Historia Argentina y Latinoamericana del Siglo XX",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"237",
+"226",
+"230"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"237"
+],
+"correlativas_aprobada": [
+"226",
+"230"
+]
+},
+{
+"codigo": "244",
+"nombre": "Comunicación Política",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"237",
+"233",
+"234"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"237"
+],
+"correlativas_aprobada": [
+"233",
+"234"
+]
+},
+{
+"codigo": "245",
+"nombre": "Seminario III",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "20 materias aprobadas + CPU"
+}
+]
+},
+"UNAB|Licenciatura en Enfermería": {
+"universidad": "UNAB",
+"carrera": "Licenciatura en Enfermería",
+"id": "UNAB_lic_enfermeria",
+"unidad_academica": "Universidad Nacional Almirante Guillermo Brown",
+"plan": "Licenciatura en Enfermería",
+"titulo_intermedio": "Enfermero/a",
+"duracion_cuatrimestres": 10,
+"carga_horaria_total": 3728,
+"modalidad": "presencial",
+"fuente": "https://www.unab.edu.ar/lic-enfermeria/",
+"fuente_correlatividades_detalle": "https://www.unab.edu.ar/wp-content/uploads/2026/06/PE-Lic-Enfermeria.pdf",
+"notas": "Plan de 5 años con título intermedio de Enfermero/a al completar 3º año; en correlativas, lo que va antes del \";\" se pide cursado y lo que va después, aprobado; UNaB I y II son seminarios optativos; el PDF no da créditos. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "282",
+"nombre": "Enfermería Básica I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "283",
+"nombre": "Ciencias Biológicas I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "284",
+"nombre": "Enfermería Comunitaria I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 112,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "269",
+"nombre": "Ciencia, Tecnología e Innovación",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "285",
+"nombre": "Psicología",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "286",
+"nombre": "Enfermería Básica II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 144,
+"creditos": null,
+"correlativas": [
+"282"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "287",
+"nombre": "Ciencias Biológicas II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"283"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "288",
+"nombre": "Epidemiología",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "289",
+"nombre": "Microbiología y Parasitología",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"283"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "290",
+"nombre": "Antropología",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "291",
+"nombre": "Cuidados de Enfermería en el Adulto y el Anciano I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 112,
+"creditos": null,
+"correlativas": [
+"286",
+"287",
+"282",
+"283"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"286",
+"287"
+],
+"correlativas_aprobada": [
+"282",
+"283"
+]
+},
+{
+"codigo": "292",
+"nombre": "Enfermería Materno Infantil I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 112,
+"creditos": null,
+"correlativas": [
+"286",
+"287",
+"282",
+"283"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"286",
+"287"
+],
+"correlativas_aprobada": [
+"282",
+"283"
+]
+},
+{
+"codigo": "293",
+"nombre": "Nutrición y Dietoterapia",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"287",
+"283"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"287"
+],
+"correlativas_aprobada": [
+"283"
+]
+},
+{
+"codigo": "294",
+"nombre": "Introducción a la Sociología",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"290"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "295",
+"nombre": "Introducción a la Filosofía",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"290"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "296",
+"nombre": "Cuidados de Enfermería en el Adulto y el Anciano II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 112,
+"creditos": null,
+"correlativas": [
+"291",
+"286",
+"287"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"291"
+],
+"correlativas_aprobada": [
+"286",
+"287"
+]
+},
+{
+"codigo": "297",
+"nombre": "Enfermería Materno Infantil II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 112,
+"creditos": null,
+"correlativas": [
+"292",
+"286",
+"287"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"292"
+],
+"correlativas_aprobada": [
+"286",
+"287"
+]
+},
+{
+"codigo": "298",
+"nombre": "Farmacología",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"293",
+"289"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"293"
+],
+"correlativas_aprobada": [
+"289"
+]
+},
+{
+"codigo": "299",
+"nombre": "Ética y Deontología Profesional",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"294",
+"295",
+"290"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"294",
+"295"
+],
+"correlativas_aprobada": [
+"290"
+]
+},
+{
+"codigo": "38",
+"nombre": "Informática",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "300",
+"nombre": "Cuidados de Enfermería en el Niño y el Adolescente",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 144,
+"creditos": null,
+"correlativas": [
+"297",
+"292"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"297"
+],
+"correlativas_aprobada": [
+"292"
+]
+},
+{
+"codigo": "301",
+"nombre": "Gestión de los Servicios de Enfermería Hospitalarios y Comunitarios I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"299",
+"284",
+"288",
+"290",
+"294",
+"295"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"299"
+],
+"correlativas_aprobada": [
+"284",
+"288",
+"290",
+"294",
+"295"
+]
+},
+{
+"codigo": "302",
+"nombre": "Introducción a la Investigación en Enfermería",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"299",
+"291"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"299"
+],
+"correlativas_aprobada": [
+"291"
+]
+},
+{
+"codigo": "303",
+"nombre": "UNaB I (Seminario Optativo I)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "304",
+"nombre": "Enfermería en Salud Mental",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 112,
+"creditos": null,
+"correlativas": [
+"300",
+"301",
+"302",
+"269",
+"38",
+"293",
+"296",
+"297",
+"298",
+"299"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"300",
+"301",
+"302"
+],
+"correlativas_aprobada": [
+"269",
+"38",
+"293",
+"296",
+"297",
+"298",
+"299"
+]
+},
+{
+"codigo": "305",
+"nombre": "UNaB II (Seminario Optativo II)",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"303"
+],
+"tipo": "optativa"
+},
+{
+"codigo": "5",
+"nombre": "Inglés",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "306",
+"nombre": "Práctica Integrada I",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 112,
+"creditos": null,
+"correlativas": [
+"300",
+"301",
+"302",
+"269",
+"38",
+"293",
+"296",
+"297",
+"298",
+"299"
+],
+"tipo": "pps",
+"correlativas_regular": [
+"300",
+"301",
+"302"
+],
+"correlativas_aprobada": [
+"269",
+"38",
+"293",
+"296",
+"297",
+"298",
+"299"
+]
+},
+{
+"codigo": "307",
+"nombre": "Enfermería en Cuidados Críticos I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"304",
+"305",
+"5",
+"306",
+"300",
+"301",
+"302",
+"303"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"304",
+"305",
+"5",
+"306"
+],
+"correlativas_aprobada": [
+"300",
+"301",
+"302",
+"303"
+]
+},
+{
+"codigo": "308",
+"nombre": "Investigación I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 112,
+"creditos": null,
+"correlativas": [
+"304",
+"305",
+"5",
+"306",
+"300",
+"301",
+"302",
+"303"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"304",
+"305",
+"5",
+"306"
+],
+"correlativas_aprobada": [
+"300",
+"301",
+"302",
+"303"
+]
+},
+{
+"codigo": "309",
+"nombre": "Taller de Investigación I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"304",
+"305",
+"5",
+"306",
+"300",
+"301",
+"302",
+"303"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"304",
+"305",
+"5",
+"306"
+],
+"correlativas_aprobada": [
+"300",
+"301",
+"302",
+"303"
+]
+},
+{
+"codigo": "310",
+"nombre": "Enfermería en Cuidados Críticos II",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"307",
+"304",
+"305",
+"5",
+"306"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"307"
+],
+"correlativas_aprobada": [
+"304",
+"305",
+"5",
+"306"
+]
+},
+{
+"codigo": "311",
+"nombre": "Educación en Enfermería",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"304",
+"305",
+"5",
+"306"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"304",
+"305",
+"5",
+"306"
+]
+},
+{
+"codigo": "312",
+"nombre": "Filosofía del Cuidado",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"304",
+"305",
+"5",
+"306"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"304",
+"305",
+"5",
+"306"
+]
+},
+{
+"codigo": "274",
+"nombre": "Inglés Comunicacional",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"5"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"5"
+]
+},
+{
+"codigo": "313",
+"nombre": "Gestión de los Servicios de Enfermería Hospitalarios y Comunitarios II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 112,
+"creditos": null,
+"correlativas": [
+"308"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "314",
+"nombre": "Taller de Investigación II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"309"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "315",
+"nombre": "Enfermería Comunitaria II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"311"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "316",
+"nombre": "Sociología de la Salud",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"312"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "317",
+"nombre": "Gestión de los Servicios de Enfermería Hospitalarios y Comunitarios III",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 112,
+"creditos": null,
+"correlativas": [
+"313",
+"308"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"313"
+],
+"correlativas_aprobada": [
+"308"
+]
+},
+{
+"codigo": "318",
+"nombre": "Enfermería Comunitaria III",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"315",
+"311"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"315"
+],
+"correlativas_aprobada": [
+"311"
+]
+},
+{
+"codigo": "319",
+"nombre": "Ética y Desarrollo Profesional",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"316",
+"312"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"316"
+],
+"correlativas_aprobada": [
+"312"
+]
+},
+{
+"codigo": "320",
+"nombre": "Práctica Integrada II",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 112,
+"creditos": null,
+"correlativas": [
+"308",
+"309",
+"310",
+"311",
+"312",
+"274",
+"307"
+],
+"tipo": "pps",
+"correlativas_regular": [
+"308",
+"309",
+"310",
+"311",
+"312",
+"274"
+],
+"correlativas_aprobada": [
+"307"
+]
+}
+]
+},
+"UNAB|Licenciatura en Enseñanza de la Matemática (CCC)": {
+"universidad": "UNAB",
+"carrera": "Licenciatura en Enseñanza de la Matemática (CCC)",
+"id": "UNAB_lic_ensenanza_matematica",
+"unidad_academica": "Universidad Nacional Almirante Guillermo Brown",
+"plan": "Licenciatura en Enseñanza de la Matemática - Ciclo de Complementación Curricular (correlativas Res. RR-88/22-CS)",
+"duracion_cuatrimestres": 4,
+"carga_horaria_total": 1200,
+"modalidad": "presencial",
+"fuente": "https://www.unab.edu.ar/ccc-matematica/",
+"fuente_correlatividades_detalle": "https://www.unab.edu.ar/wp-content/uploads/2026/06/LIC-Matematica-PE-2023.pdf",
+"notas": "Ciclo de complementación de 2 años para docentes de Matemática; el Taller de intervención y reflexión pedagógica y el Trayecto de integración formativa son anuales (48 hs por cuatrimestre) y se cargaron una sola vez en el primer cuatrimestre de su año; lo que va antes del \";\" en correlativas se pide cursado; el PDF no da créditos. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "201",
+"nombre": "Didáctica de la Matemática",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "202",
+"nombre": "Epistemología e Historia de la Matemática",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "203",
+"nombre": "Álgebra Lineal y Fundamentos de la Geometría y su Enseñanza",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5",
+"nombre": "Inglés",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "204",
+"nombre": "Taller de Intervención y Reflexión Pedagógica (anual)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "205",
+"nombre": "Diseño y Desarrollo Curricular",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "206",
+"nombre": "Sujetos de la Educación",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "207",
+"nombre": "Análisis Numérico y su Enseñanza",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "208",
+"nombre": "Análisis Vectorial I y su Enseñanza",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "209",
+"nombre": "Inclusión Educativa y Discapacidad",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "210",
+"nombre": "Probabilidad y Estadística y su Enseñanza",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "211",
+"nombre": "Ecuaciones Diferenciales I y su Enseñanza",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "212",
+"nombre": "Análisis Complejo y su Enseñanza",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "213",
+"nombre": "Trayecto de Integración Formativa (anual)",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"204"
+],
+"tipo": "tesis"
+},
+{
+"codigo": "214",
+"nombre": "Evaluación",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "215",
+"nombre": "Ecuaciones Diferenciales II y su Enseñanza",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"211"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "216",
+"nombre": "Análisis Vectorial II y su Enseñanza",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"208"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "217",
+"nombre": "Tecnologías Aplicadas a la Enseñanza de la Matemática",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+}
+]
+},
+"UNAB|Licenciatura en Logística y Transporte": {
+"universidad": "UNAB",
+"carrera": "Licenciatura en Logística y Transporte",
+"id": "UNAB_lic_logistica",
+"unidad_academica": "Universidad Nacional Almirante Guillermo Brown",
+"plan": "Licenciatura en Logística y Transporte (correlativas Res. RR-166/22-CS)",
+"duracion_cuatrimestres": 8,
+"carga_horaria_total": 2608,
+"modalidad": "presencial",
+"fuente": "https://www.unab.edu.ar/lic-logistica-transporte/",
+"fuente_correlatividades_detalle": "https://www.unab.edu.ar/wp-content/uploads/2026/06/LIC-Logistica-PE-2023.pdf",
+"notas": "Plan de 4 años; en correlativas, lo que va antes del \";\" se pide cursado y lo que va después, aprobado; la Práctica supervisada es anual (96 hs por cuatrimestre) y se cargó una sola vez en el 5º cuatrimestre; el Taller trabajo de integración final pide todas las materias de 1º, 2º y 3º año; el PDF no da créditos. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "1",
+"nombre": "Taller de Ciencia, Tecnología y Sociedad",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "51",
+"nombre": "Logística I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "52",
+"nombre": "Matemática",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "53",
+"nombre": "Sociología de las Organizaciones",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5",
+"nombre": "Inglés",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "54",
+"nombre": "Geografía e Integración Territorial",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "55",
+"nombre": "Distribución I",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"51"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "56",
+"nombre": "Economía",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"53"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "57",
+"nombre": "Principios de Administración",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "117",
+"nombre": "Transporte Terrestre",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "58",
+"nombre": "Estadística Aplicada a la Logística",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"51",
+"52"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"51"
+],
+"correlativas_aprobada": [
+"52"
+]
+},
+{
+"codigo": "59",
+"nombre": "Logística II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"55",
+"51"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"55"
+],
+"correlativas_aprobada": [
+"51"
+]
+},
+{
+"codigo": "60",
+"nombre": "Informática",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "61",
+"nombre": "Gestión Organizacional",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"57",
+"53"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"57"
+],
+"correlativas_aprobada": [
+"53"
+]
+},
+{
+"codigo": "118",
+"nombre": "Matemática Aplicada a la Logística",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"52"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "62",
+"nombre": "Distribución II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"59",
+"55"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"59"
+],
+"correlativas_aprobada": [
+"55"
+]
+},
+{
+"codigo": "63",
+"nombre": "Gestión de Calidad de Producción y Servicio",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"55",
+"57"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"55",
+"57"
+]
+},
+{
+"codigo": "64",
+"nombre": "Administración de Inventario y Compras",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"59",
+"57"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"59"
+],
+"correlativas_aprobada": [
+"57"
+]
+},
+{
+"codigo": "65",
+"nombre": "Legislación Nacional e Internacional",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"53"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"53"
+]
+},
+{
+"codigo": "119",
+"nombre": "Transporte Aéreo",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"117",
+"55"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"117"
+],
+"correlativas_aprobada": [
+"55"
+]
+},
+{
+"codigo": "66",
+"nombre": "Portugués I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "67",
+"nombre": "Logística III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"59"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"59"
+]
+},
+{
+"codigo": "68",
+"nombre": "Higiene, Seguridad y Gestión Ambiental",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"63",
+"61"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"63"
+],
+"correlativas_aprobada": [
+"61"
+]
+},
+{
+"codigo": "120",
+"nombre": "Metodología de las Ciencias",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "121",
+"nombre": "Práctica Supervisada (anual)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 192,
+"creditos": null,
+"correlativas": [
+"62",
+"64",
+"54",
+"59"
+],
+"tipo": "pps",
+"correlativas_regular": [
+"62",
+"64"
+],
+"correlativas_aprobada": [
+"54",
+"59"
+]
+},
+{
+"codigo": "70",
+"nombre": "Sistemas de Información Aplicados",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"58",
+"64",
+"60"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"58",
+"64"
+],
+"correlativas_aprobada": [
+"60"
+]
+},
+{
+"codigo": "71",
+"nombre": "Marketing y Comercialización",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"61",
+"62"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"61",
+"62"
+]
+},
+{
+"codigo": "72",
+"nombre": "Diseño de Proyectos",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"67",
+"57",
+"61"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"67"
+],
+"correlativas_aprobada": [
+"57",
+"61"
+]
+},
+{
+"codigo": "122",
+"nombre": "Comercio Internacional",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"59",
+"62",
+"119"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"59",
+"62",
+"119"
+]
+},
+{
+"codigo": "123",
+"nombre": "Transporte Marítimo y Fluvial",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"119",
+"62",
+"67"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"119"
+],
+"correlativas_aprobada": [
+"62",
+"67"
+]
+},
+{
+"codigo": "124",
+"nombre": "Gestión con Materiales Peligrosos",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"67",
+"63",
+"68"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"67"
+],
+"correlativas_aprobada": [
+"63",
+"68"
+]
+},
+{
+"codigo": "125",
+"nombre": "Administración de Personal",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"61",
+"65"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"61",
+"65"
+]
+},
+{
+"codigo": "126",
+"nombre": "Portugués II",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"66"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "127",
+"nombre": "Taller de Problemáticas Contemporáneas de Logística y Transporte",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"122",
+"67",
+"119"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"122"
+],
+"correlativas_aprobada": [
+"67",
+"119"
+]
+},
+{
+"codigo": "128",
+"nombre": "Planeamiento Estratégico",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"71",
+"72"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"71",
+"72"
+]
+},
+{
+"codigo": "129",
+"nombre": "Seguridad Operativa",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"124",
+"68"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"124"
+],
+"correlativas_aprobada": [
+"68"
+]
+},
+{
+"codigo": "130",
+"nombre": "Logística Sustentable",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"63",
+"67"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"63",
+"67"
+]
+},
+{
+"codigo": "131",
+"nombre": "Taller Trabajo de Integración Final",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis",
+"requisito": "Todas las materias de 1º, 2º y 3º año"
+}
+]
+},
+"UNAB|Tecnicatura en Acompañamiento Terapéutico": {
+"universidad": "UNAB",
+"carrera": "Tecnicatura en Acompañamiento Terapéutico",
+"id": "UNAB_tec_acomp_terapeutico",
+"unidad_academica": "Universidad Nacional Almirante Guillermo Brown",
+"plan": "Tecnicatura Universitaria en Acompañamiento Terapéutico (correlativas Res. RR-164/22-CS)",
+"duracion_cuatrimestres": 6,
+"carga_horaria_total": 1488,
+"modalidad": "presencial",
+"fuente": "https://www.unab.edu.ar/tec-acomp-terapeutico/",
+"fuente_correlatividades_detalle": "https://www.unab.edu.ar/wp-content/uploads/2026/06/Acompanamiento-Terapeutico-PE-2023.pdf",
+"notas": "Plan de 3 años; en correlativas, lo que va antes del \";\" se pide cursado y lo que va después, aprobado; el PDF no da créditos. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "1",
+"nombre": "Taller de Ciencia, Tecnología y Sociedad",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "73",
+"nombre": "Contextualización del Campo Profesional del Acompañante Terapéutico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "27",
+"nombre": "Comunicación Institucional",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "74",
+"nombre": "Salud Pública y Salud Mental",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "172",
+"nombre": "Fundamentos de Psicología General y de Intervención Socio-comunitaria",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "75",
+"nombre": "Psicopatología y Neurociencias",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"172"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "76",
+"nombre": "Modalidades de Intervención en el Acompañante Terapéutico",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"73"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "77",
+"nombre": "Problemáticas Socio Contemporáneas",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "78",
+"nombre": "Taller y Prácticas Profesionalizantes I",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"73",
+"172"
+],
+"tipo": "pps",
+"correlativas_regular": [
+"73"
+],
+"correlativas_aprobada": [
+"172"
+]
+},
+{
+"codigo": "79",
+"nombre": "Investigación en Salud",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"77",
+"74",
+"1"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"77",
+"74"
+],
+"correlativas_aprobada": [
+"1"
+]
+},
+{
+"codigo": "80",
+"nombre": "Ética y Ocupación Humana",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"76",
+"172"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"76"
+],
+"correlativas_aprobada": [
+"172"
+]
+},
+{
+"codigo": "81",
+"nombre": "Bioética y Psicofarmacología",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"75",
+"172",
+"74"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"75"
+],
+"correlativas_aprobada": [
+"172",
+"74"
+]
+},
+{
+"codigo": "82",
+"nombre": "Psicología de Grupos I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"172",
+"73"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"172"
+],
+"correlativas_aprobada": [
+"73"
+]
+},
+{
+"codigo": "38",
+"nombre": "Informática",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "85",
+"nombre": "Sistemas Familiares",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"82",
+"172"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"82"
+],
+"correlativas_aprobada": [
+"172"
+]
+},
+{
+"codigo": "86",
+"nombre": "Teorías del Desarrollo I. Infancia y Adolescencia",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"82",
+"172"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"82"
+],
+"correlativas_aprobada": [
+"172"
+]
+},
+{
+"codigo": "87",
+"nombre": "Taller y Prácticas Profesionalizantes II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"82",
+"76",
+"74",
+"78"
+],
+"tipo": "pps",
+"correlativas_regular": [
+"82",
+"76",
+"74"
+],
+"correlativas_aprobada": [
+"78"
+]
+},
+{
+"codigo": "88",
+"nombre": "Técnicas de Prevención",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"76"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"76"
+]
+},
+{
+"codigo": "89",
+"nombre": "Teoría Psicosocial y Comunitaria",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"79",
+"76",
+"74"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"79"
+],
+"correlativas_aprobada": [
+"76",
+"74"
+]
+},
+{
+"codigo": "90",
+"nombre": "Psicología de Grupos II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"82",
+"172",
+"76"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"82",
+"172",
+"76"
+]
+},
+{
+"codigo": "91",
+"nombre": "Teorías del Desarrollo II. Adultos y Adultos Mayores",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"86",
+"172"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"86"
+],
+"correlativas_aprobada": [
+"172"
+]
+},
+{
+"codigo": "92",
+"nombre": "Acompañamiento Terapéutico en la Niñez y la Adolescencia",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"86",
+"172",
+"76"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"86"
+],
+"correlativas_aprobada": [
+"172",
+"76"
+]
+},
+{
+"codigo": "93",
+"nombre": "Intervención Comunitaria y Recursos Sociales",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"88",
+"86",
+"82"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"88"
+],
+"correlativas_aprobada": [
+"86",
+"82"
+]
+},
+{
+"codigo": "94",
+"nombre": "Acompañamiento Terapéutico del Adulto y del Adulto Mayor",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"86",
+"74",
+"76"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"86"
+],
+"correlativas_aprobada": [
+"74",
+"76"
+]
+},
+{
+"codigo": "95",
+"nombre": "Taller y Prácticas Profesionalizantes III",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"91",
+"90",
+"88",
+"86",
+"87"
+],
+"tipo": "pps",
+"correlativas_regular": [
+"91",
+"90",
+"88"
+],
+"correlativas_aprobada": [
+"86",
+"87"
+]
+},
+{
+"codigo": "171",
+"nombre": "Acompañamiento Terapéutico en el Campo de las Adicciones",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"90",
+"88",
+"73",
+"87",
+"172"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"90",
+"88"
+],
+"correlativas_aprobada": [
+"73",
+"87",
+"172"
+]
+}
+]
+},
+"UNAB|Tecnicatura en Automatización y Control": {
+"universidad": "UNAB",
+"carrera": "Tecnicatura en Automatización y Control",
+"id": "UNAB_tec_automatizacion",
+"unidad_academica": "Universidad Nacional Almirante Guillermo Brown",
+"plan": "Tecnicatura en Automatización y Control (correlativas Res. RR-162/22-CS)",
+"duracion_cuatrimestres": 6,
+"carga_horaria_total": 1632,
+"modalidad": "presencial",
+"fuente": "https://www.unab.edu.ar/automatizacion/",
+"fuente_correlatividades_detalle": "https://www.unab.edu.ar/wp-content/uploads/2026/06/AUTOMATIZACION-PE-2023.pdf",
+"notas": "Plan de 3 años; en correlativas, lo que va antes del \";\" se pide cursado y lo que va después, aprobado; el Taller y práctica de laboratorio y la Práctica supervisada son anuales y se cargaron una sola vez en el primer cuatrimestre de su año con la carga total; los códigos son los números de orden del plan; el PDF no da créditos. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "01",
+"nombre": "Taller de Ciencia, Tecnología y Sociedad",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "02",
+"nombre": "Matemática General",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "03",
+"nombre": "Medios de Representación y Dibujo Mecánico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "04",
+"nombre": "Herramientas Computacionales y Programación para la Ingeniería y la Ciencia",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "05",
+"nombre": "Inglés",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "06",
+"nombre": "Automatización Industrial I",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "07",
+"nombre": "Circuitos Eléctricos",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "08",
+"nombre": "Metodología de Programación",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "09",
+"nombre": "Introducción a los Relés Inteligentes y Microprocesadores",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10",
+"nombre": "Matemática Aplicada",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"02"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"02"
+]
+},
+{
+"codigo": "11",
+"nombre": "Sistemas de Control",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"06",
+"09",
+"02",
+"04"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"06",
+"09"
+],
+"correlativas_aprobada": [
+"02",
+"04"
+]
+},
+{
+"codigo": "12",
+"nombre": "Electrónica e Instrumentación",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"07",
+"04"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"07"
+],
+"correlativas_aprobada": [
+"04"
+]
+},
+{
+"codigo": "13",
+"nombre": "Gestión de la Calidad",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"08",
+"01"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"08"
+],
+"correlativas_aprobada": [
+"01"
+]
+},
+{
+"codigo": "14",
+"nombre": "Taller y Práctica de Laboratorio (anual)",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"06",
+"08",
+"09",
+"04"
+],
+"tipo": "pps",
+"correlativas_regular": [
+"06",
+"08",
+"09"
+],
+"correlativas_aprobada": [
+"04"
+]
+},
+{
+"codigo": "15",
+"nombre": "Automatización Industrial II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"11",
+"06"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"11"
+],
+"correlativas_aprobada": [
+"06"
+]
+},
+{
+"codigo": "16",
+"nombre": "Robótica Técnica",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"12",
+"08"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"12"
+],
+"correlativas_aprobada": [
+"08"
+]
+},
+{
+"codigo": "17",
+"nombre": "Microcontroladores",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"11"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "19",
+"nombre": "Administración de la Producción y Mantenimiento",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"13"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"13"
+]
+},
+{
+"codigo": "20",
+"nombre": "Control de Máquinas Eléctricas",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"15",
+"16"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "21",
+"nombre": "Economía y Procesos Productivos",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"13"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"13"
+]
+},
+{
+"codigo": "22",
+"nombre": "Práctica Supervisada (anual)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 192,
+"creditos": null,
+"correlativas": [
+"14"
+],
+"tipo": "pps",
+"requisito": "Todas las asignaturas de 1º y 2º año cursadas",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"14"
+]
+},
+{
+"codigo": "23",
+"nombre": "Instrumentación y Comunicaciones Industriales",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"21"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "24",
+"nombre": "Higiene y Seguridad Industrial",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"19"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "25",
+"nombre": "Desarrollo de Proyectos",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"19",
+"14"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"19"
+],
+"correlativas_aprobada": [
+"14"
+]
+}
+]
+},
+"UNAB|Tecnicatura en Ciencias de Datos": {
+"universidad": "UNAB",
+"carrera": "Tecnicatura en Ciencias de Datos",
+"id": "UNAB_tec_ciencia_datos",
+"unidad_academica": "Universidad Nacional Almirante Guillermo Brown",
+"plan": "Tecnicatura Universitaria en Ciencias de Datos (correlativas Res. RR-171/24-CS)",
+"duracion_cuatrimestres": 5,
+"carga_horaria_total": 1472,
+"modalidad": "presencial",
+"fuente": "https://www.unab.edu.ar/tec-ciencias-datos/",
+"fuente_correlatividades_detalle": "https://www.unab.edu.ar/wp-content/uploads/2026/06/TEC.-UNIV.-CIENCIAS-DE-DATOS.pdf",
+"notas": "Plan de 2 años y medio; en correlativas, lo que va antes del \";\" se pide cursado y lo que va después, aprobado; comparte materias con la Licenciatura en Ciencias de Datos; el PDF no da créditos. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "269",
+"nombre": "Ciencia, Tecnología e Innovación",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "2",
+"nombre": "Matemática General",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "174",
+"nombre": "Herramientas Computacionales",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "281",
+"nombre": "Lógica",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "175",
+"nombre": "Introducción a la Programación",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"174"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "173",
+"nombre": "Análisis Matemático I",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5",
+"nombre": "Inglés",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "180",
+"nombre": "Probabilidad y Estadística",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"281"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "181",
+"nombre": "Recolección de Datos y Análisis Primario de la Información",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"175",
+"174"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "183",
+"nombre": "Inferencia Estadística y Reconocimiento de Patrones",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"180"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "184",
+"nombre": "Algoritmos y Estructuras de Datos",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"181",
+"175"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"181"
+],
+"correlativas_aprobada": [
+"175"
+]
+},
+{
+"codigo": "186",
+"nombre": "Gestión de Datos",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"181"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "188",
+"nombre": "Visualización de la Información",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"181"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "187",
+"nombre": "Modelado y Simulación",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"184",
+"186",
+"181"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"184",
+"186"
+],
+"correlativas_aprobada": [
+"181"
+]
+},
+{
+"codigo": "191",
+"nombre": "Inteligencia Artificial",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"183"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "190",
+"nombre": "Análisis Multivariado",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"184",
+"173"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"184"
+],
+"correlativas_aprobada": [
+"173"
+]
+},
+{
+"codigo": "189",
+"nombre": "Programación Avanzada",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"186"
+],
+"tipo": "obligatoria"
+}
+]
+},
+"UNAB|Tecnicatura en Comunicación Digital": {
+"universidad": "UNAB",
+"carrera": "Tecnicatura en Comunicación Digital",
+"id": "UNAB_tec_comunicacion_digital",
+"unidad_academica": "Universidad Nacional Almirante Guillermo Brown",
+"plan": "Tecnicatura en Comunicación Digital (correlativas Res. RR-86/22-CS)",
+"duracion_cuatrimestres": 6,
+"carga_horaria_total": 1648,
+"modalidad": "presencial",
+"fuente": "https://www.unab.edu.ar/tec-comunicacion-digital/",
+"fuente_correlatividades_detalle": "https://www.unab.edu.ar/wp-content/uploads/2026/06/Comunicacion-Digital-PE-2023.pdf",
+"notas": "Plan de 3 años; en correlativas, lo que va antes del \";\" se pide cursado y lo que va después, aprobado; el PDF no da créditos. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "1",
+"nombre": "Taller de Ciencia, Tecnología y Sociedad",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "96",
+"nombre": "Problemáticas de la Comunicación Social I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "97",
+"nombre": "Tecnologías Digitales I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5",
+"nombre": "Inglés",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "98",
+"nombre": "Culturas Digitales I",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"97"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "99",
+"nombre": "Psicología y Comunicación Social",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "100",
+"nombre": "Prácticas y Análisis del Discurso",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"96",
+"97"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "101",
+"nombre": "Tecnologías Digitales II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"96",
+"97"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"96"
+],
+"correlativas_aprobada": [
+"97"
+]
+},
+{
+"codigo": "102",
+"nombre": "Problemáticas de la Comunicación Social II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"96",
+"99",
+"97"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"96",
+"99"
+],
+"correlativas_aprobada": [
+"97"
+]
+},
+{
+"codigo": "103",
+"nombre": "Fundamentos del Big Data",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"97"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "104",
+"nombre": "Narrativas Digitales",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"99",
+"98",
+"96",
+"97"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"99",
+"98"
+],
+"correlativas_aprobada": [
+"96",
+"97"
+]
+},
+{
+"codigo": "105",
+"nombre": "Culturas Digitales II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"97",
+"98"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"97"
+],
+"correlativas_aprobada": [
+"98"
+]
+},
+{
+"codigo": "106",
+"nombre": "Periodismo Digital y Nuevos Medios I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"98",
+"96",
+"97"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"98"
+],
+"correlativas_aprobada": [
+"96",
+"97"
+]
+},
+{
+"codigo": "107",
+"nombre": "Pensamiento de Diseño I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"101",
+"96",
+"97"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"101"
+],
+"correlativas_aprobada": [
+"96",
+"97"
+]
+},
+{
+"codigo": "108",
+"nombre": "Comunicación Digital en Organizaciones",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"102",
+"96",
+"98",
+"104"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"102"
+],
+"correlativas_aprobada": [
+"96",
+"98",
+"104"
+]
+},
+{
+"codigo": "109",
+"nombre": "Planificación y Marketing Digital",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"101",
+"102",
+"108",
+"98",
+"99",
+"104"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"101",
+"102",
+"108"
+],
+"correlativas_aprobada": [
+"98",
+"99",
+"104"
+]
+},
+{
+"codigo": "110",
+"nombre": "Gestión de la Comunicación Digital",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"101",
+"105",
+"107",
+"98",
+"102",
+"104"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"101",
+"105",
+"107"
+],
+"correlativas_aprobada": [
+"98",
+"102",
+"104"
+]
+},
+{
+"codigo": "111",
+"nombre": "Lenguajes de Programación",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"105",
+"107",
+"97",
+"98",
+"103"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"105",
+"107"
+],
+"correlativas_aprobada": [
+"97",
+"98",
+"103"
+]
+},
+{
+"codigo": "112",
+"nombre": "Producción de Materiales Educativos Digitales",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"100",
+"105",
+"107",
+"99",
+"104"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"100",
+"105",
+"107"
+],
+"correlativas_aprobada": [
+"99",
+"104"
+]
+},
+{
+"codigo": "113",
+"nombre": "Periodismo Digital y Nuevos Medios II",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"100",
+"107",
+"109",
+"110",
+"102",
+"104",
+"106"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"100",
+"107",
+"109",
+"110"
+],
+"correlativas_aprobada": [
+"102",
+"104",
+"106"
+]
+},
+{
+"codigo": "114",
+"nombre": "Pensamiento de Diseño II",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"105",
+"101",
+"103",
+"104",
+"107"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"105"
+],
+"correlativas_aprobada": [
+"101",
+"103",
+"104",
+"107"
+]
+},
+{
+"codigo": "115",
+"nombre": "Taller de Producción y Edición Multimedia",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"109",
+"110",
+"104",
+"106"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"109",
+"110"
+],
+"correlativas_aprobada": [
+"104",
+"106"
+]
+},
+{
+"codigo": "116",
+"nombre": "Comunicación Digital de Gobierno y Ciudades Inteligentes",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"105",
+"110",
+"101",
+"103",
+"108"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"105",
+"110"
+],
+"correlativas_aprobada": [
+"101",
+"103",
+"108"
+]
+}
+]
+},
+"UNAB|Tecnicatura en Diseño y Desarrollo de Producto": {
+"universidad": "UNAB",
+"carrera": "Tecnicatura en Diseño y Desarrollo de Producto",
+"id": "UNAB_tec_desarrollo_producto",
+"unidad_academica": "Universidad Nacional Almirante Guillermo Brown",
+"plan": "Tecnicatura en Diseño y Desarrollo de Producto (correlativas Res. RR-163/22-CS)",
+"duracion_cuatrimestres": 6,
+"carga_horaria_total": 1616,
+"modalidad": "presencial",
+"fuente": "https://www.unab.edu.ar/tec-desarrollo-producto/",
+"fuente_correlatividades_detalle": "https://www.unab.edu.ar/wp-content/uploads/2026/06/Diseno-desarrollo-producto-PE-2023.pdf",
+"notas": "Plan de 3 años; en correlativas, lo que va antes del \";\" se pide cursado y lo que va después, aprobado; el PDF no da créditos. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "132",
+"nombre": "Fundamentos del Diseño",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "3",
+"nombre": "Medios de Representación y Dibujo Mecánico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "29",
+"nombre": "Matemática",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5",
+"nombre": "Inglés",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "1",
+"nombre": "Taller de Ciencia, Tecnología y Sociedad",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "133",
+"nombre": "Materiales",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"29"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "139",
+"nombre": "Morfología I",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"132",
+"3"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "135",
+"nombre": "Historia del Arte y el Diseño",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "4",
+"nombre": "Herramientas Computacionales y Programación para la Ingeniería y la Ciencia",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "140",
+"nombre": "Taller de Diseño I - Desarrollo de Producto",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"133",
+"3",
+"132"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "262",
+"nombre": "Representación y Modelado Digital",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"3",
+"132"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "264",
+"nombre": "Métodos del Diseño",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"132",
+"1"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"132"
+],
+"correlativas_aprobada": [
+"1"
+]
+},
+{
+"codigo": "263",
+"nombre": "Diseño Industrial",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"135",
+"1"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"135"
+],
+"correlativas_aprobada": [
+"1"
+]
+},
+{
+"codigo": "147",
+"nombre": "Tecnología y Producción I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"133",
+"29"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"133"
+],
+"correlativas_aprobada": [
+"29"
+]
+},
+{
+"codigo": "144",
+"nombre": "Taller de Diseño II - Forma y Función",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"140",
+"262",
+"132",
+"3"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"140",
+"262"
+],
+"correlativas_aprobada": [
+"132",
+"3"
+]
+},
+{
+"codigo": "265",
+"nombre": "Ciencia Aplicada al Diseño y Desarrollo de Productos",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"29",
+"133"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"29",
+"133"
+]
+},
+{
+"codigo": "143",
+"nombre": "Morfología II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"139",
+"132"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"139"
+],
+"correlativas_aprobada": [
+"132"
+]
+},
+{
+"codigo": "151",
+"nombre": "Tecnología y Producción II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"133",
+"147",
+"29"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"133",
+"147"
+],
+"correlativas_aprobada": [
+"29"
+]
+},
+{
+"codigo": "148",
+"nombre": "Taller de Diseño III - Concepto y Tecnología",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"144",
+"143",
+"147",
+"140"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"144",
+"143",
+"147"
+],
+"correlativas_aprobada": [
+"140"
+]
+},
+{
+"codigo": "138",
+"nombre": "Semiótica",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"135",
+"1"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"135"
+],
+"correlativas_aprobada": [
+"1"
+]
+},
+{
+"codigo": "150",
+"nombre": "Ergonomía",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"144",
+"140"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"144"
+],
+"correlativas_aprobada": [
+"140"
+]
+},
+{
+"codigo": "266",
+"nombre": "Gestión de Empresas de Diseño",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"147"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "268",
+"nombre": "Tecnología y Producción III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"265",
+"151"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"265"
+],
+"correlativas_aprobada": [
+"151"
+]
+},
+{
+"codigo": "136",
+"nombre": "Higiene y Seguridad Industrial",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"147"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"147"
+]
+},
+{
+"codigo": "267",
+"nombre": "Gestión de la Calidad",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"151",
+"144"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "152",
+"nombre": "Práctica Profesional Supervisada",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 80,
+"creditos": null,
+"correlativas": [
+"148",
+"151"
+],
+"tipo": "pps",
+"correlativas_regular": [
+"148"
+],
+"correlativas_aprobada": [
+"151"
+]
+},
+{
+"codigo": "153",
+"nombre": "Trabajo Final Integrador",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"268",
+"148",
+"262"
+],
+"tipo": "tesis",
+"correlativas_regular": [
+"268",
+"148"
+],
+"correlativas_aprobada": [
+"262"
+]
+}
+]
+},
+"UNAB|Tecnicatura en Gestión de las Organizaciones": {
+"universidad": "UNAB",
+"carrera": "Tecnicatura en Gestión de las Organizaciones",
+"id": "UNAB_tec_gestion_org",
+"unidad_academica": "Universidad Nacional Almirante Guillermo Brown",
+"plan": "Tecnicatura en Gestión de las Organizaciones (correlativas Res. RR-89/22-CS)",
+"duracion_cuatrimestres": 6,
+"carga_horaria_total": 1632,
+"modalidad": "presencial",
+"fuente": "https://www.unab.edu.ar/gestion/",
+"fuente_correlatividades_detalle": "https://www.unab.edu.ar/wp-content/uploads/2026/06/GESTION-PE-2023.pdf",
+"notas": "Plan de 3 años; en correlativas, lo que va antes del \";\" se pide cursado y lo que va después, aprobado; la Práctica supervisada es anual (96 hs por cuatrimestre) y se cargó una sola vez en el 5º cuatrimestre; los códigos son los números de orden del plan; el PDF no da créditos. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "01",
+"nombre": "Taller de Ciencia, Tecnología y Sociedad",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "27",
+"nombre": "Comunicación Institucional",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "28",
+"nombre": "Sistemas Contables I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "29",
+"nombre": "Matemática",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "05",
+"nombre": "Inglés",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "30",
+"nombre": "Economía",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"29"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "31",
+"nombre": "Administración",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "32",
+"nombre": "Problemáticas Socio Contemporáneas",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "33",
+"nombre": "Teoría y Comportamiento Organizacional",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"27"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "34",
+"nombre": "Sociología de las Organizaciones",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"33",
+"27"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"33"
+],
+"correlativas_aprobada": [
+"27"
+]
+},
+{
+"codigo": "35",
+"nombre": "Sistemas Contables II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"31",
+"28",
+"29"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"31"
+],
+"correlativas_aprobada": [
+"28",
+"29"
+]
+},
+{
+"codigo": "36",
+"nombre": "Gestión de la Producción",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"30",
+"31",
+"28",
+"29"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"30",
+"31"
+],
+"correlativas_aprobada": [
+"28",
+"29"
+]
+},
+{
+"codigo": "37",
+"nombre": "Estadística",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"31",
+"29"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"31"
+],
+"correlativas_aprobada": [
+"29"
+]
+},
+{
+"codigo": "38",
+"nombre": "Informática",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "39",
+"nombre": "Gestión de Cooperativas",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"27",
+"31",
+"33",
+"32"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"27",
+"31",
+"33",
+"32"
+]
+},
+{
+"codigo": "40",
+"nombre": "Gestión de Talento Humano y Relaciones Laborales",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"35",
+"36",
+"28",
+"30",
+"31",
+"33",
+"27"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"35",
+"36"
+],
+"correlativas_aprobada": [
+"28",
+"30",
+"31",
+"33",
+"27"
+]
+},
+{
+"codigo": "41",
+"nombre": "Gestión de Costos",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"35",
+"28"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"35"
+],
+"correlativas_aprobada": [
+"28"
+]
+},
+{
+"codigo": "42",
+"nombre": "Gestión de la Comercialización e Investigación Comercial",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"35",
+"36",
+"28"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"35",
+"36"
+],
+"correlativas_aprobada": [
+"28"
+]
+},
+{
+"codigo": "43",
+"nombre": "Taller y Práctica Profesionalizante",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"35",
+"36",
+"28",
+"30",
+"31",
+"33",
+"27"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"35",
+"36"
+],
+"correlativas_aprobada": [
+"28",
+"30",
+"31",
+"33",
+"27"
+]
+},
+{
+"codigo": "44",
+"nombre": "Legislación Comercial y Tributaria",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"28"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"28"
+]
+},
+{
+"codigo": "45",
+"nombre": "Estrategia Empresarial",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"42",
+"34",
+"36"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"42"
+],
+"correlativas_aprobada": [
+"34",
+"36"
+]
+},
+{
+"codigo": "46",
+"nombre": "Sistemas de Información para la Gestión de las Organizaciones",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"41",
+"34",
+"36",
+"38"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"41"
+],
+"correlativas_aprobada": [
+"34",
+"36",
+"38"
+]
+},
+{
+"codigo": "47",
+"nombre": "Práctica Supervisada (anual)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 192,
+"creditos": null,
+"correlativas": [
+"39",
+"40",
+"41",
+"42",
+"35",
+"36",
+"43"
+],
+"tipo": "pps",
+"correlativas_regular": [
+"39",
+"40",
+"41",
+"42"
+],
+"correlativas_aprobada": [
+"35",
+"36",
+"43"
+]
+},
+{
+"codigo": "48",
+"nombre": "Higiene, Seguridad y Gestión Ambiental",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"34"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"34"
+]
+},
+{
+"codigo": "49",
+"nombre": "Evaluación y Administración de Proyecto",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"46",
+"37",
+"41"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"46"
+],
+"correlativas_aprobada": [
+"37",
+"41"
+]
+},
+{
+"codigo": "50",
+"nombre": "Control de Gestión",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"46",
+"37",
+"41"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"46"
+],
+"correlativas_aprobada": [
+"37",
+"41"
+]
+}
+]
+},
+"UNAB|Tecnicatura en Logística y Transporte": {
+"universidad": "UNAB",
+"carrera": "Tecnicatura en Logística y Transporte",
+"id": "UNAB_tec_logistica",
+"unidad_academica": "Universidad Nacional Almirante Guillermo Brown",
+"plan": "Tecnicatura en Logística y Transporte (correlativas Res. RR-165/22-CS)",
+"duracion_cuatrimestres": 6,
+"carga_horaria_total": 1648,
+"modalidad": "presencial",
+"fuente": "https://www.unab.edu.ar/logistica/",
+"fuente_correlatividades_detalle": "https://www.unab.edu.ar/wp-content/uploads/2026/06/LOGISTICA-PE-2023.pdf",
+"notas": "Plan de 3 años; en correlativas, lo que va antes del \";\" se pide cursado y lo que va después, aprobado; la Práctica supervisada es anual (96 hs por cuatrimestre) y se cargó una sola vez en el 5º cuatrimestre; los códigos son los números de orden del plan; el PDF no da créditos. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "01",
+"nombre": "Taller de Ciencia, Tecnología y Sociedad",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "51",
+"nombre": "Logística I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "52",
+"nombre": "Matemática",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "53",
+"nombre": "Sociología de las Organizaciones",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "05",
+"nombre": "Inglés",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "54",
+"nombre": "Geografía e Integración Territorial",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "55",
+"nombre": "Distribución I",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"51"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "56",
+"nombre": "Economía",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"53"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "57",
+"nombre": "Principios de Administración",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "58",
+"nombre": "Estadística Aplicada a la Logística",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"51",
+"52"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"51"
+],
+"correlativas_aprobada": [
+"52"
+]
+},
+{
+"codigo": "59",
+"nombre": "Logística II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"55",
+"51"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"55"
+],
+"correlativas_aprobada": [
+"51"
+]
+},
+{
+"codigo": "60",
+"nombre": "Informática",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "61",
+"nombre": "Gestión Organizacional",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"57",
+"53"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"57"
+],
+"correlativas_aprobada": [
+"53"
+]
+},
+{
+"codigo": "62",
+"nombre": "Distribución II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"59",
+"55"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"59"
+],
+"correlativas_aprobada": [
+"55"
+]
+},
+{
+"codigo": "63",
+"nombre": "Gestión de Calidad de Producción y Servicio",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"55",
+"57"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"55",
+"57"
+]
+},
+{
+"codigo": "64",
+"nombre": "Administración de Inventario y Compras",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"59",
+"57"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"59"
+],
+"correlativas_aprobada": [
+"57"
+]
+},
+{
+"codigo": "65",
+"nombre": "Legislación Nacional e Internacional",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"53"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"53"
+]
+},
+{
+"codigo": "66",
+"nombre": "Portugués",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "67",
+"nombre": "Logística III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"59"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"59"
+]
+},
+{
+"codigo": "68",
+"nombre": "Higiene, Seguridad y Gestión Ambiental",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"63",
+"61"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"63"
+],
+"correlativas_aprobada": [
+"61"
+]
+},
+{
+"codigo": "69",
+"nombre": "Práctica Supervisada (anual)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 192,
+"creditos": null,
+"correlativas": [
+"62",
+"64",
+"54",
+"59",
+"61"
+],
+"tipo": "pps",
+"correlativas_regular": [
+"62",
+"64"
+],
+"correlativas_aprobada": [
+"54",
+"59",
+"61"
+]
+},
+{
+"codigo": "70",
+"nombre": "Sistemas de Información Aplicados",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"58",
+"64",
+"60"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"58",
+"64"
+],
+"correlativas_aprobada": [
+"60"
+]
+},
+{
+"codigo": "71",
+"nombre": "Marketing y Comercialización",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"61",
+"62"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"61",
+"62"
+]
+},
+{
+"codigo": "72",
+"nombre": "Diseño de Proyectos",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"67",
+"57",
+"61"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"67"
+],
+"correlativas_aprobada": [
+"57",
+"61"
+]
+}
+]
+},
+"UNAB|Tecnicatura en Programación": {
+"universidad": "UNAB",
+"carrera": "Tecnicatura en Programación",
+"id": "UNAB_tec_programacion",
+"unidad_academica": "Universidad Nacional Almirante Guillermo Brown",
+"plan": "Tecnicatura en Programación (correlativas Res. RR-55/21-CS)",
+"duracion_cuatrimestres": 6,
+"carga_horaria_total": 1632,
+"modalidad": "presencial",
+"fuente": "https://www.unab.edu.ar/programacion/",
+"fuente_correlatividades_detalle": "https://www.unab.edu.ar/wp-content/uploads/2026/06/Programacion-PE-2023.pdf",
+"notas": "Plan de 3 años; en correlativas, lo que va antes del \";\" se pide cursado y lo que va después, aprobado; la Práctica Profesional Supervisada pide 2º año cursado y 1º año aprobado; el PDF no da créditos. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "269",
+"nombre": "Ciencia, Tecnología e Innovación",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "2",
+"nombre": "Matemática General",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "184",
+"nombre": "Algoritmos y Estructuras de Datos",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "270",
+"nombre": "Organización de Computadoras",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "177",
+"nombre": "Álgebra",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "271",
+"nombre": "Estructuras de Datos",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"184"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "5",
+"nombre": "Inglés",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "189",
+"nombre": "Programación Avanzada",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"184"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "180",
+"nombre": "Probabilidad y Estadística",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"177",
+"2"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"177"
+],
+"correlativas_aprobada": [
+"2"
+]
+},
+{
+"codigo": "273",
+"nombre": "Desarrollo de Software",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"184"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "274",
+"nombre": "Inglés Comunicacional",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"5"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"5"
+]
+},
+{
+"codigo": "186",
+"nombre": "Gestión de Datos",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"271",
+"184"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"271"
+],
+"correlativas_aprobada": [
+"184"
+]
+},
+{
+"codigo": "183",
+"nombre": "Inferencia Estadística y Reconocimiento de Patrones",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"271",
+"180",
+"184"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"271",
+"180"
+],
+"correlativas_aprobada": [
+"184"
+]
+},
+{
+"codigo": "188",
+"nombre": "Visualización de la Información",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"271",
+"189",
+"184"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"271",
+"189"
+],
+"correlativas_aprobada": [
+"184"
+]
+},
+{
+"codigo": "275",
+"nombre": "Sistemas Operativos",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"186"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "276",
+"nombre": "Redes de Computadoras",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "277",
+"nombre": "Conceptos y Paradigmas de Lenguajes de Programación",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"271",
+"189"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"271",
+"189"
+]
+},
+{
+"codigo": "278",
+"nombre": "Programación Concurrente",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"275",
+"276",
+"189"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"275",
+"276"
+],
+"correlativas_aprobada": [
+"189"
+]
+},
+{
+"codigo": "191",
+"nombre": "Inteligencia Artificial",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"183"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "279",
+"nombre": "Metodologías Ágiles para el Desarrollo de Software",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"189",
+"186",
+"273"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"189",
+"186"
+],
+"correlativas_aprobada": [
+"273"
+]
+},
+{
+"codigo": "280",
+"nombre": "Práctica Profesional Supervisada (PPS)",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps",
+"requisito": "Tener cursado 2º año y aprobado 1º año de la carrera"
+}
+]
+},
+"UNAB|Tecnicatura en Prótesis Dental": {
+"universidad": "UNAB",
+"carrera": "Tecnicatura en Prótesis Dental",
+"id": "UNAB_tec_protesis_dental",
+"unidad_academica": "Universidad Nacional Almirante Guillermo Brown",
+"plan": "Tecnicatura en Prótesis Dental (correlativas según Res. RR-166/25-CS)",
+"duracion_cuatrimestres": 6,
+"carga_horaria_total": 1808,
+"modalidad": "presencial",
+"fuente": "https://www.unab.edu.ar/protesis-dental/",
+"fuente_correlatividades_detalle": "https://www.unab.edu.ar/wp-content/uploads/2026/10/protesis-2026.pdf",
+"notas": "No hay electivas; las PPS I y II son anuales, ubicadas en el primer cuatrimestre de su año, y sus horas son el total anual (128 hs por cuatrimestre la PPS I y 192 hs por cuatrimestre la PPS II, con lo que se llega al total de 1808 hs); los pares de códigos que el PDF une con guion se tomaron como dos correlativas distintas, y el PDF no da créditos. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "00269",
+"nombre": "Ciencia, Tecnología e innovación",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "00321",
+"nombre": "Digitalización I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "00322",
+"nombre": "Materiales Dentales I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "00247",
+"nombre": "Anatomía y biología bucal",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "00248",
+"nombre": "Oclusión",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"00321",
+"00322",
+"00247"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "00323",
+"nombre": "Materiales Dentales II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"00321",
+"00322",
+"00247"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "00029",
+"nombre": "Matemática",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "00324",
+"nombre": "Digitalización II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"00321",
+"00322",
+"00247"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "00251",
+"nombre": "Diagnóstico y odontología digital",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"00248",
+"00323",
+"00324",
+"00321",
+"00322",
+"00247"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "00325",
+"nombre": "Prótesis Fija I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"00248",
+"00323",
+"00324",
+"00321",
+"00322",
+"00247"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "00326",
+"nombre": "Diseño Digital I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"00248",
+"00323",
+"00324",
+"00321",
+"00322",
+"00247"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "00327",
+"nombre": "Práctica Profesional Supervisada I (anual)",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 256,
+"creditos": null,
+"correlativas": [
+"00248",
+"00323",
+"00324",
+"00321",
+"00322",
+"00247"
+],
+"tipo": "pps"
+},
+{
+"codigo": "00328",
+"nombre": "Prótesis Fija II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"00251",
+"00325",
+"00326",
+"00327",
+"00248",
+"00323",
+"00324"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "00329",
+"nombre": "Diseño Digital II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"00251",
+"00325",
+"00326",
+"00327",
+"00248",
+"00323",
+"00324"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "00005",
+"nombre": "Inglés",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "00330",
+"nombre": "Prótesis de Alta Complejidad",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"00328",
+"00329",
+"00251",
+"00325",
+"00326",
+"00327"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "00331",
+"nombre": "Diseño Digital III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"00328",
+"00329",
+"00251",
+"00325",
+"00326",
+"00327"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "00332",
+"nombre": "Práctica Profesional Supervisada II (anual)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 384,
+"creditos": null,
+"correlativas": [
+"00328",
+"00329",
+"00251",
+"00325",
+"00326",
+"00327"
+],
+"tipo": "pps"
+},
+{
+"codigo": "00252",
+"nombre": "Prótesis Removible",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"00330",
+"00331",
+"00332",
+"00251",
+"00325",
+"00326",
+"00327"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "00256",
+"nombre": "Procesos de Gestión del Laboratorio Dental",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"00330",
+"00331",
+"00332",
+"00251",
+"00325",
+"00326",
+"00327"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "00263",
+"nombre": "Ortodoncia y ortopedia",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"00330",
+"00331",
+"00332",
+"00251",
+"00325",
+"00326",
+"00327"
+],
+"tipo": "obligatoria"
+}
+]
+},
+"UNA|Licenciatura en Didáctica de la Música (Ciclo de Complementación Curricular)": {
+"universidad": "UNA",
+"carrera": "Licenciatura en Didáctica de la Música (Ciclo de Complementación Curricular)",
+"id": "UNA_lic_didactica_musica",
+"unidad_academica": "Departamento de Artes Musicales y Sonoras",
+"plan": "Licenciatura en Didáctica de la Música (Ciclo de Complementación Curricular) - Res. CS UNA Nº 0004/2021, RM Nº 246/2022",
+"duracion_cuatrimestres": 3,
+"carga_horaria_total": 640,
+"modalidad": "presencial",
+"fuente": "https://musicalesysonoras.una.edu.ar/carreras/ciclo-de-complementacion-curricular-de-licenciatura-en-didactica-de-la-musica_35219",
+"fuente_correlatividades_detalle": "http://assets.una.edu.ar/files/file/r-cs-0004-2021-licenciatura-en-didactica-de-la-musica.pdf",
+"notas": "Ingreso para egresados de universidades o institutos superiores (estatales o privados) con título de Profesor/a, Profesor/a Nacional o Profesor/a Superior de Música, de carreras de al menos 4 años y 2000 horas reloj (o 3000 horas cátedra); el Seminario Electivo (32 hs) no tiene oferta ni reglas definidas; las fuentes no dan códigos, créditos ni correlatividades, así que los códigos son inventados y la correlativa CPDMC1→CPDMC2 no se incluye porque no figura. Extraído de la documentación oficial publicada por la universidad; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "CPDMC1",
+"nombre": "Corrientes Pedagógico-didácticas Musicales Contemporáneas I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SEMMUS",
+"nombre": "Semiótica de la música",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MUSAAV",
+"nombre": "Música y artes audiovisuales",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TECEDM",
+"nombre": "Tecnología aplicada a la educación musical",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CPDMC2",
+"nombre": "Corrientes Pedagógico-didácticas Musicales Contemporáneas II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MUSAES",
+"nombre": "Música y artes escénicas",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MUSAEW",
+"nombre": "Música y artes de la escritura",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SEMELE",
+"nombre": "Seminario Electivo",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "MUSIND",
+"nombre": "Música e industrias culturales",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DGPMUS",
+"nombre": "Diseño y gestión de proyectos musicales en contextos diversos",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "METINV",
+"nombre": "Metodología de la investigación musical",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 32,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TTIF",
+"nombre": "Taller de Trabajo Integrador Final",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis",
+"requisito": "Trabajo Integrador Final: investigación, producción o proyecto de intervención didáctico-musical original"
+}
+]
 }
 }
