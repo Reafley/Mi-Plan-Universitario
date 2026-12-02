@@ -63607,5 +63607,6140 @@
 "tipo": "obligatoria"
 }
 ]
+},
+"UBA|Licenciatura en Ciencias de la Educación": {
+"universidad": "UBA",
+"carrera": "Licenciatura en Ciencias de la Educación",
+"id": "UBA_lic_ciencias_educacion",
+"unidad_academica": "Facultad de Filosofía y Letras (FFyL)",
+"plan": "Plan de estudios 2016 con modificaciones 2024 (texto ordenado aprobado por RESCS-2024-1561-E-UBA-REC, anexo ACS-2024-304-UBA-SG#REC)",
+"duracion_cuatrimestres": 12,
+"carga_horaria_total": 3488,
+"modalidad": "presencial",
+"fuente": "http://educacion.filo.uba.ar/",
+"fuente_correlatividades_detalle": "https://educacion.filo.uba.ar/sites/educacion.filo.uba.ar/files/2026-05/RESOLUCION%20PLAN%20DE%20ESTUDIOS%20LICENCIATURA%202016%20CON%20MODIFICACIONES%202024.pdf",
+"notas": "Se carga la Orientación A; las otras 6 orientaciones (B a G) tienen 5 materias propias cada una y comparten el resto del plan. Tres ciclos: CBC (6 materias: 5 obligatorias y 1 electiva entre Antropologia, Ciencia Politica, Economia, Principios de DDHH y Derecho Constitucional, o Semiologia), Ciclo de Formacion General (18 asignaturas, requiere CBC aprobado) y Ciclo de Formacion Orientada (7 orientaciones, F y G con suborientaciones, 11 asignaturas por recorrido, por lo que las filas CFO son alternativas entre si); electivas y optativas incluyen materias de otro CFO, seminarios PST y materias de otras carreras UBA, y el titulo exige dos idiomas extranjeros (uno latino y otro sajon, tres niveles cada uno), no se menciona diferencia con el Profesorado, la duracion teorica es de 6 anos (la web dice 5), los 12 cuatrimestres son derivados de esa duracion, los creditos no figuran, y las horas de Proyecto II/III de Formacion Docente y la ubicacion por cuatrimestre son inferidas del texto (no verificadas)|https://educacion.filo.uba.ar/sites/educacion.filo.uba.ar/files/2026-05/RESOLUCION%20PLAN%20DE%20ESTUDIOS%20LICENCIATURA%202016%20CON%20MODIFICACIONES%202024.pdf Extraído del PDF oficial del plan; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "SOCESTADO",
+"nombre": "Introducción al conocimiento de la sociedad y el Estado",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "PENSCI",
+"nombre": "Introducción al pensamiento científico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "SOCCBC",
+"nombre": "Sociología (CBC)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "PSICBC",
+"nombre": "Psicología (CBC)",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "FILCBC",
+"nombre": "Filosofía (CBC)",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "CBCELEC",
+"nombre": "Electiva CBC (una a elegir: Antropología; Ciencia Política; Economía; Principios de Derechos Humanos y Derecho Constitucional; Semiología)",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "PED",
+"nombre": "Pedagogía",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"SOCESTADO",
+"PENSCI",
+"SOCCBC",
+"PSICBC",
+"FILCBC",
+"CBCELEC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HSGE",
+"nombre": "Historia social general de la educación",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"SOCESTADO",
+"PENSCI",
+"SOCCBC",
+"PSICBC",
+"FILCBC",
+"CBCELEC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SOCEDU",
+"nombre": "Sociología de la educación",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"SOCESTADO",
+"PENSCI",
+"SOCCBC",
+"PSICBC",
+"FILCBC",
+"CBCELEC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TPSUB",
+"nombre": "Teorías psicológicas de la subjetividad",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"SOCESTADO",
+"PENSCI",
+"SOCCBC",
+"PSICBC",
+"FILCBC",
+"CBCELEC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PPC",
+"nombre": "Problemas pedagógicos contemporáneos",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"PED"
+],
+"tipo": "obligatoria",
+"requisito": "cursar: PED regularizada; aprobar: PED aprobada"
+},
+{
+"codigo": "FILED",
+"nombre": "Filosofía de la educación",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"PED"
+],
+"tipo": "obligatoria",
+"requisito": "cursar: PED regularizada; aprobar: PED aprobada"
+},
+{
+"codigo": "EDISC",
+"nombre": "Educación y discapacidades",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"PED"
+],
+"tipo": "obligatoria",
+"requisito": "cursar: PED regularizada; aprobar: PED aprobada"
+},
+{
+"codigo": "DID1",
+"nombre": "Didáctica I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"PED"
+],
+"tipo": "obligatoria",
+"requisito": "cursar: PED regularizada; aprobar: PED aprobada"
+},
+{
+"codigo": "EXS",
+"nombre": "Educación y experiencias socio-comunitarias",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"PED"
+],
+"tipo": "obligatoria",
+"requisito": "cursar: PED regularizada; aprobar: PED aprobada"
+},
+{
+"codigo": "DID2",
+"nombre": "Didáctica II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"DID1"
+],
+"tipo": "obligatoria",
+"requisito": "cursar: DID1 regularizada; aprobar: DID1 aprobada"
+},
+{
+"codigo": "PSIED",
+"nombre": "Psicología educacional",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"TPSUB"
+],
+"tipo": "obligatoria",
+"requisito": "cursar: TPSUB regularizada; aprobar: TPSUB aprobada"
+},
+{
+"codigo": "HEDAR",
+"nombre": "Historia de la educación argentina",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"HSGE"
+],
+"tipo": "obligatoria",
+"requisito": "cursar: HSGE regularizada; aprobar: HSGE aprobada"
+},
+{
+"codigo": "EDTEC",
+"nombre": "Educación y tecnologías",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"DID1"
+],
+"tipo": "obligatoria",
+"requisito": "cursar: DID1 regularizada; aprobar: DID1 aprobada"
+},
+{
+"codigo": "POLED",
+"nombre": "Política educacional",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"HEDAR"
+],
+"tipo": "obligatoria",
+"requisito": "cursar: HEDAR regularizada; aprobar: HEDAR aprobada"
+},
+{
+"codigo": "ADMED",
+"nombre": "Administración de la educación",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"HEDAR"
+],
+"tipo": "obligatoria",
+"requisito": "cursar: HEDAR regularizada; aprobar: HEDAR aprobada"
+},
+{
+"codigo": "INV1",
+"nombre": "Investigación educacional I",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"TPSUB",
+"SOCEDU"
+],
+"tipo": "obligatoria",
+"requisito": "cursar: TPSUB y SOCEDU regularizadas; aprobar: TPSUB y SOCEDU aprobadas"
+},
+{
+"codigo": "INV2",
+"nombre": "Investigación educacional II",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"INV1"
+],
+"tipo": "obligatoria",
+"requisito": "cursar: INV1 regularizada; aprobar: INV1 aprobada"
+},
+{
+"codigo": "PRO1",
+"nombre": "Proyecto I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"INV1",
+"HSGE",
+"PED"
+],
+"tipo": "obligatoria",
+"requisito": "cursar: INV1 y HSGE regularizadas; aprobar: INV1, HSGE y PED aprobadas"
+},
+{
+"codigo": "IDSAJ1",
+"nombre": "Idioma sajón nivel elemental",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IDLAT1",
+"nombre": "Idioma latino nivel elemental",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A25",
+"nombre": "Historia de la educación latinoamericana",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"DID1",
+"PSIED",
+"INV1",
+"PRO1",
+"EXS",
+"POLED"
+],
+"tipo": "obligatoria",
+"requisito": "cursar: CFG regularizadas; aprobar: CFG aprobadas"
+},
+{
+"codigo": "A26",
+"nombre": "Teorías sociológicas y educación",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A27",
+"nombre": "Problemas sociales y culturales de la educación en América Latina",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A28",
+"nombre": "Investigación socio histórica cultural en educación",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A29",
+"nombre": "Proyecto II (Investigación)",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "A30",
+"nombre": "Proyecto III (Práctica profesional o intervención)",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ELEC1",
+"nombre": "Materia electiva de otro CFO o del propio CFO (dos a elegir, 96 h c/u)",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "SEMPST",
+"nombre": "Seminario de Prácticas Socioeducativas Territorializadas (PST) (64 o 96 h segun CFO)",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "SEMCFO",
+"nombre": "Seminario aprobado para el CFO elegido o materia de otro CFO",
+"cuatrimestre": 12,
+"anio": 6,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "UBA",
+"nombre": "Materia de otra carrera de la UBA (FFyL o UBA)",
+"cuatrimestre": 12,
+"anio": 6,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "IDSAJ2",
+"nombre": "Idioma sajón nivel medio",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"IDSAJ1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IDLAT2",
+"nombre": "Idioma latino nivel medio",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"IDLAT1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IDSAJ3",
+"nombre": "Idioma sajón nivel superior",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"IDSAJ2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IDLAT3",
+"nombre": "Idioma latino nivel superior",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"IDLAT2"
+],
+"tipo": "obligatoria"
+}
+]
+},
+"UBA|Licenciatura en Historia": {
+"universidad": "UBA",
+"carrera": "Licenciatura en Historia",
+"id": "UBA_lic_historia",
+"unidad_academica": "Facultad de Filosofía y Letras (FFyL)",
+"plan": "2024 (documento aprobado por el Consejo Directivo)",
+"titulo_intermedio": "-",
+"duracion_cuatrimestres": 12,
+"carga_horaria_total": 2848,
+"creditos_totales": null,
+"modalidad": "presencial",
+"fuente": "http://historia.filo.uba.ar/",
+"fuente_correlatividades_detalle": "https://drive.google.com/file/d/1EhlvpALAcMID5WLcb45sSwFzughhknsh/view",
+"notas": "Cuatro ciclos: CBC (6 materias), Ciclo de Formación General (Historia Social General y 3 electivas a elegir entre Historia Social de la Ciencia y la Técnica, de los Sistemas Económicos, del Pensamiento Político, del Pensamiento Económico, del Pensamiento Sociológico, o de la Colonización y Descolonización), Ciclo de Formación Específica (12 obligatorias, 3 electivas u optativas, un seminario PST y un seminario de investigación) y Ciclo de Graduación (Tesis o 2 seminarios de investigación adicionales). Las 12 obligatorias del CFE piden Historia Social General y 1 materia del CFG; los seminarios y la tesis piden 10 materias del CFG o CFE. Idiomas: 3 niveles de un idioma sajón y 3 de uno latino (uno puede acreditarse con lengua originaria o clásica). La ubicación por cuatrimestre es sugerida; el plan no la fija.",
+"materias": [
+{
+"codigo": "ICSE",
+"nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "IPC",
+"nombre": "Introducción al Pensamiento Científico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "SEM",
+"nombre": "Semiología",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "PSI",
+"nombre": "Psicología",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "CBCE1",
+"nombre": "Electiva CBC (1 de 2)",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc",
+"requisito": "Entre Sociología, Antropología, Ciencia Política, Filosofía, Principios Generales del Derecho Privado, Principios de Derechos Humanos y Derecho Constitucional y Economía"
+},
+{
+"codigo": "CBCE2",
+"nombre": "Electiva CBC (2 de 2)",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc",
+"requisito": "Misma lista que la electiva 1"
+},
+{
+"codigo": "HSG",
+"nombre": "Historia Social General",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"SEM",
+"PSI",
+"CBCE1",
+"CBCE2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CFGE1",
+"nombre": "Electiva del Ciclo de Formación General (1 de 3)",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"SEM",
+"PSI",
+"CBCE1",
+"CBCE2"
+],
+"tipo": "optativa"
+},
+{
+"codigo": "CFGE2",
+"nombre": "Electiva del Ciclo de Formación General (2 de 3)",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"SEM",
+"PSI",
+"CBCE1",
+"CBCE2"
+],
+"tipo": "optativa"
+},
+{
+"codigo": "CFGE3",
+"nombre": "Electiva del Ciclo de Formación General (3 de 3)",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"SEM",
+"PSI",
+"CBCE1",
+"CBCE2"
+],
+"tipo": "optativa"
+},
+{
+"codigo": "HA1",
+"nombre": "Historia Antigua I (Oriente)",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"HSG"
+],
+"tipo": "obligatoria",
+"requisito": "y 1 materia del CFG"
+},
+{
+"codigo": "HAM1",
+"nombre": "Historia de América I (de los orígenes hasta la conquista)",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"HSG"
+],
+"tipo": "obligatoria",
+"requisito": "y 1 materia del CFG"
+},
+{
+"codigo": "IS1",
+"nombre": "Idioma sajón - Nivel 1",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"SEM",
+"PSI",
+"CBCE1",
+"CBCE2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HA2",
+"nombre": "Historia Antigua II (Clásica)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"HSG"
+],
+"tipo": "obligatoria",
+"requisito": "y 1 materia del CFG"
+},
+{
+"codigo": "HAM2",
+"nombre": "Historia de América II (Colonial)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"HSG"
+],
+"tipo": "obligatoria",
+"requisito": "y 1 materia del CFG"
+},
+{
+"codigo": "HARG1",
+"nombre": "Historia Argentina I (1776-1862)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"HSG"
+],
+"tipo": "obligatoria",
+"requisito": "y 1 materia del CFG"
+},
+{
+"codigo": "IS2",
+"nombre": "Idioma sajón - Nivel 2",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"IS1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HMED",
+"nombre": "Historia Medieval",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"HSG"
+],
+"tipo": "obligatoria",
+"requisito": "y 1 materia del CFG"
+},
+{
+"codigo": "HAM3",
+"nombre": "Historia de América III (Independiente)",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"HSG"
+],
+"tipo": "obligatoria",
+"requisito": "y 1 materia del CFG"
+},
+{
+"codigo": "HARG2",
+"nombre": "Historia Argentina II (1862-1916)",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"HSG"
+],
+"tipo": "obligatoria",
+"requisito": "y 1 materia del CFG"
+},
+{
+"codigo": "IS3",
+"nombre": "Idioma sajón - Nivel 3",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"IS2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HMOD",
+"nombre": "Historia Moderna",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"HSG"
+],
+"tipo": "obligatoria",
+"requisito": "y 1 materia del CFG"
+},
+{
+"codigo": "HARG3",
+"nombre": "Historia Argentina III (1916 hasta la fecha)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"HSG"
+],
+"tipo": "obligatoria",
+"requisito": "y 1 materia del CFG"
+},
+{
+"codigo": "IL1",
+"nombre": "Idioma latino - Nivel 1",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"SEM",
+"PSI",
+"CBCE1",
+"CBCE2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HCON",
+"nombre": "Historia Contemporánea",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"HSG"
+],
+"tipo": "obligatoria",
+"requisito": "y 1 materia del CFG"
+},
+{
+"codigo": "THH",
+"nombre": "Teoría e Historia de la Historiografía",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"HSG"
+],
+"tipo": "obligatoria",
+"requisito": "y 1 materia del CFG"
+},
+{
+"codigo": "IL2",
+"nombre": "Idioma latino - Nivel 2",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"IL1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CFEE1",
+"nombre": "Electiva u optativa del CFE (1 de 3)",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Historia de España, de los EE.UU., de Rusia, Problemas Latinoamericanos Contemporáneos, Geografía y Demografía Histórica, Métodos Cuantitativos, Asia y África Contemporáneas, Prehistoria y Arqueología Americana, Problemas Mundiales Contemporáneos, una electiva del CFG no cursada, una optativa de Historia o una materia de otra carrera aprobada por el Departamento"
+},
+{
+"codigo": "CFEE2",
+"nombre": "Electiva u optativa del CFE (2 de 3)",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Misma lista que la electiva 1"
+},
+{
+"codigo": "IL3",
+"nombre": "Idioma latino - Nivel 3",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"IL2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CFEE3",
+"nombre": "Electiva u optativa del CFE (3 de 3)",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Misma lista que la electiva 1"
+},
+{
+"codigo": "PST",
+"nombre": "Seminario de Prácticas Socioeducativas Territorializadas (PST)",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps",
+"requisito": "10 materias del CFG o CFE"
+},
+{
+"codigo": "SINV",
+"nombre": "Seminario de Investigación",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "10 materias del CFG o CFE"
+},
+{
+"codigo": "TESIS",
+"nombre": "Tesis de Licenciatura (o 2 seminarios de investigación adicionales)",
+"cuatrimestre": 12,
+"anio": 6,
+"horas": 128,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis",
+"requisito": "10 materias del CFG o CFE"
+}
+]
+},
+"UBA|Licenciatura en Geografía": {
+"universidad": "UBA",
+"carrera": "Licenciatura en Geografía",
+"id": "UBA_lic_geografia",
+"unidad_academica": "Facultad de Filosofía y Letras (FFyL)",
+"plan": "2020 (texto ordenado, Res. CS 557/20)",
+"titulo_intermedio": "-",
+"duracion_cuatrimestres": 12,
+"carga_horaria_total": 2880,
+"creditos_totales": null,
+"modalidad": "presencial",
+"fuente": "https://geografia.filo.uba.ar/content/plan-de-estudios",
+"fuente_correlatividades_detalle": "https://drive.google.com/file/d/1GtlVhww2NTeO4-xQNklSv2plOimhs_r8/view",
+"notas": "Se carga la Orientación en Geografía Natural. La Orientación Humanístico-Social comparte el CBC y el Ciclo de Formación General, y su CFO tiene 15 materias distintas (5 del área Humanístico-Social, 3 del Departamento, 1 natural, 1 instrumental, 2 de Historia o Antropología y 3 de Economía, Sociología o Ciencia Política). Una de las electivas del CFO debe ser un seminario PST. Ciclo de Graduación a elegir: 3 seminarios de graduación (192 h), Seminario de Diseño de Investigación más tesis (314 h), o Seminario de Diseño más 200 horas de investigación (264 h). Idiomas: 3 niveles de un idioma anglosajón y 3 de uno latino. La ubicación por cuatrimestre es sugerida.",
+"materias": [
+{
+"codigo": "ICSE",
+"nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "IPC",
+"nombre": "Introducción al Pensamiento Científico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "ECO",
+"nombre": "Economía",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "ANT",
+"nombre": "Antropología",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "SOC",
+"nombre": "Sociología",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "SEM",
+"nombre": "Semiología",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "IGEO",
+"nombre": "Introducción a la Geografía",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 112,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"ECO",
+"ANT",
+"SOC",
+"SEM"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HSG",
+"nombre": "Historia Social General",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"ECO",
+"ANT",
+"SOC",
+"SEM"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CART",
+"nombre": "Cartografía",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"ECO",
+"ANT",
+"SOC",
+"SEM"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GFIS",
+"nombre": "Geografía Física",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 112,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"ECO",
+"ANT",
+"SOC",
+"SEM"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ECOB",
+"nombre": "Ecología y Biogeografía",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 112,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"ECO",
+"ANT",
+"SOC",
+"SEM"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GECO",
+"nombre": "Geografía Económica",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"ECO",
+"ANT",
+"SOC",
+"SEM"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GSOC",
+"nombre": "Geografía Social",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"ECO",
+"ANT",
+"SOC",
+"SEM"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MET",
+"nombre": "Metodología de la Investigación",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 112,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"ECO",
+"ANT",
+"SOC",
+"SEM"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GEOM1",
+"nombre": "Geomorfología I (estructural)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"GFIS",
+"CART"
+],
+"tipo": "obligatoria",
+"requisito": "y dos materias más del CFG"
+},
+{
+"codigo": "CLIM",
+"nombre": "Climatología",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"GFIS",
+"CART"
+],
+"tipo": "obligatoria",
+"requisito": "y dos materias más del CFG"
+},
+{
+"codigo": "SENS",
+"nombre": "Sensores Remotos (análisis visual)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"CART"
+],
+"tipo": "obligatoria",
+"requisito": "Geografía Física o Ecología y Biogeografía, y dos materias más del CFG"
+},
+{
+"codigo": "IAS1",
+"nombre": "Idioma anglosajón - Nivel 1",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"ECO",
+"ANT",
+"SOC",
+"SEM"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "GEOM2",
+"nombre": "Geomorfología II (climática)",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"GFIS",
+"CART",
+"CLIM"
+],
+"tipo": "obligatoria",
+"requisito": "y una materia más del CFG"
+},
+{
+"codigo": "NAT1",
+"nombre": "Materia o seminario del Área Natural I",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"CART"
+],
+"tipo": "optativa",
+"requisito": "Geografía Física o Ecología y Biogeografía, y otras dos materias del CFG"
+},
+{
+"codigo": "HS1",
+"nombre": "Materia o seminario del Área Humanístico-social I",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"CART"
+],
+"tipo": "optativa",
+"requisito": "Geografía Física o Ecología y Biogeografía, y otras dos materias del CFG"
+},
+{
+"codigo": "IAS2",
+"nombre": "Idioma anglosajón - Nivel 2",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"IAS1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "NAT2",
+"nombre": "Materia o seminario del Área Natural II",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"CART"
+],
+"tipo": "optativa",
+"requisito": "Geografía Física o Ecología y Biogeografía, y otras dos materias del CFG"
+},
+{
+"codigo": "HS2",
+"nombre": "Materia o seminario del Área Humanístico-social II",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"CART"
+],
+"tipo": "optativa",
+"requisito": "Geografía Física o Ecología y Biogeografía, y otras dos materias del CFG"
+},
+{
+"codigo": "INS1",
+"nombre": "Materia o seminario del Área Instrumental I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"CART"
+],
+"tipo": "optativa",
+"requisito": "Geografía Física o Ecología y Biogeografía, y otras dos materias del CFG"
+},
+{
+"codigo": "IAS3",
+"nombre": "Idioma anglosajón - Nivel 3",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"IAS2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "NAT3",
+"nombre": "Materia o seminario del Área Natural III",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"CART"
+],
+"tipo": "optativa",
+"requisito": "Geografía Física o Ecología y Biogeografía, y otras dos materias del CFG"
+},
+{
+"codigo": "HS3",
+"nombre": "Materia o seminario del Área Humanístico-social III",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"CART"
+],
+"tipo": "optativa",
+"requisito": "Geografía Física o Ecología y Biogeografía, y otras dos materias del CFG"
+},
+{
+"codigo": "INS2",
+"nombre": "Materia o seminario del Área Instrumental II",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"CART"
+],
+"tipo": "optativa",
+"requisito": "Geografía Física o Ecología y Biogeografía, y otras dos materias del CFG"
+},
+{
+"codigo": "IL1",
+"nombre": "Idioma latino - Nivel 1",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"ECO",
+"ANT",
+"SOC",
+"SEM"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DEP1",
+"nombre": "Materia o seminario del Departamento de Geografía I",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"CART"
+],
+"tipo": "optativa",
+"requisito": "Cualquier área; una de las electivas del CFO debe ser un seminario PST"
+},
+{
+"codigo": "DEP2",
+"nombre": "Materia o seminario del Departamento de Geografía II",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"CART"
+],
+"tipo": "optativa",
+"requisito": "Cualquier área"
+},
+{
+"codigo": "IL2",
+"nombre": "Idioma latino - Nivel 2",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"IL1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DEP3",
+"nombre": "Materia o seminario del Departamento de Geografía III",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"CART"
+],
+"tipo": "optativa",
+"requisito": "Cualquier área"
+},
+{
+"codigo": "IL3",
+"nombre": "Idioma latino - Nivel 3",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"IL2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CG",
+"nombre": "Ciclo de Graduación (3 seminarios de graduación, tesis o 200 h de investigación)",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": 192,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis"
+}
+]
+},
+"UBA|Licenciatura en Artes": {
+"universidad": "UBA",
+"carrera": "Licenciatura en Artes",
+"id": "UBA_lic_artes",
+"unidad_academica": "Facultad de Filosofía y Letras (FFyL)",
+"plan": "2024 (EX-2024-05509890-UBA-DME#FFYL)",
+"titulo_intermedio": "-",
+"duracion_cuatrimestres": 10,
+"carga_horaria_total": 3008,
+"creditos_totales": null,
+"modalidad": "presencial",
+"fuente": "https://artes.filo.uba.ar/licenciatura-en-artes",
+"fuente_correlatividades_detalle": "https://drive.google.com/file/d/1o7kW-PG6fs7wIEfaSP1RU1_Mp3RJj2zP/view",
+"notas": "Se carga la Orientación Artes Visuales. Las demás orientaciones (Música, Artes Escénicas, Cine y Artes Audiovisuales, Arte Latinoamericano y Argentino, Arte Moderno y Contemporáneo) comparten el CBC, el Ciclo Troncal de 8 materias, el Seminario de Gestión y Políticas Culturales (PST) y el seminario optativo, y cambian las materias de orientación. Idiomas: 3 niveles de un idioma latino (italiano, francés o portugués) y 3 de uno sajón (inglés o alemán). El grupo introductorio del Ciclo Troncal son las cuatro Introducciones. La ubicación por cuatrimestre es sugerida.",
+"materias": [
+{
+"codigo": "ICSE",
+"nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "IPC",
+"nombre": "Introducción al Pensamiento Científico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "FIL",
+"nombre": "Filosofía",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "SEM",
+"nombre": "Semiología",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "CBCE1",
+"nombre": "Electiva CBC (1 de 2)",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc",
+"requisito": "Entre Antropología, Sociología, Economía, Psicología y Ciencia Política"
+},
+{
+"codigo": "CBCE2",
+"nombre": "Electiva CBC (2 de 2)",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc",
+"requisito": "Misma lista que la electiva 1"
+},
+{
+"codigo": "IAV",
+"nombre": "Introducción a las Artes Visuales",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"FIL",
+"SEM",
+"CBCE1",
+"CBCE2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IMUS",
+"nombre": "Introducción a la Música",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"FIL",
+"SEM",
+"CBCE1",
+"CBCE2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IAE",
+"nombre": "Introducción a las Artes Escénicas",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"FIL",
+"SEM",
+"CBCE1",
+"CBCE2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ICINE",
+"nombre": "Introducción al Cine y las Artes Audiovisuales",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"FIL",
+"SEM",
+"CBCE1",
+"CBCE2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EST",
+"nombre": "Estética",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"FIL",
+"SEM",
+"CBCE1",
+"CBCE2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TMC",
+"nombre": "Teoría de los Medios y de la Comunicación",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"FIL",
+"SEM",
+"CBCE1",
+"CBCE2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SAA",
+"nombre": "Sociología y Antropología del Arte",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"FIL",
+"SEM",
+"CBCE1",
+"CBCE2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PSA",
+"nombre": "Psicología del Arte",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"FIL",
+"SEM",
+"CBCE1",
+"CBCE2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AVA1",
+"nombre": "Materia de la Orientación Artes Visuales A (1 de 3)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"IAV",
+"IMUS",
+"IAE",
+"ICINE"
+],
+"tipo": "optativa",
+"requisito": "Historia de las Artes Visuales: Antigüedad, Edad Media, Europa siglos XIV-XVI, XVI-XVIII, XVIII-XX o siglos XX-XXI"
+},
+{
+"codigo": "AVA2",
+"nombre": "Materia de la Orientación Artes Visuales A (2 de 3)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"IAV",
+"IMUS",
+"IAE",
+"ICINE"
+],
+"tipo": "optativa",
+"requisito": "Misma lista que A1"
+},
+{
+"codigo": "AVB1",
+"nombre": "Materia de la Orientación Artes Visuales B (1 de 3)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"IAV",
+"IMUS",
+"IAE",
+"ICINE"
+],
+"tipo": "optativa",
+"requisito": "Historia de las Artes Visuales: América Prehispánica, América siglos XVI-XVIII, América Latina y el Caribe siglos XIX-XXI, Argentina siglos XVI-XIX o XX-XXI"
+},
+{
+"codigo": "IDS1",
+"nombre": "Idioma sajón - Nivel 1",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"FIL",
+"SEM",
+"CBCE1",
+"CBCE2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AVA3",
+"nombre": "Materia de la Orientación Artes Visuales A (3 de 3)",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"IAV",
+"IMUS",
+"IAE",
+"ICINE"
+],
+"tipo": "optativa",
+"requisito": "Misma lista que A1"
+},
+{
+"codigo": "AVB2",
+"nombre": "Materia de la Orientación Artes Visuales B (2 de 3)",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"IAV",
+"IMUS",
+"IAE",
+"ICINE"
+],
+"tipo": "optativa",
+"requisito": "Misma lista que B1"
+},
+{
+"codigo": "AVC",
+"nombre": "Materia de la Orientación Artes Visuales C",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"IAV",
+"IMUS",
+"IAE",
+"ICINE"
+],
+"tipo": "optativa",
+"requisito": "Estudios sobre Fotografía o Taller de Prácticas Artísticas"
+},
+{
+"codigo": "IDS2",
+"nombre": "Idioma sajón - Nivel 2",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"IDS1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AVB3",
+"nombre": "Materia de la Orientación Artes Visuales B (3 de 3)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"IAV",
+"IMUS",
+"IAE",
+"ICINE"
+],
+"tipo": "optativa",
+"requisito": "Misma lista que B1"
+},
+{
+"codigo": "THAV",
+"nombre": "Teoría e Historiografía de las Artes Visuales",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"IAV",
+"IMUS",
+"IAE",
+"ICINE"
+],
+"tipo": "obligatoria",
+"requisito": "y 2 materias del grupo Orientación Artes Visuales"
+},
+{
+"codigo": "DA1",
+"nombre": "Materia del Departamento de Artes (1 de 3)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"IAV",
+"IMUS",
+"IAE",
+"ICINE"
+],
+"tipo": "optativa",
+"requisito": "Una materia del Departamento no cursada como electiva de la orientación"
+},
+{
+"codigo": "IDS3",
+"nombre": "Idioma sajón - Nivel 3",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"IDS2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DA2",
+"nombre": "Materia del Departamento de Artes (2 de 3)",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"IAV",
+"IMUS",
+"IAE",
+"ICINE"
+],
+"tipo": "optativa",
+"requisito": "Misma regla que DA1"
+},
+{
+"codigo": "DA3",
+"nombre": "Materia del Departamento de Artes (3 de 3)",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"IAV",
+"IMUS",
+"IAE",
+"ICINE"
+],
+"tipo": "optativa",
+"requisito": "Misma regla que DA1"
+},
+{
+"codigo": "OFF1",
+"nombre": "Materia de otros Departamentos de FFyL (1 de 2)",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"IAV",
+"IMUS",
+"IAE",
+"ICINE"
+],
+"tipo": "optativa",
+"requisito": "y 3 materias del Ciclo Orientado; lista de materias habilitadas en el plan"
+},
+{
+"codigo": "IDL1",
+"nombre": "Idioma latino - Nivel 1",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"FIL",
+"SEM",
+"CBCE1",
+"CBCE2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OFF2",
+"nombre": "Materia de otros Departamentos de FFyL (2 de 2)",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"IAV",
+"IMUS",
+"IAE",
+"ICINE"
+],
+"tipo": "optativa",
+"requisito": "y 3 materias del Ciclo Orientado"
+},
+{
+"codigo": "EPI",
+"nombre": "Epistemología y Metodología de la Investigación en Artes",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"IAV",
+"IMUS",
+"IAE",
+"ICINE"
+],
+"tipo": "obligatoria",
+"requisito": "y 5 materias del Ciclo Orientado"
+},
+{
+"codigo": "SGPC",
+"nombre": "Seminario de Gestión y Políticas Culturales (PST)",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps",
+"requisito": "Tener aprobadas las materias introductorias del Ciclo Troncal y 3 materias del Ciclo Orientado"
+},
+{
+"codigo": "IDL2",
+"nombre": "Idioma latino - Nivel 2",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"IDL1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SESP",
+"nombre": "Seminario Específico",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "IDL3",
+"nombre": "Idioma latino - Nivel 3",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"IDL2"
+],
+"tipo": "obligatoria"
+}
+]
+},
+"UBA|Licenciatura en Relaciones del Trabajo": {
+"universidad": "UBA",
+"carrera": "Licenciatura en Relaciones del Trabajo",
+"id": "UBA_lic_relaciones_trabajo",
+"unidad_academica": "Facultad de Ciencias Sociales",
+"plan": "Resolución 74/85 (RT 1985-0074); correlatividades según Res. CS 1440/90 y Res. CD 1161/93",
+"titulo_intermedio": "Analista en RT",
+"duracion_cuatrimestres": 7,
+"modalidad": "presencial",
+"fuente": "https://relacionesdeltrabajo.sociales.uba.ar/mapa-correlatividades/",
+"fuente_correlatividades_detalle": "https://relacionesdeltrabajo.sociales.uba.ar/plan-estudios/",
+"notas": "Las materias de primer nivel requieren CBC completo; el sitio no informa horas, créditos ni cuatrimestre por materia, así que el orden y los 7 cuatrimestres son inferidos de las correlatividades, hay 2 materias optativas (exigibles al faltar 9 materias) y 3 niveles de inglés obligatorios, no se mencionan ciclos formales ni orientaciones, y la página del Profesorado no fue leída. Extraído del PDF oficial del plan; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "901",
+"nombre": "Principios de la Sociología del Trabajo",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "CBC completo"
+},
+{
+"codigo": "903",
+"nombre": "Administración de Empresas",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "CBC completo"
+},
+{
+"codigo": "905",
+"nombre": "Derecho del Trabajo I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "CBC completo"
+},
+{
+"codigo": "925",
+"nombre": "Economía Política I",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "CBC completo"
+},
+{
+"codigo": "908",
+"nombre": "Historia Social Contemporánea",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "CBC completo"
+},
+{
+"codigo": "926",
+"nombre": "Economía Política II",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"925"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "904",
+"nombre": "Administración de Personal I",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"903"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "927",
+"nombre": "Estadística Aplicada I",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "CBC completo"
+},
+{
+"codigo": "928",
+"nombre": "Estadística Aplicada II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"927"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "909",
+"nombre": "Derecho del Trabajo II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"905"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "913",
+"nombre": "Psicología del Trabajo",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"903"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "907",
+"nombre": "Economía del Trabajo",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"926"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "991",
+"nombre": "Inglés I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria",
+"requisito": "A partir de las 6 (seis) materias de la Carrera"
+},
+{
+"codigo": "910",
+"nombre": "Administración de Personal II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"904",
+"928"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "912",
+"nombre": "Computación y Sistemas de Información",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"928"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "918",
+"nombre": "Sociología del Trabajo",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"901"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "917",
+"nombre": "Condiciones y Medio Ambiente del Trabajo",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"907",
+"909"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "992",
+"nombre": "Inglés II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"991"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "911",
+"nombre": "Administración de Personal III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"910"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "914",
+"nombre": "Derecho Administrativo y Procesal del Trabajo",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"909"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "915",
+"nombre": "Estructura Económica y Social Argentina",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"908",
+"926",
+"928"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "920",
+"nombre": "Metodología de la Investigación y de la Evaluación",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"901",
+"913",
+"928"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "993",
+"nombre": "Inglés III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"992"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "916",
+"nombre": "Relaciones del Trabajo",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"907",
+"914"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "922",
+"nombre": "Historia del Movimiento Obrero Nacional e Internacional",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"915"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "919",
+"nombre": "Teoría y Comportamiento Organizacional",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"911",
+"912",
+"913",
+"918"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPT1",
+"nombre": "Materia optativa I",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Cuando falten 9 materias para la Licenciatura"
+},
+{
+"codigo": "921",
+"nombre": "Derecho de la Seguridad Social",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"914",
+"916"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "OPT2",
+"nombre": "Materia optativa II",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Cuando falten 9 materias para la Licenciatura"
+}
+]
+},
+"UBA|Licenciatura en Sociología": {
+"universidad": "UBA",
+"carrera": "Licenciatura en Sociología",
+"id": "UBA_lic_sociologia",
+"unidad_academica": "Facultad de Ciencias Sociales",
+"plan": "Plan de estudios Licenciatura en Sociología, Res. CS 2282/88 (correlatividades: RESCD-2024-186)",
+"modalidad": "presencial",
+"fuente": "https://sociologia.sociales.uba.ar/",
+"fuente_correlatividades_detalle": "https://sociologia.sociales.uba.ar/plan-de-estudios/",
+"notas": "Plan CS 2282/88 con régimen de correlatividades aprobado por RESCD-2024-186; la web no indica cuatrimestre, horas totales ni créditos, por lo que el orden y los 10 cuatrimestres son una distribución propia que respeta las correlatividades, las horas se calcularon como carga semanal por 16 semanas, hay que completar el CBC y acreditar un idioma (francés o inglés), se cursan 16 obligatorias, 9 optativas (6 Sociologías Especiales y 3 Teorías Sociológicas) y 200 horas de investigación, la orientación es opcional y no se aplicó ninguna, la resolución 2024 cita código 527 para Historia del Conocimiento Sociológico II y aquí usé 257 según la web, y el Profesorado es optativo, requiere la Licenciatura más Pedagogía, Didáctica o Coordinación de Grupos de Aprendizaje y Práctica de la Enseñanza según la resolución de 1988 Extraído del PDF oficial del plan; los códigos que no trae el PDF son abreviaturas propias.",
+"duracion_cuatrimestres": 10,
+"materias": [
+{
+"codigo": "CBCPC",
+"nombre": "Introducción al Pensamiento Científico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "CBCSES",
+"nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "CBCSOC",
+"nombre": "Sociología (CBC)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "CBCCP",
+"nombre": "Ciencia Política (CBC)",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "CBCECO",
+"nombre": "Economía (CBC)",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "CBCANT",
+"nombre": "Antropología (CBC)",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "251",
+"nombre": "Sociología General",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"CBCPC",
+"CBCSES",
+"CBCSOC",
+"CBCCP",
+"CBCECO",
+"CBCANT"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "252",
+"nombre": "Filosofía",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"CBCPC",
+"CBCSES",
+"CBCSOC",
+"CBCCP",
+"CBCECO",
+"CBCANT"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "253",
+"nombre": "Historia Social Moderna y Contemporánea",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"CBCPC",
+"CBCSES",
+"CBCSOC",
+"CBCCP",
+"CBCECO",
+"CBCANT"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "256",
+"nombre": "Economía II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"CBCPC",
+"CBCSES",
+"CBCSOC",
+"CBCCP",
+"CBCECO",
+"CBCANT"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "254",
+"nombre": "Historia del Conocimiento Sociológico I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"251",
+"252"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "255",
+"nombre": "Epistemología de las Ciencias Sociales",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"252"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "259",
+"nombre": "Historia Social Latinoamericana",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"253",
+"256"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "257",
+"nombre": "Historia del Conocimiento Sociológico II",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"254"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "258",
+"nombre": "Metodología I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"251",
+"255",
+"256"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "260",
+"nombre": "Sociología Sistemática",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"257"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "261",
+"nombre": "Metodología II",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"258"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "262",
+"nombre": "Historia Social Argentina",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 96,
+"creditos": null,
+"correlativas": [
+"259"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SE1",
+"nombre": "Sociologías Especiales (1 de 6)",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"257",
+"258"
+],
+"tipo": "optativa"
+},
+{
+"codigo": "263",
+"nombre": "Sociología Política",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"260",
+"253",
+"256"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "264",
+"nombre": "Metodología III",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"261"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "266",
+"nombre": "Psicología Social",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"260"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TS1",
+"nombre": "Teorías Sociológicas (1 de 3)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"258",
+"260"
+],
+"tipo": "optativa",
+"requisito": "aprobadas"
+},
+{
+"codigo": "265",
+"nombre": "Análisis de la Sociedad Argentina",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"254",
+"262"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SE2",
+"nombre": "Sociologías Especiales (2 de 6)",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"257",
+"258"
+],
+"tipo": "optativa"
+},
+{
+"codigo": "TS2",
+"nombre": "Teorías Sociológicas (2 de 3)",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"258",
+"260"
+],
+"tipo": "optativa",
+"requisito": "aprobadas"
+},
+{
+"codigo": "SE3",
+"nombre": "Sociologías Especiales (3 de 6)",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"257",
+"258"
+],
+"tipo": "optativa"
+},
+{
+"codigo": "SE4",
+"nombre": "Sociologías Especiales (4 de 6)",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"257",
+"258"
+],
+"tipo": "optativa"
+},
+{
+"codigo": "TS3",
+"nombre": "Teorías Sociológicas (3 de 3)",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"258",
+"260"
+],
+"tipo": "optativa",
+"requisito": "aprobadas"
+},
+{
+"codigo": "HI",
+"nombre": "Horas de investigación (seminarios y/o talleres)",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 200,
+"creditos": null,
+"correlativas": [
+"258",
+"260"
+],
+"tipo": "optativa",
+"requisito": "200 horas de investigación, correlativas aprobadas"
+},
+{
+"codigo": "SE5",
+"nombre": "Sociologías Especiales (5 de 6)",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"257",
+"258"
+],
+"tipo": "optativa"
+},
+{
+"codigo": "SE6",
+"nombre": "Sociologías Especiales (6 de 6)",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"257",
+"258"
+],
+"tipo": "optativa"
+}
+]
+},
+"UBA|Licenciatura en Ciencia y Tecnología de Alimentos": {
+"universidad": "UBA",
+"carrera": "Licenciatura en Ciencia y Tecnología de Alimentos",
+"id": "UBA_lic_cyt_alimentos",
+"unidad_academica": "Facultad de Farmacia y Bioquímica (FFyB) y Facultad de Ciencias Exactas y Naturales (FCEN)",
+"plan": "2019 (Código UBA)",
+"modalidad": "presencial",
+"fuente": "https://codigo.rec.uba.ar/libro_ix__farmacia/libro-ix-facultad-de-farmacia-y-bioquimica/titulo-5-licenciatura-en-ciencia-y-tecnologia-de-alimentos/capitulo-a-plan-2019/",
+"notas": "Carrera compartida entre Farmacia y Bioquímica y Exactas. Materias, horas y correlativas del Código de la UBA; para cursar se piden trabajos prácticos (regular) y finales (aprobada) de las correlativas. El plan no fija el cuatrimestre: el orden es sugerido a partir de las correlativas. Las materias 37 a 44 son electivas. Biotecnología de Alimentos II figura en el Código con correlativa a sí misma; se tomó Biotecnología de Alimentos I.",
+"duracion_cuatrimestres": 11,
+"materias": [
+{
+"codigo": "01",
+"nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "02",
+"nombre": "Introducción al Pensamiento Científico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "03",
+"nombre": "Química",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "04",
+"nombre": "Análisis Matemático A",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 144,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "05",
+"nombre": "Biología e Introducción a la Biología Celular",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "06",
+"nombre": "Física",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 96,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "07",
+"nombre": "Análisis Matemático 1",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 144,
+"creditos": null,
+"correlativas": [
+"01",
+"02",
+"03",
+"04",
+"05",
+"06"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "08",
+"nombre": "Biología Celular e Introducción a la Biología Molecular",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 84,
+"creditos": null,
+"correlativas": [
+"01",
+"02",
+"03",
+"04",
+"05",
+"06"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "09",
+"nombre": "Química General",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 168,
+"creditos": null,
+"correlativas": [
+"01",
+"02",
+"03",
+"04",
+"05",
+"06"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "10",
+"nombre": "Física 1",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 112,
+"creditos": null,
+"correlativas": [
+"07"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "11",
+"nombre": "Química Orgánica",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 240,
+"creditos": null,
+"correlativas": [
+"09"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "12",
+"nombre": "Química Analítica",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 119,
+"creditos": null,
+"correlativas": [
+"09",
+"07"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "13",
+"nombre": "Química Biológica General",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 98,
+"creditos": null,
+"correlativas": [
+"11",
+"08"
+],
+"tipo": "obligatoria",
+"requisito": "Se puede cursar en simultáneo con alguna correlativa"
+},
+{
+"codigo": "14",
+"nombre": "Fisicoquímica de Alimentos",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"10",
+"07",
+"09"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"10"
+],
+"correlativas_aprobada": [
+"07",
+"09"
+]
+},
+{
+"codigo": "15",
+"nombre": "Estadística",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 56,
+"creditos": null,
+"correlativas": [
+"07"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"07"
+]
+},
+{
+"codigo": "16",
+"nombre": "Química de Alimentos",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"11",
+"12",
+"13"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "17",
+"nombre": "Microbiología General",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"13",
+"16",
+"08"
+],
+"tipo": "obligatoria",
+"requisito": "Se puede cursar en simultáneo con alguna correlativa",
+"correlativas_regular": [
+"13",
+"16"
+],
+"correlativas_aprobada": [
+"08"
+]
+},
+{
+"codigo": "18",
+"nombre": "Microbiología de Alimentos",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"17",
+"16"
+],
+"tipo": "obligatoria",
+"requisito": "Se puede cursar en simultáneo con alguna correlativa"
+},
+{
+"codigo": "19",
+"nombre": "Operaciones Unitarias I",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"14"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "20",
+"nombre": "Nutrición",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 84,
+"creditos": null,
+"correlativas": [
+"16",
+"13"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"16"
+],
+"correlativas_aprobada": [
+"13"
+]
+},
+{
+"codigo": "21",
+"nombre": "Toxicología de Alimentos I",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 56,
+"creditos": null,
+"correlativas": [
+"16",
+"13"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"16"
+],
+"correlativas_aprobada": [
+"13"
+]
+},
+{
+"codigo": "22",
+"nombre": "Toxicología de Alimentos II",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 32,
+"creditos": null,
+"correlativas": [
+"21"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "23",
+"nombre": "Legislación Alimentaria",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 56,
+"creditos": null,
+"correlativas": [
+"20",
+"21"
+],
+"tipo": "obligatoria",
+"requisito": "Se puede cursar en simultáneo con alguna correlativa"
+},
+{
+"codigo": "24",
+"nombre": "Operaciones Unitarias II",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"19",
+"14"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"19"
+],
+"correlativas_aprobada": [
+"14"
+]
+},
+{
+"codigo": "25",
+"nombre": "Fundamentos de Preservación de Alimentos I",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"24",
+"18"
+],
+"tipo": "obligatoria",
+"requisito": "Se puede cursar en simultáneo con alguna correlativa",
+"correlativas_regular": [
+"24"
+],
+"correlativas_aprobada": [
+"18"
+]
+},
+{
+"codigo": "26",
+"nombre": "Análisis Avanzado de Alimentos",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"16"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"16"
+]
+},
+{
+"codigo": "27",
+"nombre": "Fundamentos de Preservación de Alimentos II",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"25"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "28",
+"nombre": "Biotecnología de Alimentos I",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 56,
+"creditos": null,
+"correlativas": [
+"24",
+"18"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"24"
+],
+"correlativas_aprobada": [
+"18"
+]
+},
+{
+"codigo": "29",
+"nombre": "Biotecnología de Alimentos II",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 56,
+"creditos": null,
+"correlativas": [
+"28"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "30",
+"nombre": "Tecnología de Alimentos I",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 112,
+"creditos": null,
+"correlativas": [
+"25"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "31",
+"nombre": "Tecnología de Alimentos II",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 56,
+"creditos": null,
+"correlativas": [
+"25"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "32",
+"nombre": "Tecnología de Alimentos III",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 56,
+"creditos": null,
+"correlativas": [
+"25"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "33",
+"nombre": "Procesamiento de alimentos en Planta Piloto",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": 60,
+"creditos": null,
+"correlativas": [
+"30",
+"31",
+"32"
+],
+"tipo": "obligatoria",
+"requisito": "Se puede cursar en simultáneo con alguna correlativa"
+},
+{
+"codigo": "34",
+"nombre": "Gestión, Control y Garantía de la Calidad en la Industria Alimentaria",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 56,
+"creditos": null,
+"correlativas": [
+"25"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "35",
+"nombre": "Economía de la Empresa Alimentaria",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"24"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "36",
+"nombre": "Práctica Profesional",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": 300,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps"
+},
+{
+"codigo": "37",
+"nombre": "Análisis Sensorial",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"25",
+"15"
+],
+"tipo": "optativa",
+"correlativas_regular": [
+"25"
+],
+"correlativas_aprobada": [
+"15"
+]
+},
+{
+"codigo": "38",
+"nombre": "Protección Ambiental e Higiene Industrial",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"24"
+],
+"tipo": "optativa"
+},
+{
+"codigo": "39",
+"nombre": "Organización y Gerenciamiento Empresarial",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"35"
+],
+"tipo": "optativa"
+},
+{
+"codigo": "40",
+"nombre": "Desarrollo de Nuevos Productos",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"27"
+],
+"tipo": "optativa"
+},
+{
+"codigo": "41",
+"nombre": "Control Microbiológico de Alimentos",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"18"
+],
+"tipo": "optativa"
+},
+{
+"codigo": "42",
+"nombre": "Materiales para envases Alimentarios",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": 63,
+"creditos": null,
+"correlativas": [
+"16",
+"18"
+],
+"tipo": "optativa",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"16",
+"18"
+]
+},
+{
+"codigo": "43",
+"nombre": "Componentes bioactivos en alimentos de origen vegetal",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": 40,
+"creditos": null,
+"correlativas": [
+"20",
+"14",
+"16"
+],
+"tipo": "optativa",
+"correlativas_regular": [
+"20"
+],
+"correlativas_aprobada": [
+"14",
+"16"
+]
+},
+{
+"codigo": "44",
+"nombre": "Especies vegetales de importancia en alimentos",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": 40,
+"creditos": null,
+"correlativas": [
+"26",
+"34"
+],
+"tipo": "optativa"
+}
+]
+},
+"UBA|Licenciatura en Ciencias de la Comunicación": {
+"universidad": "UBA",
+"carrera": "Licenciatura en Ciencias de la Comunicación",
+"id": "UBA_lic_comunicacion",
+"unidad_academica": "Facultad de Ciencias Sociales",
+"plan": "Plan Nuevo 504/23 (vigente segun la pagina; Plan 440-90 no usado)",
+"duracion_cuatrimestres": 13,
+"modalidad": "presencial",
+"fuente": "https://comunicacion.sociales.uba.ar/plan-de-estudios/",
+"fuente_correlatividades_detalle": "https://comunicacion.sociales.uba.ar/plan-de-estudios/",
+"notas": "Horas, creditos y correlatividades por materia no figuran en la pagina (solo en un enlace a Google Drive del plan, no leido), por lo que el orden y los cuatrimestres son una secuencia recomendada que respeta los ciclos; los grupos electivos se cargan como casillas optativas con sus opciones (Problemas 2 de 3, Ciencias Sociales 3 de 5, introductorias 3 de 5, aplicadas 4 de 5, especificas 2 de 3); solo se da el Ciclo Orientado Intervencion (primera orientacion) y solo ingles de los idiomas (frances, aleman, italiano o portugues son alternativas); la Practica Pre-Profesional I se aprueba en los Talleres de Area Practica y la II en organizaciones; el Profesorado exige un bloque de Area de Formacion Pedagogico-Didactica (Didactica General, Didactica Especial y Residencia, entre otras) que varia segun la orientacion, y la pagina no indica diferencias de horas para el plan 504/23. Extraído del PDF oficial del plan; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "IPC",
+"nombre": "Introducción al Pensamiento Científico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "ICSE",
+"nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "SEM",
+"nombre": "Semiología",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "SOC",
+"nombre": "Sociología",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "ECO",
+"nombre": "Economía",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "PSI",
+"nombre": "Psicología",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "TEO",
+"nombre": "Teorías de la Comunicación",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"SEM",
+"SOC",
+"ECO",
+"PSI"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PCP",
+"nombre": "Principales Corrientes del Pensamiento Contemporáneo",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"SEM",
+"SOC",
+"ECO",
+"PSI"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TESC",
+"nombre": "Taller de Escritura",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"SEM",
+"SOC",
+"ECO",
+"PSI"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CS1",
+"nombre": "Materia del Área Ciencias Sociales (1 de 3)",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"SEM",
+"SOC",
+"ECO",
+"PSI"
+],
+"tipo": "optativa",
+"requisito": "Elegir 3 de 5: Metodología y Técnicas de la Investigación Social, Historia Social Argentina y Latinoamericana, Historia Social General, Economía Política, Antropología y Comunicación"
+},
+{
+"codigo": "CS2",
+"nombre": "Materia del Área Ciencias Sociales (2 de 3)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"SEM",
+"SOC",
+"ECO",
+"PSI"
+],
+"tipo": "optativa",
+"requisito": "Elegir 3 de 5: Metodología y Técnicas de la Investigación Social, Historia Social Argentina y Latinoamericana, Historia Social General, Economía Política, Antropología y Comunicación"
+},
+{
+"codigo": "CS3",
+"nombre": "Materia del Área Ciencias Sociales (3 de 3)",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"SEM",
+"SOC",
+"ECO",
+"PSI"
+],
+"tipo": "optativa",
+"requisito": "Elegir 3 de 5: Metodología y Técnicas de la Investigación Social, Historia Social Argentina y Latinoamericana, Historia Social General, Economía Política, Antropología y Comunicación"
+},
+{
+"codigo": "CYC",
+"nombre": "Comunicación y Cultura",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"SEM",
+"SOC",
+"ECO",
+"PSI"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PPC",
+"nombre": "Políticas Públicas de la Comunicación",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"SEM",
+"SOC",
+"ECO",
+"PSI"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TRED",
+"nombre": "Taller de Redacción y Géneros Periodísticos",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"SEM",
+"SOC",
+"ECO",
+"PSI"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ING1",
+"nombre": "Inglés I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"SEM",
+"SOC",
+"ECO",
+"PSI"
+],
+"tipo": "obligatoria",
+"requisito": "6 materias aprobadas"
+},
+{
+"codigo": "HDM",
+"nombre": "Historia de los Medios",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"SEM",
+"SOC",
+"ECO",
+"PSI"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LIC",
+"nombre": "La Investigación en Comunicación",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"SEM",
+"SOC",
+"ECO",
+"PSI"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TRAD",
+"nombre": "Taller Radial",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"SEM",
+"SOC",
+"ECO",
+"PSI"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SEMIO",
+"nombre": "Semiótica",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"SEM",
+"SOC",
+"ECO",
+"PSI"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SEMM",
+"nombre": "Semiótica de los Medios",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"SEM",
+"SOC",
+"ECO",
+"PSI"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TAUD",
+"nombre": "Taller Audiovisual",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"SEM",
+"SOC",
+"ECO",
+"PSI"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ING2",
+"nombre": "Inglés II",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"ING1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DCOM",
+"nombre": "Derecho a la Comunicación",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"SEM",
+"SOC",
+"ECO",
+"PSI"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PR1",
+"nombre": "Materia del Área Problemas (1 de 2)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Requiere 7 materias aprobadas y 1 taller del Ciclo Inicial; Elegir 2 de 3: Cultura Popular y Cultura de las Masas, Técnica, Cultura y Sociedad, Cuerpo, Imagen y Sentido"
+},
+{
+"codigo": "PR2",
+"nombre": "Materia del Área Problemas (2 de 2)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Requiere 7 materias aprobadas y 1 taller del Ciclo Inicial; Elegir 2 de 3: Cultura Popular y Cultura de las Masas, Técnica, Cultura y Sociedad, Cuerpo, Imagen y Sentido"
+},
+{
+"codigo": "ING3",
+"nombre": "Inglés III",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"ING2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IN1",
+"nombre": "Materia introductoria del Ciclo Orientado Intervención (1 de 3)",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Requiere 10 materias y 2 talleres del Ciclo Inicial, incluida la Práctica Pre-Profesional I; Elegir 3 de 5: Estado, democracia y políticas de la comunicación, Procesos organizacionales y comunicación, Planificación en comunicación, Comunicación, educación y cultura, Intervención social y comunicación"
+},
+{
+"codigo": "IN2",
+"nombre": "Materia introductoria del Ciclo Orientado Intervención (2 de 3)",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Requiere 10 materias y 2 talleres del Ciclo Inicial, incluida la Práctica Pre-Profesional I; Elegir 3 de 5: Estado, democracia y políticas de la comunicación, Procesos organizacionales y comunicación, Planificación en comunicación, Comunicación, educación y cultura, Intervención social y comunicación"
+},
+{
+"codigo": "IN3",
+"nombre": "Materia introductoria del Ciclo Orientado Intervención (3 de 3)",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Requiere 10 materias y 2 talleres del Ciclo Inicial, incluida la Práctica Pre-Profesional I; Elegir 3 de 5: Estado, democracia y políticas de la comunicación, Procesos organizacionales y comunicación, Planificación en comunicación, Comunicación, educación y cultura, Intervención social y comunicación"
+},
+{
+"codigo": "AP1",
+"nombre": "Materia aplicada del Ciclo Orientado Intervención (1 de 4)",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Requiere 2 materias introductorias del Ciclo Orientado; Elegir 4 de 5: Comunicación institucional y cooperativa, Diseño estratégico de la comunicación en políticas públicas, Medios de comunicación comunitarios, populares y alternativos, Comunicación y cultura comunitaria, Prácticas comunicacionales en entornos educativos"
+},
+{
+"codigo": "AP2",
+"nombre": "Materia aplicada del Ciclo Orientado Intervención (2 de 4)",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Requiere 2 materias introductorias del Ciclo Orientado; Elegir 4 de 5: Comunicación institucional y cooperativa, Diseño estratégico de la comunicación en políticas públicas, Medios de comunicación comunitarios, populares y alternativos, Comunicación y cultura comunitaria, Prácticas comunicacionales en entornos educativos"
+},
+{
+"codigo": "AP3",
+"nombre": "Materia aplicada del Ciclo Orientado Intervención (3 de 4)",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Requiere 2 materias introductorias del Ciclo Orientado; Elegir 4 de 5: Comunicación institucional y cooperativa, Diseño estratégico de la comunicación en políticas públicas, Medios de comunicación comunitarios, populares y alternativos, Comunicación y cultura comunitaria, Prácticas comunicacionales en entornos educativos"
+},
+{
+"codigo": "AP4",
+"nombre": "Materia aplicada del Ciclo Orientado Intervención (4 de 4)",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Requiere 2 materias introductorias del Ciclo Orientado; Elegir 4 de 5: Comunicación institucional y cooperativa, Diseño estratégico de la comunicación en políticas públicas, Medios de comunicación comunitarios, populares y alternativos, Comunicación y cultura comunitaria, Prácticas comunicacionales en entornos educativos"
+},
+{
+"codigo": "PPP2",
+"nombre": "Práctica Pre-Profesional II",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": 60,
+"creditos": null,
+"correlativas": [],
+"tipo": "pps",
+"requisito": "Requiere 2 materias introductorias del Ciclo Orientado"
+},
+{
+"codigo": "ES1",
+"nombre": "Materia específica del Ciclo Orientado Intervención (1 de 2)",
+"cuatrimestre": 12,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Requiere 3 materias aplicadas; Elegir 2 de 3: Tecnologías educativas, Legislación comparada, Investigación-acción socio-comunitaria"
+},
+{
+"codigo": "ES2",
+"nombre": "Materia específica del Ciclo Orientado Intervención (2 de 2)",
+"cuatrimestre": 12,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Requiere 3 materias aplicadas; Elegir 2 de 3: Tecnologías educativas, Legislación comparada, Investigación-acción socio-comunitaria"
+},
+{
+"codigo": "SOP1",
+"nombre": "Seminario Optativo 1",
+"cuatrimestre": 12,
+"anio": 6,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Requiere 3 materias del recorrido aplicado"
+},
+{
+"codigo": "SOP2",
+"nombre": "Seminario Optativo 2",
+"cuatrimestre": 12,
+"anio": 6,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Requiere 3 materias del recorrido aplicado"
+},
+{
+"codigo": "TIF",
+"nombre": "Trabajo Integrador Final (Taller de TIF)",
+"cuatrimestre": 13,
+"anio": 7,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis",
+"requisito": "Debe ser la última instancia a cursar y aprobar"
+}
+]
+},
+"UBA|Licenciatura en Trabajo Social": {
+"universidad": "UBA",
+"carrera": "Licenciatura en Trabajo Social",
+"id": "UBA_lic_trabajo_social",
+"unidad_academica": "Facultad de Ciencias Sociales",
+"plan": "Plan de estudios Res. 5962/2012 (Licenciatura en Trabajo Social)",
+"duracion_cuatrimestres": 10,
+"carga_horaria_total": 2724,
+"modalidad": "presencial",
+"fuente": "https://trabajosocial.sociales.uba.ar/plan-de-estudios/",
+"fuente_correlatividades_detalle": "https://trabajosocial.sociales.uba.ar/wp-content/uploads/sites/13/2016/03/Resolucion-CS-Plan-5962-2012.pdf",
+"notas": "Se asume que las materias del Ciclo de Formación Profesional piden el CBC completo (regla general de la UBA); el resto de las correlatividades no se pudo verificar. Dos ciclos: CBC (6 materias en cuatrimestres 1-2) y Ciclo de Formación Profesional de cuatro años (Trayecto General 7, Formación Específica socio-histórico-política 8 y de fundamentos 10, Talleres I-IV anuales y Seminario de Investigación Final), con 2 electivas a elegir, 1 optativa de oferta variable, 3 niveles de inglés o portugués y tesina final de grado; no se mencionan orientaciones, títulos intermedios ni diferencias para Profesorado, el total de 2724 hs viene de una PDF escaneada con OCR poco fiable, las correlatividades salvo las de Trabajo Social y Planificación (que requieren Fundamentos II y Estado y Políticas Públicas) no se pudieron verificar porque el cuadro (imagen) no fue accesible, y el orden cuatrimestral y los códigos son reconstrucción propia. Extraído del PDF oficial del plan; los códigos que no trae el PDF son abreviaturas propias.",
+"materias": [
+{
+"codigo": "INTSOC",
+"nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "INTPC",
+"nombre": "Introducción al Pensamiento Científico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "ANTCBC",
+"nombre": "Antropología (CBC)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "SOCCBC",
+"nombre": "Sociología (CBC)",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "ECOCBC",
+"nombre": "Economía (CBC)",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "PSICBC",
+"nombre": "Psicología (CBC)",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "EPIS",
+"nombre": "Epistemología de las Ciencias Sociales",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"INTSOC",
+"INTPC",
+"ANTCBC",
+"SOCCBC",
+"ECOCBC",
+"PSICBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FILSOC",
+"nombre": "Filosofía Social",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"INTSOC",
+"INTPC",
+"ANTCBC",
+"SOCCBC",
+"ECOCBC",
+"PSICBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FUND1",
+"nombre": "Fundamentos e Historia del Trabajo Social I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"INTSOC",
+"INTPC",
+"ANTCBC",
+"SOCCBC",
+"ECOCBC",
+"PSICBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TAL1",
+"nombre": "Taller I (anual)",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"INTSOC",
+"INTPC",
+"ANTCBC",
+"SOCCBC",
+"ECOCBC",
+"PSICBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SOC",
+"nombre": "Sociología",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"INTSOC",
+"INTPC",
+"ANTCBC",
+"SOCCBC",
+"ECOCBC",
+"PSICBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ANTS1",
+"nombre": "Antropología Social I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"INTSOC",
+"INTPC",
+"ANTCBC",
+"SOCCBC",
+"ECOCBC",
+"PSICBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PSIINST",
+"nombre": "Psicología Institucional",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"INTSOC",
+"INTPC",
+"ANTCBC",
+"SOCCBC",
+"ECOCBC",
+"PSICBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PSIDES",
+"nombre": "Psicología del desarrollo y subjetividad",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"INTSOC",
+"INTPC",
+"ANTCBC",
+"SOCCBC",
+"ECOCBC",
+"PSICBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DER",
+"nombre": "Derecho",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"INTSOC",
+"INTPC",
+"ANTCBC",
+"SOCCBC",
+"ECOCBC",
+"PSICBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HSA",
+"nombre": "Historia Social Argentina",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"INTSOC",
+"INTPC",
+"ANTCBC",
+"SOCCBC",
+"ECOCBC",
+"PSICBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ECOPOL",
+"nombre": "Economía política",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"INTSOC",
+"INTPC",
+"ANTCBC",
+"SOCCBC",
+"ECOCBC",
+"PSICBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TAL2",
+"nombre": "Taller II (anual)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"INTSOC",
+"INTPC",
+"ANTCBC",
+"SOCCBC",
+"ECOCBC",
+"PSICBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MET1",
+"nombre": "Metodología de la Investigación I",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"EPIS"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PSA",
+"nombre": "Problemas sociales argentinos",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"INTSOC",
+"INTPC",
+"ANTCBC",
+"SOCCBC",
+"ECOCBC",
+"PSICBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PSL",
+"nombre": "Pensamiento Social Latinoamericano",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"INTSOC",
+"INTPC",
+"ANTCBC",
+"SOCCBC",
+"ECOCBC",
+"PSICBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FUND2",
+"nombre": "Fundamentos e Historia del Trabajo Social II",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"INTSOC",
+"INTPC",
+"ANTCBC",
+"SOCCBC",
+"ECOCBC",
+"PSICBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MET2",
+"nombre": "Metodología de la Investigación II",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"INTSOC",
+"INTPC",
+"ANTCBC",
+"SOCCBC",
+"ECOCBC",
+"PSICBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ESTADO",
+"nombre": "Estado y Políticas Públicas",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"INTSOC",
+"INTPC",
+"ANTCBC",
+"SOCCBC",
+"ECOCBC",
+"PSICBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "POLSOC",
+"nombre": "Política Social",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"INTSOC",
+"INTPC",
+"ANTCBC",
+"SOCCBC",
+"ECOCBC",
+"PSICBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TAL3",
+"nombre": "Taller III (anual)",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"INTSOC",
+"INTPC",
+"ANTCBC",
+"SOCCBC",
+"ECOCBC",
+"PSICBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ANTS2",
+"nombre": "Antropología Social II",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"INTSOC",
+"INTPC",
+"ANTCBC",
+"SOCCBC",
+"ECOCBC",
+"PSICBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TSPLAN",
+"nombre": "Trabajo Social y Planificación Social",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"FUND2",
+"ESTADO"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TSTERR",
+"nombre": "Trabajo Social, Territorio y Comunidad",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"INTSOC",
+"INTPC",
+"ANTCBC",
+"SOCCBC",
+"ECOCBC",
+"PSICBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TSFAM",
+"nombre": "Trabajo Social, Familias y Vida Cotidiana",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"INTSOC",
+"INTPC",
+"ANTCBC",
+"SOCCBC",
+"ECOCBC",
+"PSICBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ESTDEMO",
+"nombre": "Estudios sociodemográficos",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"INTSOC",
+"INTPC",
+"ANTCBC",
+"SOCCBC",
+"ECOCBC",
+"PSICBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TSGRUP",
+"nombre": "Trabajo Social, Procesos grupales e Institucionales",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"INTSOC",
+"INTPC",
+"ANTCBC",
+"SOCCBC",
+"ECOCBC",
+"PSICBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PLANESC",
+"nombre": "Planificación en Escenarios Regionales y Nacionales",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"INTSOC",
+"INTPC",
+"ANTCBC",
+"SOCCBC",
+"ECOCBC",
+"PSICBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DIMINST",
+"nombre": "Dimensión Instrumental del Trabajo Social",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"INTSOC",
+"INTPC",
+"ANTCBC",
+"SOCCBC",
+"ECOCBC",
+"PSICBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TAL4",
+"nombre": "Taller IV (anual)",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"INTSOC",
+"INTPC",
+"ANTCBC",
+"SOCCBC",
+"ECOCBC",
+"PSICBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "SEM",
+"nombre": "Seminario de Investigación Final",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"INTSOC",
+"INTPC",
+"ANTCBC",
+"SOCCBC",
+"ECOCBC",
+"PSICBC"
+],
+"tipo": "tesis"
+},
+{
+"codigo": "ELEC1",
+"nombre": "Electiva (1 de 2)",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"INTSOC",
+"INTPC",
+"ANTCBC",
+"SOCCBC",
+"ECOCBC",
+"PSICBC"
+],
+"tipo": "optativa",
+"requisito": "elegir 2 de las electivas"
+},
+{
+"codigo": "ELEC2",
+"nombre": "Electiva (2 de 2)",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"INTSOC",
+"INTPC",
+"ANTCBC",
+"SOCCBC",
+"ECOCBC",
+"PSICBC"
+],
+"tipo": "optativa",
+"requisito": "elegir 2 de las electivas"
+},
+{
+"codigo": "OPT",
+"nombre": "Optativa (1, oferta variable)",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"INTSOC",
+"INTPC",
+"ANTCBC",
+"SOCCBC",
+"ECOCBC",
+"PSICBC"
+],
+"tipo": "optativa",
+"requisito": "elegir 1 optativa"
+}
+]
+},
+"UBA|Licenciatura en Ciencias Oceanográficas": {
+"universidad": "UBA",
+"carrera": "Licenciatura en Ciencias Oceanográficas",
+"id": "UBA_lic_oceanografia",
+"unidad_academica": "Facultad de Ciencias Exactas y Naturales (FCEN)",
+"plan": "2018 (Código UBA)",
+"modalidad": "presencial",
+"fuente": "https://codigo.rec.uba.ar/libro_v__exactas/libro-v-facultad-de-cs-exactas-y-naturales/titulo-19-licenciatura-en-ciencias-oceanograficas/capitulo-a-plan-2018/",
+"notas": "Materias y cuatrimestres tomados del cuadro del Código de la UBA (columnas 1.º y 2.º cuatrimestre); el agrupamiento por año (3 filas por año) es una lectura propia del cuadro. El Código no trae horas ni correlatividades en este cuadro; las materias de 2.º año piden el CBC. Las electivas/optativas se eligen de la oferta del Departamento (Métodos Numéricos, Ingeniería de Costas, Mareas, Olas, Geología Marina, etc.).",
+"duracion_cuatrimestres": 11,
+"materias": [
+{
+"codigo": "ICSE",
+"nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "AMA",
+"nombre": "Análisis Matemático A",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "Q",
+"nombre": "Química",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "IPC",
+"nombre": "Introducción al Pensamiento Científico",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "A",
+"nombre": "Álgebra",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "F",
+"nombre": "Física",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "OG",
+"nombre": "Oceanografía General",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"AMA",
+"A",
+"Q",
+"F"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MAT1",
+"nombre": "Matemática I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"AMA",
+"A",
+"Q",
+"F"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MAT2",
+"nombre": "Matemática II",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"AMA",
+"A",
+"Q",
+"F"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MAT3",
+"nombre": "Matemática III",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"AMA",
+"A",
+"Q",
+"F"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FIS1",
+"nombre": "Física I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"AMA",
+"A",
+"Q",
+"F"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "LI",
+"nombre": "Laboratorio I",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"ICSE",
+"IPC",
+"AMA",
+"A",
+"Q",
+"F"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PE",
+"nombre": "Probabilidades y Estadística",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "QGIPO",
+"nombre": "Química General e Inorgánica para Oceanógrafos",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FIS3",
+"nombre": "Física III",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MOT",
+"nombre": "Meteorología y Oceanografía Teórica",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FIS2",
+"nombre": "Física II",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MAT4",
+"nombre": "Matemática IV",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DDO",
+"nombre": "Dinámica del Océano",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MLF",
+"nombre": "Mecánica de los Fluidos",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ELEC1",
+"nombre": "Materia electiva/Optativa",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "IMOO",
+"nombre": "Instrumentos y Métodos de Observación Oceanográficos",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CN",
+"nombre": "Cálculo Numérico",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ELEC2",
+"nombre": "Materia electiva/Optativa",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "ELEC3",
+"nombre": "Materia electiva/Optativa",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "ELEC4",
+"nombre": "Materia electiva/Optativa",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "ELEC6",
+"nombre": "Materia electiva/Optativa",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "CG",
+"nombre": "Circulación General",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ELEC5",
+"nombre": "Materia electiva/Optativa",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "ELEC7",
+"nombre": "Materia electiva/Optativa",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa"
+},
+{
+"codigo": "TL",
+"nombre": "Tesis de Licenciatura",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "tesis"
+}
+]
+},
+"UBA|Tecnicatura Universitaria en Producción Animal": {
+"universidad": "UBA",
+"carrera": "Tecnicatura Universitaria en Producción Animal",
+"id": "UBA_tec_produccion_animal",
+"unidad_academica": "Facultad de Ciencias Veterinarias (FVET)",
+"plan": "2015 (Código UBA)",
+"modalidad": "presencial",
+"fuente": "https://codigo.rec.uba.ar/libro_vii_cs_vete/libro-vii-facultad-de-cs-veterinarias/titulo-4-tecnicatura-universitaria-en-produccion-animal/capitulo-a-plan-2015/",
+"notas": "Materias, horas y correlativas (regular y aprobada) del Código de la UBA. El plan no fija el cuatrimestre: el orden es sugerido a partir de las correlativas. Se elige una sola orientación (Equinos, Rumiantes, Porcinos o Aves); se carga como una casilla optativa y su correlativa de la orientación es una suposición.",
+"duracion_cuatrimestres": 5,
+"materias": [
+{
+"codigo": "IPC",
+"nombre": "Introducción al Pensamiento Científico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TS",
+"nombre": "Trabajo y Sociedad",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "B",
+"nombre": "Biología",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 80,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PQPPA",
+"nombre": "Principios de Química para la Producción Animal",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 72,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IT",
+"nombre": "Inglés Técnico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "EIA",
+"nombre": "Estadística e Informática Aplicada",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "S",
+"nombre": "Sociología",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": 48,
+"creditos": null,
+"correlativas": [],
+"tipo": "obligatoria"
+},
+{
+"codigo": "BAFA",
+"nombre": "Bases de Anatomía y Fisiología Animal",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 128,
+"creditos": null,
+"correlativas": [
+"PQPPA",
+"B"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "BAPPA",
+"nombre": "Bases Agropecuarias para la Producción Animal",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 112,
+"creditos": null,
+"correlativas": [
+"PQPPA",
+"B"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MG",
+"nombre": "Mejoramiento Genético",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 72,
+"creditos": null,
+"correlativas": [
+"PQPPA",
+"EIA",
+"B"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "AR",
+"nombre": "Administración Rural",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"EIA"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "TSRUP",
+"nombre": "Taller de Sociología Rural y Urbana y Prácticas Solidarias",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": 40,
+"creditos": null,
+"correlativas": [
+"S"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [],
+"correlativas_aprobada": [
+"S"
+]
+},
+{
+"codigo": "NA",
+"nombre": "Nutrición Animal",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 64,
+"creditos": null,
+"correlativas": [
+"BAFA",
+"PQPPA",
+"B"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"BAFA"
+],
+"correlativas_aprobada": [
+"PQPPA",
+"B"
+]
+},
+{
+"codigo": "PGA",
+"nombre": "Principios de Gestión Ambiental",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 40,
+"creditos": null,
+"correlativas": [
+"BAPPA",
+"PQPPA",
+"B"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"BAPPA"
+],
+"correlativas_aprobada": [
+"PQPPA",
+"B"
+]
+},
+{
+"codigo": "BA",
+"nombre": "Bienestar Animal",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 40,
+"creditos": null,
+"correlativas": [
+"BAFA",
+"PQPPA",
+"B"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"BAFA"
+],
+"correlativas_aprobada": [
+"PQPPA",
+"B"
+]
+},
+{
+"codigo": "LCL",
+"nombre": "Logística, Comercialización y Legislación",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": 48,
+"creditos": null,
+"correlativas": [
+"AR",
+"EIA"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"AR"
+],
+"correlativas_aprobada": [
+"EIA"
+]
+},
+{
+"codigo": "SPA",
+"nombre": "Sistemas de Producción Animal",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 112,
+"creditos": null,
+"correlativas": [
+"MG",
+"NA",
+"BA",
+"BAPPA",
+"BAFA",
+"EIA"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"MG",
+"NA",
+"BA"
+],
+"correlativas_aprobada": [
+"BAPPA",
+"BAFA",
+"EIA"
+]
+},
+{
+"codigo": "BAP",
+"nombre": "Bioseguridad Aplicada a la Producción",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": 88,
+"creditos": null,
+"correlativas": [
+"MG",
+"NA",
+"BAFA",
+"EIA"
+],
+"tipo": "obligatoria",
+"correlativas_regular": [
+"MG",
+"NA"
+],
+"correlativas_aprobada": [
+"BAFA",
+"EIA"
+]
+},
+{
+"codigo": "ORI",
+"nombre": "Orientación (Producción de Equinos, Rumiantes, Porcinos o Aves)",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": 360,
+"creditos": null,
+"correlativas": [
+"SPA"
+],
+"tipo": "optativa",
+"requisito": "Se elige una sola orientación"
+}
+]
+},
+"UBA|Licenciatura en Ciencia Política": {
+"universidad": "UBA",
+"carrera": "Licenciatura en Ciencia Política",
+"id": "UBA_lic_ciencia_politica",
+"unidad_academica": "Facultad de Ciencias Sociales",
+"plan": "8558/17",
+"titulo_intermedio": "-",
+"duracion_cuatrimestres": 11,
+"modalidad": "presencial",
+"fuente": "https://cienciapolitica.sociales.uba.ar/home/estudiantes/info-academica/plan-de-estudios-8558-17/",
+"fuente_correlatividades_detalle": "https://cienciapolitica.sociales.uba.ar/home/estudiantes/info-academica/obligatorias-8558/",
+"notas": "Tres ciclos: CBC (6 materias), Ciclo General (22 asignaturas obligatorias, con los códigos oficiales de la carrera) y Ciclo Orientado (5 materias entre electivas, seminarios y talleres de orientación). Además se aprueban 3 niveles de un idioma (inglés, francés, portugués, italiano o alemán). La web no publica horas ni correlatividades: el orden por cuatrimestre es sugerido y solo se marcan como correlativas los pares I/II evidentes.",
+"materias": [
+{
+"codigo": "IPC",
+"nombre": "Introducción al Pensamiento Científico",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "ICSE",
+"nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "CPCBC",
+"nombre": "Ciencia Política (CBC)",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "SOCCBC",
+"nombre": "Sociología (CBC)",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "ECOCBC",
+"nombre": "Economía (CBC)",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "ANTCBC",
+"nombre": "Antropología (CBC)",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "606",
+"nombre": "Fundamentos de Ciencia Política I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"CPCBC",
+"SOCCBC",
+"ECOCBC",
+"ANTCBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "552",
+"nombre": "Teoría Política y Social I",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"CPCBC",
+"SOCCBC",
+"ECOCBC",
+"ANTCBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "556",
+"nombre": "Historia Contemporánea",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"CPCBC",
+"SOCCBC",
+"ECOCBC",
+"ANTCBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "558",
+"nombre": "Filosofía",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"CPCBC",
+"SOCCBC",
+"ECOCBC",
+"ANTCBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "512",
+"nombre": "Fundamentos de Ciencia Política II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"606"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "557",
+"nombre": "Teoría Política y Social II",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"552"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "551",
+"nombre": "Economía",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"CPCBC",
+"SOCCBC",
+"ECOCBC",
+"ANTCBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "554",
+"nombre": "Filosofía y Métodos de las Ciencias Sociales",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"CPCBC",
+"SOCCBC",
+"ECOCBC",
+"ANTCBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "559",
+"nombre": "Historia Latinoamericana",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"CPCBC",
+"SOCCBC",
+"ECOCBC",
+"ANTCBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "561",
+"nombre": "Historia Argentina",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"CPCBC",
+"SOCCBC",
+"ECOCBC",
+"ANTCBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "564",
+"nombre": "Teoría Sociológica",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"CPCBC",
+"SOCCBC",
+"ECOCBC",
+"ANTCBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "503",
+"nombre": "Metodología de Investigación en Ciencia Política I",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"CPCBC",
+"SOCCBC",
+"ECOCBC",
+"ANTCBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "511",
+"nombre": "Metodología de la Investigación en Ciencia Política II",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"503"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "562",
+"nombre": "Teoría Política Contemporánea",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"CPCBC",
+"SOCCBC",
+"ECOCBC",
+"ANTCBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "560",
+"nombre": "Teoría y Derecho Constitucional",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"CPCBC",
+"SOCCBC",
+"ECOCBC",
+"ANTCBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "563",
+"nombre": "Sociología Política",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"CPCBC",
+"SOCCBC",
+"ECOCBC",
+"ANTCBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "565",
+"nombre": "Sistemas Políticos Comparados",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"CPCBC",
+"SOCCBC",
+"ECOCBC",
+"ANTCBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "513",
+"nombre": "Política Argentina",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"CPCBC",
+"SOCCBC",
+"ECOCBC",
+"ANTCBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "514",
+"nombre": "Política Latinoamericana",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"CPCBC",
+"SOCCBC",
+"ECOCBC",
+"ANTCBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "580",
+"nombre": "Opinión Pública",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"CPCBC",
+"SOCCBC",
+"ECOCBC",
+"ANTCBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "583",
+"nombre": "Administración y Políticas Públicas",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"CPCBC",
+"SOCCBC",
+"ECOCBC",
+"ANTCBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "584",
+"nombre": "Teoría de las Relaciones Internacionales",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"CPCBC",
+"SOCCBC",
+"ECOCBC",
+"ANTCBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ID1",
+"nombre": "Idioma - Nivel 1",
+"cuatrimestre": 8,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"IPC",
+"ICSE",
+"CPCBC",
+"SOCCBC",
+"ECOCBC",
+"ANTCBC"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CO1",
+"nombre": "Materia del Ciclo Orientado (1 de 5)",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Electivas, seminarios o talleres de orientación"
+},
+{
+"codigo": "CO2",
+"nombre": "Materia del Ciclo Orientado (2 de 5)",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Electivas, seminarios o talleres de orientación"
+},
+{
+"codigo": "ID2",
+"nombre": "Idioma - Nivel 2",
+"cuatrimestre": 9,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"ID1"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CO3",
+"nombre": "Materia del Ciclo Orientado (3 de 5)",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Electivas, seminarios o talleres de orientación"
+},
+{
+"codigo": "CO4",
+"nombre": "Materia del Ciclo Orientado (4 de 5)",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Electivas, seminarios o talleres de orientación"
+},
+{
+"codigo": "ID3",
+"nombre": "Idioma - Nivel 3",
+"cuatrimestre": 10,
+"anio": 5,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"ID2"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "CO5",
+"nombre": "Materia del Ciclo Orientado (5 de 5)",
+"cuatrimestre": 11,
+"anio": 6,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "optativa",
+"requisito": "Electivas, seminarios o talleres de orientación"
+}
+]
+},
+"UBA|Tecnicatura Universitaria en Hemoterapia e Inmunohematología": {
+"universidad": "UBA",
+"carrera": "Tecnicatura Universitaria en Hemoterapia e Inmunohematología",
+"id": "UBA_tec_hemoterapia",
+"unidad_academica": "Facultad de Medicina (FMED)",
+"plan": "2022 (RESCS-2022-621-E-UBA-REC)",
+"titulo_intermedio": "-",
+"duracion_cuatrimestres": 7,
+"modalidad": "presencial",
+"fuente": "https://www.fmed.uba.ar/carreras/tecnicatura-universitaria-en-hemoterapia-e-inmunohematologia/plan-de-estudios",
+"notas": "Antes de ingresar hay que aprobar 3 materias del CBC (Trabajo y Sociedad, Química y Biología e Introducción a la Biología Celular). La web agrupa las materias por año (primero, segundo y tercero) sin indicar cuatrimestre, horas ni correlatividades (están en un PDF aparte): la distribución en cuatrimestres dentro de cada año es sugerida. En tercer año se elige una materia entre Promoción de la Donación de Sangre, Banco de Sangre del Cordón Umbilical, Banco de Tejidos y Biología Molecular en el Banco de Sangre.",
+"materias": [
+{
+"codigo": "TYS",
+"nombre": "Trabajo y Sociedad",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "QUI",
+"nombre": "Química",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "BIO",
+"nombre": "Biología e Introducción a la Biología Celular",
+"cuatrimestre": 1,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [],
+"tipo": "cbc"
+},
+{
+"codigo": "SP",
+"nombre": "Salud Pública",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"TYS",
+"QUI",
+"BIO"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HMT",
+"nombre": "Historia de la Medicina Transfusional",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"TYS",
+"QUI",
+"BIO"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "ANA",
+"nombre": "Anatomía",
+"cuatrimestre": 2,
+"anio": 1,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"TYS",
+"QUI",
+"BIO"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "HIS",
+"nombre": "Histología",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"TYS",
+"QUI",
+"BIO"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FG",
+"nombre": "Fisiología General",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"TYS",
+"QUI",
+"BIO"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "FS",
+"nombre": "Fisiología de la Sangre",
+"cuatrimestre": 3,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"TYS",
+"QUI",
+"BIO"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "MIC",
+"nombre": "Microbiología",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"TYS",
+"QUI",
+"BIO"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "INM",
+"nombre": "Inmunología",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"TYS",
+"QUI",
+"BIO"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IH",
+"nombre": "Inmunohematología",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"TYS",
+"QUI",
+"BIO"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "BE",
+"nombre": "Bioestadística y Epidemiología",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"TYS",
+"QUI",
+"BIO"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IB",
+"nombre": "Inglés Básico",
+"cuatrimestre": 4,
+"anio": 2,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"TYS",
+"QUI",
+"BIO"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "BS",
+"nombre": "Banco de Sangre",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"TYS",
+"QUI",
+"BIO"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IS",
+"nombre": "Inmunoserología",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"TYS",
+"QUI",
+"BIO"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PIH",
+"nombre": "Patología Inmunohematológica",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"TYS",
+"QUI",
+"BIO"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PP2",
+"nombre": "Práctica Profesional de 2.º año",
+"cuatrimestre": 5,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"TYS",
+"QUI",
+"BIO"
+],
+"tipo": "pps"
+},
+{
+"codigo": "TT",
+"nombre": "Terapia Transfusional",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"TYS",
+"QUI",
+"BIO"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "DEP",
+"nombre": "Deontología del Ejercicio Profesional",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"TYS",
+"QUI",
+"BIO"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "IT",
+"nombre": "Inglés Técnico",
+"cuatrimestre": 6,
+"anio": 3,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"TYS",
+"QUI",
+"BIO"
+],
+"tipo": "obligatoria"
+},
+{
+"codigo": "PP3",
+"nombre": "Práctica Profesional de 3.er año",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"TYS",
+"QUI",
+"BIO"
+],
+"tipo": "pps"
+},
+{
+"codigo": "ELEC",
+"nombre": "Materia electiva de 3.er año",
+"cuatrimestre": 7,
+"anio": 4,
+"horas": null,
+"creditos": null,
+"correlativas": [
+"TYS",
+"QUI",
+"BIO"
+],
+"tipo": "optativa",
+"requisito": "Promoción de la Donación de Sangre, Banco de Sangre del Cordón Umbilical, Banco de Tejidos o Biología Molecular en el Banco de Sangre"
+}
+]
 }
 }
